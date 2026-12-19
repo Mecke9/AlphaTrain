@@ -1,0 +1,3428 @@
+{
+  "block_Flisby_Vimnarp_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t0_0",
+      "edge_Vimnarp_Flisby_t0_10"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t0_0",
+    "reverse_edge": "edge_Vimnarp_Flisby_t0_10"
+  },
+  "block_Flisby_Vimnarp_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t0_1",
+      "edge_Vimnarp_Flisby_t0_9"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t0_1",
+    "reverse_edge": "edge_Vimnarp_Flisby_t0_9"
+  },
+  "block_Flisby_Vimnarp_t0_2": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t0_2",
+      "edge_Vimnarp_Flisby_t0_8"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t0_2",
+    "reverse_edge": "edge_Vimnarp_Flisby_t0_8"
+  },
+  "block_Flisby_Vimnarp_t0_3": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t0_3",
+      "edge_Vimnarp_Flisby_t0_7"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t0_3",
+    "reverse_edge": "edge_Vimnarp_Flisby_t0_7"
+  },
+  "block_Flisby_Vimnarp_t0_4": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t0_4",
+      "edge_Vimnarp_Flisby_t0_6"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t0_4",
+    "reverse_edge": "edge_Vimnarp_Flisby_t0_6"
+  },
+  "block_Flisby_Vimnarp_t0_5": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t0_5",
+      "edge_Vimnarp_Flisby_t0_5"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t0_5",
+    "reverse_edge": "edge_Vimnarp_Flisby_t0_5"
+  },
+  "block_Flisby_Vimnarp_t0_6": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t0_6",
+      "edge_Vimnarp_Flisby_t0_4"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t0_6",
+    "reverse_edge": "edge_Vimnarp_Flisby_t0_4"
+  },
+  "block_Flisby_Vimnarp_t0_7": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t0_7",
+      "edge_Vimnarp_Flisby_t0_3"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t0_7",
+    "reverse_edge": "edge_Vimnarp_Flisby_t0_3"
+  },
+  "block_Flisby_Vimnarp_t0_8": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t0_8",
+      "edge_Vimnarp_Flisby_t0_2"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t0_8",
+    "reverse_edge": "edge_Vimnarp_Flisby_t0_2"
+  },
+  "block_Flisby_Vimnarp_t0_9": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t0_9",
+      "edge_Vimnarp_Flisby_t0_1"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t0_9",
+    "reverse_edge": "edge_Vimnarp_Flisby_t0_1"
+  },
+  "block_Flisby_Vimnarp_t0_10": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t0_10",
+      "edge_Vimnarp_Flisby_t0_0"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t0_10",
+    "reverse_edge": "edge_Vimnarp_Flisby_t0_0"
+  },
+  "block_Flisby_Vimnarp_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t1_0",
+      "edge_Vimnarp_Flisby_t1_10"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t1_0",
+    "reverse_edge": "edge_Vimnarp_Flisby_t1_10"
+  },
+  "block_Flisby_Vimnarp_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t1_1",
+      "edge_Vimnarp_Flisby_t1_9"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t1_1",
+    "reverse_edge": "edge_Vimnarp_Flisby_t1_9"
+  },
+  "block_Flisby_Vimnarp_t1_2": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t1_2",
+      "edge_Vimnarp_Flisby_t1_8"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t1_2",
+    "reverse_edge": "edge_Vimnarp_Flisby_t1_8"
+  },
+  "block_Flisby_Vimnarp_t1_3": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t1_3",
+      "edge_Vimnarp_Flisby_t1_7"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t1_3",
+    "reverse_edge": "edge_Vimnarp_Flisby_t1_7"
+  },
+  "block_Flisby_Vimnarp_t1_4": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t1_4",
+      "edge_Vimnarp_Flisby_t1_6"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t1_4",
+    "reverse_edge": "edge_Vimnarp_Flisby_t1_6"
+  },
+  "block_Flisby_Vimnarp_t1_5": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t1_5",
+      "edge_Vimnarp_Flisby_t1_5"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t1_5",
+    "reverse_edge": "edge_Vimnarp_Flisby_t1_5"
+  },
+  "block_Flisby_Vimnarp_t1_6": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t1_6",
+      "edge_Vimnarp_Flisby_t1_4"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t1_6",
+    "reverse_edge": "edge_Vimnarp_Flisby_t1_4"
+  },
+  "block_Flisby_Vimnarp_t1_7": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t1_7",
+      "edge_Vimnarp_Flisby_t1_3"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t1_7",
+    "reverse_edge": "edge_Vimnarp_Flisby_t1_3"
+  },
+  "block_Flisby_Vimnarp_t1_8": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t1_8",
+      "edge_Vimnarp_Flisby_t1_2"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t1_8",
+    "reverse_edge": "edge_Vimnarp_Flisby_t1_2"
+  },
+  "block_Flisby_Vimnarp_t1_9": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t1_9",
+      "edge_Vimnarp_Flisby_t1_1"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t1_9",
+    "reverse_edge": "edge_Vimnarp_Flisby_t1_1"
+  },
+  "block_Flisby_Vimnarp_t1_10": {
+    "type": "block",
+    "edges": [
+      "edge_Flisby_Vimnarp_t1_10",
+      "edge_Vimnarp_Flisby_t1_0"
+    ],
+    "forward_edge": "edge_Flisby_Vimnarp_t1_10",
+    "reverse_edge": "edge_Vimnarp_Flisby_t1_0"
+  },
+  "block_Gamlarp_Vimnarp_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Vimnarp_Gamlarp_t0_0",
+      "edge_Gamlarp_Vimnarp_t0_2"
+    ],
+    "reverse_edge": "edge_Vimnarp_Gamlarp_t0_0",
+    "forward_edge": "edge_Gamlarp_Vimnarp_t0_2"
+  },
+  "block_Gamlarp_Vimnarp_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Vimnarp_Gamlarp_t0_1",
+      "edge_Gamlarp_Vimnarp_t0_1"
+    ],
+    "reverse_edge": "edge_Vimnarp_Gamlarp_t0_1",
+    "forward_edge": "edge_Gamlarp_Vimnarp_t0_1"
+  },
+  "block_Gamlarp_Vimnarp_t0_2": {
+    "type": "block",
+    "edges": [
+      "edge_Vimnarp_Gamlarp_t0_2",
+      "edge_Gamlarp_Vimnarp_t0_0"
+    ],
+    "reverse_edge": "edge_Vimnarp_Gamlarp_t0_2",
+    "forward_edge": "edge_Gamlarp_Vimnarp_t0_0"
+  },
+  "block_Gamlarp_Vimnarp_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Vimnarp_Gamlarp_t1_0",
+      "edge_Gamlarp_Vimnarp_t1_2"
+    ],
+    "reverse_edge": "edge_Vimnarp_Gamlarp_t1_0",
+    "forward_edge": "edge_Gamlarp_Vimnarp_t1_2"
+  },
+  "block_Gamlarp_Vimnarp_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Vimnarp_Gamlarp_t1_1",
+      "edge_Gamlarp_Vimnarp_t1_1"
+    ],
+    "reverse_edge": "edge_Vimnarp_Gamlarp_t1_1",
+    "forward_edge": "edge_Gamlarp_Vimnarp_t1_1"
+  },
+  "block_Gamlarp_Vimnarp_t1_2": {
+    "type": "block",
+    "edges": [
+      "edge_Vimnarp_Gamlarp_t1_2",
+      "edge_Gamlarp_Vimnarp_t1_0"
+    ],
+    "reverse_edge": "edge_Vimnarp_Gamlarp_t1_2",
+    "forward_edge": "edge_Gamlarp_Vimnarp_t1_0"
+  },
+  "block_Gamlarp_Nassjo_central_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Gamlarp_Nassjo_central_t0_0",
+      "edge_Nassjo_central_Gamlarp_t0_2"
+    ],
+    "forward_edge": "edge_Gamlarp_Nassjo_central_t0_0",
+    "reverse_edge": "edge_Nassjo_central_Gamlarp_t0_2"
+  },
+  "block_Gamlarp_Nassjo_central_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Gamlarp_Nassjo_central_t0_1",
+      "edge_Nassjo_central_Gamlarp_t0_1"
+    ],
+    "forward_edge": "edge_Gamlarp_Nassjo_central_t0_1",
+    "reverse_edge": "edge_Nassjo_central_Gamlarp_t0_1"
+  },
+  "block_Gamlarp_Nassjo_central_t0_2": {
+    "type": "block",
+    "edges": [
+      "edge_Gamlarp_Nassjo_central_t0_2",
+      "edge_Nassjo_central_Gamlarp_t0_0"
+    ],
+    "forward_edge": "edge_Gamlarp_Nassjo_central_t0_2",
+    "reverse_edge": "edge_Nassjo_central_Gamlarp_t0_0"
+  },
+  "block_Gamlarp_Nassjo_central_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Gamlarp_Nassjo_central_t1_0",
+      "edge_Nassjo_central_Gamlarp_t1_2"
+    ],
+    "forward_edge": "edge_Gamlarp_Nassjo_central_t1_0",
+    "reverse_edge": "edge_Nassjo_central_Gamlarp_t1_2"
+  },
+  "block_Gamlarp_Nassjo_central_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Gamlarp_Nassjo_central_t1_1",
+      "edge_Nassjo_central_Gamlarp_t1_1"
+    ],
+    "forward_edge": "edge_Gamlarp_Nassjo_central_t1_1",
+    "reverse_edge": "edge_Nassjo_central_Gamlarp_t1_1"
+  },
+  "block_Gamlarp_Nassjo_central_t1_2": {
+    "type": "block",
+    "edges": [
+      "edge_Gamlarp_Nassjo_central_t1_2",
+      "edge_Nassjo_central_Gamlarp_t1_0"
+    ],
+    "forward_edge": "edge_Gamlarp_Nassjo_central_t1_2",
+    "reverse_edge": "edge_Nassjo_central_Gamlarp_t1_0"
+  },
+  "block_Brinellskolan_Nassjo_central_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Brinellskolan_Nassjo_central_t0_0",
+      "edge_Nassjo_central_Brinellskolan_t0_1"
+    ],
+    "forward_edge": "edge_Brinellskolan_Nassjo_central_t0_0",
+    "reverse_edge": "edge_Nassjo_central_Brinellskolan_t0_1"
+  },
+  "block_Brinellskolan_Nassjo_central_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Brinellskolan_Nassjo_central_t0_1",
+      "edge_Nassjo_central_Brinellskolan_t0_0"
+    ],
+    "forward_edge": "edge_Brinellskolan_Nassjo_central_t0_1",
+    "reverse_edge": "edge_Nassjo_central_Brinellskolan_t0_0"
+  },
+  "block_Brinellskolan_Nassjo_central_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Brinellskolan_Nassjo_central_t1_0",
+      "edge_Nassjo_central_Brinellskolan_t1_1"
+    ],
+    "forward_edge": "edge_Brinellskolan_Nassjo_central_t1_0",
+    "reverse_edge": "edge_Nassjo_central_Brinellskolan_t1_1"
+  },
+  "block_Brinellskolan_Nassjo_central_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Brinellskolan_Nassjo_central_t1_1",
+      "edge_Nassjo_central_Brinellskolan_t1_0"
+    ],
+    "forward_edge": "edge_Brinellskolan_Nassjo_central_t1_1",
+    "reverse_edge": "edge_Nassjo_central_Brinellskolan_t1_0"
+  },
+  "block_Brinellskolan_Ormaryd_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Ormaryd_Brinellskolan_t0_0",
+      "edge_Brinellskolan_Ormaryd_t0_7"
+    ],
+    "reverse_edge": "edge_Ormaryd_Brinellskolan_t0_0",
+    "forward_edge": "edge_Brinellskolan_Ormaryd_t0_7"
+  },
+  "block_Brinellskolan_Ormaryd_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Ormaryd_Brinellskolan_t0_1",
+      "edge_Brinellskolan_Ormaryd_t0_6"
+    ],
+    "reverse_edge": "edge_Ormaryd_Brinellskolan_t0_1",
+    "forward_edge": "edge_Brinellskolan_Ormaryd_t0_6"
+  },
+  "block_Brinellskolan_Ormaryd_t0_2": {
+    "type": "block",
+    "edges": [
+      "edge_Ormaryd_Brinellskolan_t0_2",
+      "edge_Brinellskolan_Ormaryd_t0_5"
+    ],
+    "reverse_edge": "edge_Ormaryd_Brinellskolan_t0_2",
+    "forward_edge": "edge_Brinellskolan_Ormaryd_t0_5"
+  },
+  "block_Brinellskolan_Ormaryd_t0_3": {
+    "type": "block",
+    "edges": [
+      "edge_Ormaryd_Brinellskolan_t0_3",
+      "edge_Brinellskolan_Ormaryd_t0_4"
+    ],
+    "reverse_edge": "edge_Ormaryd_Brinellskolan_t0_3",
+    "forward_edge": "edge_Brinellskolan_Ormaryd_t0_4"
+  },
+  "block_Brinellskolan_Ormaryd_t0_4": {
+    "type": "block",
+    "edges": [
+      "edge_Ormaryd_Brinellskolan_t0_4",
+      "edge_Brinellskolan_Ormaryd_t0_3"
+    ],
+    "reverse_edge": "edge_Ormaryd_Brinellskolan_t0_4",
+    "forward_edge": "edge_Brinellskolan_Ormaryd_t0_3"
+  },
+  "block_Brinellskolan_Ormaryd_t0_5": {
+    "type": "block",
+    "edges": [
+      "edge_Ormaryd_Brinellskolan_t0_5",
+      "edge_Brinellskolan_Ormaryd_t0_2"
+    ],
+    "reverse_edge": "edge_Ormaryd_Brinellskolan_t0_5",
+    "forward_edge": "edge_Brinellskolan_Ormaryd_t0_2"
+  },
+  "block_Brinellskolan_Ormaryd_t0_6": {
+    "type": "block",
+    "edges": [
+      "edge_Ormaryd_Brinellskolan_t0_6",
+      "edge_Brinellskolan_Ormaryd_t0_1"
+    ],
+    "reverse_edge": "edge_Ormaryd_Brinellskolan_t0_6",
+    "forward_edge": "edge_Brinellskolan_Ormaryd_t0_1"
+  },
+  "block_Brinellskolan_Ormaryd_t0_7": {
+    "type": "block",
+    "edges": [
+      "edge_Ormaryd_Brinellskolan_t0_7",
+      "edge_Brinellskolan_Ormaryd_t0_0"
+    ],
+    "reverse_edge": "edge_Ormaryd_Brinellskolan_t0_7",
+    "forward_edge": "edge_Brinellskolan_Ormaryd_t0_0"
+  },
+  "block_Brinellskolan_Ormaryd_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Ormaryd_Brinellskolan_t1_0",
+      "edge_Brinellskolan_Ormaryd_t1_7"
+    ],
+    "reverse_edge": "edge_Ormaryd_Brinellskolan_t1_0",
+    "forward_edge": "edge_Brinellskolan_Ormaryd_t1_7"
+  },
+  "block_Brinellskolan_Ormaryd_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Ormaryd_Brinellskolan_t1_1",
+      "edge_Brinellskolan_Ormaryd_t1_6"
+    ],
+    "reverse_edge": "edge_Ormaryd_Brinellskolan_t1_1",
+    "forward_edge": "edge_Brinellskolan_Ormaryd_t1_6"
+  },
+  "block_Brinellskolan_Ormaryd_t1_2": {
+    "type": "block",
+    "edges": [
+      "edge_Ormaryd_Brinellskolan_t1_2",
+      "edge_Brinellskolan_Ormaryd_t1_5"
+    ],
+    "reverse_edge": "edge_Ormaryd_Brinellskolan_t1_2",
+    "forward_edge": "edge_Brinellskolan_Ormaryd_t1_5"
+  },
+  "block_Brinellskolan_Ormaryd_t1_3": {
+    "type": "block",
+    "edges": [
+      "edge_Ormaryd_Brinellskolan_t1_3",
+      "edge_Brinellskolan_Ormaryd_t1_4"
+    ],
+    "reverse_edge": "edge_Ormaryd_Brinellskolan_t1_3",
+    "forward_edge": "edge_Brinellskolan_Ormaryd_t1_4"
+  },
+  "block_Brinellskolan_Ormaryd_t1_4": {
+    "type": "block",
+    "edges": [
+      "edge_Ormaryd_Brinellskolan_t1_4",
+      "edge_Brinellskolan_Ormaryd_t1_3"
+    ],
+    "reverse_edge": "edge_Ormaryd_Brinellskolan_t1_4",
+    "forward_edge": "edge_Brinellskolan_Ormaryd_t1_3"
+  },
+  "block_Brinellskolan_Ormaryd_t1_5": {
+    "type": "block",
+    "edges": [
+      "edge_Ormaryd_Brinellskolan_t1_5",
+      "edge_Brinellskolan_Ormaryd_t1_2"
+    ],
+    "reverse_edge": "edge_Ormaryd_Brinellskolan_t1_5",
+    "forward_edge": "edge_Brinellskolan_Ormaryd_t1_2"
+  },
+  "block_Brinellskolan_Ormaryd_t1_6": {
+    "type": "block",
+    "edges": [
+      "edge_Ormaryd_Brinellskolan_t1_6",
+      "edge_Brinellskolan_Ormaryd_t1_1"
+    ],
+    "reverse_edge": "edge_Ormaryd_Brinellskolan_t1_6",
+    "forward_edge": "edge_Brinellskolan_Ormaryd_t1_1"
+  },
+  "block_Brinellskolan_Ormaryd_t1_7": {
+    "type": "block",
+    "edges": [
+      "edge_Ormaryd_Brinellskolan_t1_7",
+      "edge_Brinellskolan_Ormaryd_t1_0"
+    ],
+    "reverse_edge": "edge_Ormaryd_Brinellskolan_t1_7",
+    "forward_edge": "edge_Brinellskolan_Ormaryd_t1_0"
+  },
+  "block_Eksjo_Ormaryd_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t0_0",
+      "edge_Ormaryd_Eksjo_t0_8"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t0_0",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t0_8"
+  },
+  "block_Eksjo_Ormaryd_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t0_1",
+      "edge_Ormaryd_Eksjo_t0_7"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t0_1",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t0_7"
+  },
+  "block_Eksjo_Ormaryd_t0_2": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t0_2",
+      "edge_Ormaryd_Eksjo_t0_6"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t0_2",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t0_6"
+  },
+  "block_Eksjo_Ormaryd_t0_3": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t0_3",
+      "edge_Ormaryd_Eksjo_t0_5"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t0_3",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t0_5"
+  },
+  "block_Eksjo_Ormaryd_t0_4": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t0_4",
+      "edge_Ormaryd_Eksjo_t0_4"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t0_4",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t0_4"
+  },
+  "block_Eksjo_Ormaryd_t0_5": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t0_5",
+      "edge_Ormaryd_Eksjo_t0_3"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t0_5",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t0_3"
+  },
+  "block_Eksjo_Ormaryd_t0_6": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t0_6",
+      "edge_Ormaryd_Eksjo_t0_2"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t0_6",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t0_2"
+  },
+  "block_Eksjo_Ormaryd_t0_7": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t0_7",
+      "edge_Ormaryd_Eksjo_t0_1"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t0_7",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t0_1"
+  },
+  "block_Eksjo_Ormaryd_t0_8": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t0_8",
+      "edge_Ormaryd_Eksjo_t0_0"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t0_8",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t0_0"
+  },
+  "block_Eksjo_Ormaryd_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t1_0",
+      "edge_Ormaryd_Eksjo_t1_8"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t1_0",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t1_8"
+  },
+  "block_Eksjo_Ormaryd_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t1_1",
+      "edge_Ormaryd_Eksjo_t1_7"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t1_1",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t1_7"
+  },
+  "block_Eksjo_Ormaryd_t1_2": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t1_2",
+      "edge_Ormaryd_Eksjo_t1_6"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t1_2",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t1_6"
+  },
+  "block_Eksjo_Ormaryd_t1_3": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t1_3",
+      "edge_Ormaryd_Eksjo_t1_5"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t1_3",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t1_5"
+  },
+  "block_Eksjo_Ormaryd_t1_4": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t1_4",
+      "edge_Ormaryd_Eksjo_t1_4"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t1_4",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t1_4"
+  },
+  "block_Eksjo_Ormaryd_t1_5": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t1_5",
+      "edge_Ormaryd_Eksjo_t1_3"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t1_5",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t1_3"
+  },
+  "block_Eksjo_Ormaryd_t1_6": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t1_6",
+      "edge_Ormaryd_Eksjo_t1_2"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t1_6",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t1_2"
+  },
+  "block_Eksjo_Ormaryd_t1_7": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t1_7",
+      "edge_Ormaryd_Eksjo_t1_1"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t1_7",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t1_1"
+  },
+  "block_Eksjo_Ormaryd_t1_8": {
+    "type": "block",
+    "edges": [
+      "edge_Eksjo_Ormaryd_t1_8",
+      "edge_Ormaryd_Eksjo_t1_0"
+    ],
+    "forward_edge": "edge_Eksjo_Ormaryd_t1_8",
+    "reverse_edge": "edge_Ormaryd_Eksjo_t1_0"
+  },
+  "block_Nassjo_central_Stensjon_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t0_0",
+      "edge_Nassjo_central_Stensjon_t0_10"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t0_0",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t0_10"
+  },
+  "block_Nassjo_central_Stensjon_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t0_1",
+      "edge_Nassjo_central_Stensjon_t0_9"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t0_1",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t0_9"
+  },
+  "block_Nassjo_central_Stensjon_t0_2": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t0_2",
+      "edge_Nassjo_central_Stensjon_t0_8"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t0_2",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t0_8"
+  },
+  "block_Nassjo_central_Stensjon_t0_3": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t0_3",
+      "edge_Nassjo_central_Stensjon_t0_7"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t0_3",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t0_7"
+  },
+  "block_Nassjo_central_Stensjon_t0_4": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t0_4",
+      "edge_Nassjo_central_Stensjon_t0_6"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t0_4",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t0_6"
+  },
+  "block_Nassjo_central_Stensjon_t0_5": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t0_5",
+      "edge_Nassjo_central_Stensjon_t0_5"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t0_5",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t0_5"
+  },
+  "block_Nassjo_central_Stensjon_t0_6": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t0_6",
+      "edge_Nassjo_central_Stensjon_t0_4"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t0_6",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t0_4"
+  },
+  "block_Nassjo_central_Stensjon_t0_7": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t0_7",
+      "edge_Nassjo_central_Stensjon_t0_3"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t0_7",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t0_3"
+  },
+  "block_Nassjo_central_Stensjon_t0_8": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t0_8",
+      "edge_Nassjo_central_Stensjon_t0_2"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t0_8",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t0_2"
+  },
+  "block_Nassjo_central_Stensjon_t0_9": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t0_9",
+      "edge_Nassjo_central_Stensjon_t0_1"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t0_9",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t0_1"
+  },
+  "block_Nassjo_central_Stensjon_t0_10": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t0_10",
+      "edge_Nassjo_central_Stensjon_t0_0"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t0_10",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t0_0"
+  },
+  "block_Nassjo_central_Stensjon_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t1_0",
+      "edge_Nassjo_central_Stensjon_t1_10"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t1_0",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t1_10"
+  },
+  "block_Nassjo_central_Stensjon_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t1_1",
+      "edge_Nassjo_central_Stensjon_t1_9"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t1_1",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t1_9"
+  },
+  "block_Nassjo_central_Stensjon_t1_2": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t1_2",
+      "edge_Nassjo_central_Stensjon_t1_8"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t1_2",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t1_8"
+  },
+  "block_Nassjo_central_Stensjon_t1_3": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t1_3",
+      "edge_Nassjo_central_Stensjon_t1_7"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t1_3",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t1_7"
+  },
+  "block_Nassjo_central_Stensjon_t1_4": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t1_4",
+      "edge_Nassjo_central_Stensjon_t1_6"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t1_4",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t1_6"
+  },
+  "block_Nassjo_central_Stensjon_t1_5": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t1_5",
+      "edge_Nassjo_central_Stensjon_t1_5"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t1_5",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t1_5"
+  },
+  "block_Nassjo_central_Stensjon_t1_6": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t1_6",
+      "edge_Nassjo_central_Stensjon_t1_4"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t1_6",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t1_4"
+  },
+  "block_Nassjo_central_Stensjon_t1_7": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t1_7",
+      "edge_Nassjo_central_Stensjon_t1_3"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t1_7",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t1_3"
+  },
+  "block_Nassjo_central_Stensjon_t1_8": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t1_8",
+      "edge_Nassjo_central_Stensjon_t1_2"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t1_8",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t1_2"
+  },
+  "block_Nassjo_central_Stensjon_t1_9": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t1_9",
+      "edge_Nassjo_central_Stensjon_t1_1"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t1_9",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t1_1"
+  },
+  "block_Nassjo_central_Stensjon_t1_10": {
+    "type": "block",
+    "edges": [
+      "edge_Stensjon_Nassjo_central_t1_10",
+      "edge_Nassjo_central_Stensjon_t1_0"
+    ],
+    "reverse_edge": "edge_Stensjon_Nassjo_central_t1_10",
+    "forward_edge": "edge_Nassjo_central_Stensjon_t1_0"
+  },
+  "block_Bjorkoby_Stensjon_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t0_0",
+      "edge_Stensjon_Bjorkoby_t0_8"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t0_0",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t0_8"
+  },
+  "block_Bjorkoby_Stensjon_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t0_1",
+      "edge_Stensjon_Bjorkoby_t0_7"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t0_1",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t0_7"
+  },
+  "block_Bjorkoby_Stensjon_t0_2": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t0_2",
+      "edge_Stensjon_Bjorkoby_t0_6"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t0_2",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t0_6"
+  },
+  "block_Bjorkoby_Stensjon_t0_3": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t0_3",
+      "edge_Stensjon_Bjorkoby_t0_5"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t0_3",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t0_5"
+  },
+  "block_Bjorkoby_Stensjon_t0_4": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t0_4",
+      "edge_Stensjon_Bjorkoby_t0_4"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t0_4",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t0_4"
+  },
+  "block_Bjorkoby_Stensjon_t0_5": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t0_5",
+      "edge_Stensjon_Bjorkoby_t0_3"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t0_5",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t0_3"
+  },
+  "block_Bjorkoby_Stensjon_t0_6": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t0_6",
+      "edge_Stensjon_Bjorkoby_t0_2"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t0_6",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t0_2"
+  },
+  "block_Bjorkoby_Stensjon_t0_7": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t0_7",
+      "edge_Stensjon_Bjorkoby_t0_1"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t0_7",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t0_1"
+  },
+  "block_Bjorkoby_Stensjon_t0_8": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t0_8",
+      "edge_Stensjon_Bjorkoby_t0_0"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t0_8",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t0_0"
+  },
+  "block_Bjorkoby_Stensjon_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t1_0",
+      "edge_Stensjon_Bjorkoby_t1_8"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t1_0",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t1_8"
+  },
+  "block_Bjorkoby_Stensjon_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t1_1",
+      "edge_Stensjon_Bjorkoby_t1_7"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t1_1",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t1_7"
+  },
+  "block_Bjorkoby_Stensjon_t1_2": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t1_2",
+      "edge_Stensjon_Bjorkoby_t1_6"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t1_2",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t1_6"
+  },
+  "block_Bjorkoby_Stensjon_t1_3": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t1_3",
+      "edge_Stensjon_Bjorkoby_t1_5"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t1_3",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t1_5"
+  },
+  "block_Bjorkoby_Stensjon_t1_4": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t1_4",
+      "edge_Stensjon_Bjorkoby_t1_4"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t1_4",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t1_4"
+  },
+  "block_Bjorkoby_Stensjon_t1_5": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t1_5",
+      "edge_Stensjon_Bjorkoby_t1_3"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t1_5",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t1_3"
+  },
+  "block_Bjorkoby_Stensjon_t1_6": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t1_6",
+      "edge_Stensjon_Bjorkoby_t1_2"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t1_6",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t1_2"
+  },
+  "block_Bjorkoby_Stensjon_t1_7": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t1_7",
+      "edge_Stensjon_Bjorkoby_t1_1"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t1_7",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t1_1"
+  },
+  "block_Bjorkoby_Stensjon_t1_8": {
+    "type": "block",
+    "edges": [
+      "edge_Bjorkoby_Stensjon_t1_8",
+      "edge_Stensjon_Bjorkoby_t1_0"
+    ],
+    "forward_edge": "edge_Bjorkoby_Stensjon_t1_8",
+    "reverse_edge": "edge_Stensjon_Bjorkoby_t1_0"
+  },
+  "block_Bjorkoby_Tjunnaryd_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Tjunnaryd_Bjorkoby_t0_0",
+      "edge_Bjorkoby_Tjunnaryd_t0_3"
+    ],
+    "reverse_edge": "edge_Tjunnaryd_Bjorkoby_t0_0",
+    "forward_edge": "edge_Bjorkoby_Tjunnaryd_t0_3"
+  },
+  "block_Bjorkoby_Tjunnaryd_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Tjunnaryd_Bjorkoby_t0_1",
+      "edge_Bjorkoby_Tjunnaryd_t0_2"
+    ],
+    "reverse_edge": "edge_Tjunnaryd_Bjorkoby_t0_1",
+    "forward_edge": "edge_Bjorkoby_Tjunnaryd_t0_2"
+  },
+  "block_Bjorkoby_Tjunnaryd_t0_2": {
+    "type": "block",
+    "edges": [
+      "edge_Tjunnaryd_Bjorkoby_t0_2",
+      "edge_Bjorkoby_Tjunnaryd_t0_1"
+    ],
+    "reverse_edge": "edge_Tjunnaryd_Bjorkoby_t0_2",
+    "forward_edge": "edge_Bjorkoby_Tjunnaryd_t0_1"
+  },
+  "block_Bjorkoby_Tjunnaryd_t0_3": {
+    "type": "block",
+    "edges": [
+      "edge_Tjunnaryd_Bjorkoby_t0_3",
+      "edge_Bjorkoby_Tjunnaryd_t0_0"
+    ],
+    "reverse_edge": "edge_Tjunnaryd_Bjorkoby_t0_3",
+    "forward_edge": "edge_Bjorkoby_Tjunnaryd_t0_0"
+  },
+  "block_Bjorkoby_Tjunnaryd_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Tjunnaryd_Bjorkoby_t1_0",
+      "edge_Bjorkoby_Tjunnaryd_t1_3"
+    ],
+    "reverse_edge": "edge_Tjunnaryd_Bjorkoby_t1_0",
+    "forward_edge": "edge_Bjorkoby_Tjunnaryd_t1_3"
+  },
+  "block_Bjorkoby_Tjunnaryd_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Tjunnaryd_Bjorkoby_t1_1",
+      "edge_Bjorkoby_Tjunnaryd_t1_2"
+    ],
+    "reverse_edge": "edge_Tjunnaryd_Bjorkoby_t1_1",
+    "forward_edge": "edge_Bjorkoby_Tjunnaryd_t1_2"
+  },
+  "block_Bjorkoby_Tjunnaryd_t1_2": {
+    "type": "block",
+    "edges": [
+      "edge_Tjunnaryd_Bjorkoby_t1_2",
+      "edge_Bjorkoby_Tjunnaryd_t1_1"
+    ],
+    "reverse_edge": "edge_Tjunnaryd_Bjorkoby_t1_2",
+    "forward_edge": "edge_Bjorkoby_Tjunnaryd_t1_1"
+  },
+  "block_Bjorkoby_Tjunnaryd_t1_3": {
+    "type": "block",
+    "edges": [
+      "edge_Tjunnaryd_Bjorkoby_t1_3",
+      "edge_Bjorkoby_Tjunnaryd_t1_0"
+    ],
+    "reverse_edge": "edge_Tjunnaryd_Bjorkoby_t1_3",
+    "forward_edge": "edge_Bjorkoby_Tjunnaryd_t1_0"
+  },
+  "block_Grimstorp_Nassjo_central_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t0_0",
+      "edge_Nassjo_central_Grimstorp_t0_10"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t0_0",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t0_10"
+  },
+  "block_Grimstorp_Nassjo_central_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t0_1",
+      "edge_Nassjo_central_Grimstorp_t0_9"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t0_1",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t0_9"
+  },
+  "block_Grimstorp_Nassjo_central_t0_2": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t0_2",
+      "edge_Nassjo_central_Grimstorp_t0_8"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t0_2",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t0_8"
+  },
+  "block_Grimstorp_Nassjo_central_t0_3": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t0_3",
+      "edge_Nassjo_central_Grimstorp_t0_7"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t0_3",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t0_7"
+  },
+  "block_Grimstorp_Nassjo_central_t0_4": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t0_4",
+      "edge_Nassjo_central_Grimstorp_t0_6"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t0_4",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t0_6"
+  },
+  "block_Grimstorp_Nassjo_central_t0_5": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t0_5",
+      "edge_Nassjo_central_Grimstorp_t0_5"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t0_5",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t0_5"
+  },
+  "block_Grimstorp_Nassjo_central_t0_6": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t0_6",
+      "edge_Nassjo_central_Grimstorp_t0_4"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t0_6",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t0_4"
+  },
+  "block_Grimstorp_Nassjo_central_t0_7": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t0_7",
+      "edge_Nassjo_central_Grimstorp_t0_3"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t0_7",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t0_3"
+  },
+  "block_Grimstorp_Nassjo_central_t0_8": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t0_8",
+      "edge_Nassjo_central_Grimstorp_t0_2"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t0_8",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t0_2"
+  },
+  "block_Grimstorp_Nassjo_central_t0_9": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t0_9",
+      "edge_Nassjo_central_Grimstorp_t0_1"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t0_9",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t0_1"
+  },
+  "block_Grimstorp_Nassjo_central_t0_10": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t0_10",
+      "edge_Nassjo_central_Grimstorp_t0_0"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t0_10",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t0_0"
+  },
+  "block_Grimstorp_Nassjo_central_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t1_0",
+      "edge_Nassjo_central_Grimstorp_t1_10"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t1_0",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t1_10"
+  },
+  "block_Grimstorp_Nassjo_central_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t1_1",
+      "edge_Nassjo_central_Grimstorp_t1_9"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t1_1",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t1_9"
+  },
+  "block_Grimstorp_Nassjo_central_t1_2": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t1_2",
+      "edge_Nassjo_central_Grimstorp_t1_8"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t1_2",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t1_8"
+  },
+  "block_Grimstorp_Nassjo_central_t1_3": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t1_3",
+      "edge_Nassjo_central_Grimstorp_t1_7"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t1_3",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t1_7"
+  },
+  "block_Grimstorp_Nassjo_central_t1_4": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t1_4",
+      "edge_Nassjo_central_Grimstorp_t1_6"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t1_4",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t1_6"
+  },
+  "block_Grimstorp_Nassjo_central_t1_5": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t1_5",
+      "edge_Nassjo_central_Grimstorp_t1_5"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t1_5",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t1_5"
+  },
+  "block_Grimstorp_Nassjo_central_t1_6": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t1_6",
+      "edge_Nassjo_central_Grimstorp_t1_4"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t1_6",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t1_4"
+  },
+  "block_Grimstorp_Nassjo_central_t1_7": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t1_7",
+      "edge_Nassjo_central_Grimstorp_t1_3"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t1_7",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t1_3"
+  },
+  "block_Grimstorp_Nassjo_central_t1_8": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t1_8",
+      "edge_Nassjo_central_Grimstorp_t1_2"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t1_8",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t1_2"
+  },
+  "block_Grimstorp_Nassjo_central_t1_9": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t1_9",
+      "edge_Nassjo_central_Grimstorp_t1_1"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t1_9",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t1_1"
+  },
+  "block_Grimstorp_Nassjo_central_t1_10": {
+    "type": "block",
+    "edges": [
+      "edge_Grimstorp_Nassjo_central_t1_10",
+      "edge_Nassjo_central_Grimstorp_t1_0"
+    ],
+    "forward_edge": "edge_Grimstorp_Nassjo_central_t1_10",
+    "reverse_edge": "edge_Nassjo_central_Grimstorp_t1_0"
+  },
+  "block_Bodafors_Grimstorp_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Bodafors_Grimstorp_t0_0",
+      "edge_Grimstorp_Bodafors_t0_5"
+    ],
+    "forward_edge": "edge_Bodafors_Grimstorp_t0_0",
+    "reverse_edge": "edge_Grimstorp_Bodafors_t0_5"
+  },
+  "block_Bodafors_Grimstorp_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Bodafors_Grimstorp_t0_1",
+      "edge_Grimstorp_Bodafors_t0_4"
+    ],
+    "forward_edge": "edge_Bodafors_Grimstorp_t0_1",
+    "reverse_edge": "edge_Grimstorp_Bodafors_t0_4"
+  },
+  "block_Bodafors_Grimstorp_t0_2": {
+    "type": "block",
+    "edges": [
+      "edge_Bodafors_Grimstorp_t0_2",
+      "edge_Grimstorp_Bodafors_t0_3"
+    ],
+    "forward_edge": "edge_Bodafors_Grimstorp_t0_2",
+    "reverse_edge": "edge_Grimstorp_Bodafors_t0_3"
+  },
+  "block_Bodafors_Grimstorp_t0_3": {
+    "type": "block",
+    "edges": [
+      "edge_Bodafors_Grimstorp_t0_3",
+      "edge_Grimstorp_Bodafors_t0_2"
+    ],
+    "forward_edge": "edge_Bodafors_Grimstorp_t0_3",
+    "reverse_edge": "edge_Grimstorp_Bodafors_t0_2"
+  },
+  "block_Bodafors_Grimstorp_t0_4": {
+    "type": "block",
+    "edges": [
+      "edge_Bodafors_Grimstorp_t0_4",
+      "edge_Grimstorp_Bodafors_t0_1"
+    ],
+    "forward_edge": "edge_Bodafors_Grimstorp_t0_4",
+    "reverse_edge": "edge_Grimstorp_Bodafors_t0_1"
+  },
+  "block_Bodafors_Grimstorp_t0_5": {
+    "type": "block",
+    "edges": [
+      "edge_Bodafors_Grimstorp_t0_5",
+      "edge_Grimstorp_Bodafors_t0_0"
+    ],
+    "forward_edge": "edge_Bodafors_Grimstorp_t0_5",
+    "reverse_edge": "edge_Grimstorp_Bodafors_t0_0"
+  },
+  "block_Bodafors_Grimstorp_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Bodafors_Grimstorp_t1_0",
+      "edge_Grimstorp_Bodafors_t1_5"
+    ],
+    "forward_edge": "edge_Bodafors_Grimstorp_t1_0",
+    "reverse_edge": "edge_Grimstorp_Bodafors_t1_5"
+  },
+  "block_Bodafors_Grimstorp_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Bodafors_Grimstorp_t1_1",
+      "edge_Grimstorp_Bodafors_t1_4"
+    ],
+    "forward_edge": "edge_Bodafors_Grimstorp_t1_1",
+    "reverse_edge": "edge_Grimstorp_Bodafors_t1_4"
+  },
+  "block_Bodafors_Grimstorp_t1_2": {
+    "type": "block",
+    "edges": [
+      "edge_Bodafors_Grimstorp_t1_2",
+      "edge_Grimstorp_Bodafors_t1_3"
+    ],
+    "forward_edge": "edge_Bodafors_Grimstorp_t1_2",
+    "reverse_edge": "edge_Grimstorp_Bodafors_t1_3"
+  },
+  "block_Bodafors_Grimstorp_t1_3": {
+    "type": "block",
+    "edges": [
+      "edge_Bodafors_Grimstorp_t1_3",
+      "edge_Grimstorp_Bodafors_t1_2"
+    ],
+    "forward_edge": "edge_Bodafors_Grimstorp_t1_3",
+    "reverse_edge": "edge_Grimstorp_Bodafors_t1_2"
+  },
+  "block_Bodafors_Grimstorp_t1_4": {
+    "type": "block",
+    "edges": [
+      "edge_Bodafors_Grimstorp_t1_4",
+      "edge_Grimstorp_Bodafors_t1_1"
+    ],
+    "forward_edge": "edge_Bodafors_Grimstorp_t1_4",
+    "reverse_edge": "edge_Grimstorp_Bodafors_t1_1"
+  },
+  "block_Bodafors_Grimstorp_t1_5": {
+    "type": "block",
+    "edges": [
+      "edge_Bodafors_Grimstorp_t1_5",
+      "edge_Grimstorp_Bodafors_t1_0"
+    ],
+    "forward_edge": "edge_Bodafors_Grimstorp_t1_5",
+    "reverse_edge": "edge_Grimstorp_Bodafors_t1_0"
+  },
+  "block_Bodafors_Ulvstorp_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Ulvstorp_Bodafors_t0_0",
+      "edge_Bodafors_Ulvstorp_t0_2"
+    ],
+    "reverse_edge": "edge_Ulvstorp_Bodafors_t0_0",
+    "forward_edge": "edge_Bodafors_Ulvstorp_t0_2"
+  },
+  "block_Bodafors_Ulvstorp_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Ulvstorp_Bodafors_t0_1",
+      "edge_Bodafors_Ulvstorp_t0_1"
+    ],
+    "reverse_edge": "edge_Ulvstorp_Bodafors_t0_1",
+    "forward_edge": "edge_Bodafors_Ulvstorp_t0_1"
+  },
+  "block_Bodafors_Ulvstorp_t0_2": {
+    "type": "block",
+    "edges": [
+      "edge_Ulvstorp_Bodafors_t0_2",
+      "edge_Bodafors_Ulvstorp_t0_0"
+    ],
+    "reverse_edge": "edge_Ulvstorp_Bodafors_t0_2",
+    "forward_edge": "edge_Bodafors_Ulvstorp_t0_0"
+  },
+  "block_Bodafors_Ulvstorp_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Ulvstorp_Bodafors_t1_0",
+      "edge_Bodafors_Ulvstorp_t1_2"
+    ],
+    "reverse_edge": "edge_Ulvstorp_Bodafors_t1_0",
+    "forward_edge": "edge_Bodafors_Ulvstorp_t1_2"
+  },
+  "block_Bodafors_Ulvstorp_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Ulvstorp_Bodafors_t1_1",
+      "edge_Bodafors_Ulvstorp_t1_1"
+    ],
+    "reverse_edge": "edge_Ulvstorp_Bodafors_t1_1",
+    "forward_edge": "edge_Bodafors_Ulvstorp_t1_1"
+  },
+  "block_Bodafors_Ulvstorp_t1_2": {
+    "type": "block",
+    "edges": [
+      "edge_Ulvstorp_Bodafors_t1_2",
+      "edge_Bodafors_Ulvstorp_t1_0"
+    ],
+    "reverse_edge": "edge_Ulvstorp_Bodafors_t1_2",
+    "forward_edge": "edge_Bodafors_Ulvstorp_t1_0"
+  },
+  "block_Fredriksdal_Nassjo_central_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Fredriksdal_Nassjo_central_t0_0",
+      "edge_Nassjo_central_Fredriksdal_t0_6"
+    ],
+    "forward_edge": "edge_Fredriksdal_Nassjo_central_t0_0",
+    "reverse_edge": "edge_Nassjo_central_Fredriksdal_t0_6"
+  },
+  "block_Fredriksdal_Nassjo_central_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Fredriksdal_Nassjo_central_t0_1",
+      "edge_Nassjo_central_Fredriksdal_t0_5"
+    ],
+    "forward_edge": "edge_Fredriksdal_Nassjo_central_t0_1",
+    "reverse_edge": "edge_Nassjo_central_Fredriksdal_t0_5"
+  },
+  "block_Fredriksdal_Nassjo_central_t0_2": {
+    "type": "block",
+    "edges": [
+      "edge_Fredriksdal_Nassjo_central_t0_2",
+      "edge_Nassjo_central_Fredriksdal_t0_4"
+    ],
+    "forward_edge": "edge_Fredriksdal_Nassjo_central_t0_2",
+    "reverse_edge": "edge_Nassjo_central_Fredriksdal_t0_4"
+  },
+  "block_Fredriksdal_Nassjo_central_t0_3": {
+    "type": "block",
+    "edges": [
+      "edge_Fredriksdal_Nassjo_central_t0_3",
+      "edge_Nassjo_central_Fredriksdal_t0_3"
+    ],
+    "forward_edge": "edge_Fredriksdal_Nassjo_central_t0_3",
+    "reverse_edge": "edge_Nassjo_central_Fredriksdal_t0_3"
+  },
+  "block_Fredriksdal_Nassjo_central_t0_4": {
+    "type": "block",
+    "edges": [
+      "edge_Fredriksdal_Nassjo_central_t0_4",
+      "edge_Nassjo_central_Fredriksdal_t0_2"
+    ],
+    "forward_edge": "edge_Fredriksdal_Nassjo_central_t0_4",
+    "reverse_edge": "edge_Nassjo_central_Fredriksdal_t0_2"
+  },
+  "block_Fredriksdal_Nassjo_central_t0_5": {
+    "type": "block",
+    "edges": [
+      "edge_Fredriksdal_Nassjo_central_t0_5",
+      "edge_Nassjo_central_Fredriksdal_t0_1"
+    ],
+    "forward_edge": "edge_Fredriksdal_Nassjo_central_t0_5",
+    "reverse_edge": "edge_Nassjo_central_Fredriksdal_t0_1"
+  },
+  "block_Fredriksdal_Nassjo_central_t0_6": {
+    "type": "block",
+    "edges": [
+      "edge_Fredriksdal_Nassjo_central_t0_6",
+      "edge_Nassjo_central_Fredriksdal_t0_0"
+    ],
+    "forward_edge": "edge_Fredriksdal_Nassjo_central_t0_6",
+    "reverse_edge": "edge_Nassjo_central_Fredriksdal_t0_0"
+  },
+  "block_Fredriksdal_Nassjo_central_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Fredriksdal_Nassjo_central_t1_0",
+      "edge_Nassjo_central_Fredriksdal_t1_6"
+    ],
+    "forward_edge": "edge_Fredriksdal_Nassjo_central_t1_0",
+    "reverse_edge": "edge_Nassjo_central_Fredriksdal_t1_6"
+  },
+  "block_Fredriksdal_Nassjo_central_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Fredriksdal_Nassjo_central_t1_1",
+      "edge_Nassjo_central_Fredriksdal_t1_5"
+    ],
+    "forward_edge": "edge_Fredriksdal_Nassjo_central_t1_1",
+    "reverse_edge": "edge_Nassjo_central_Fredriksdal_t1_5"
+  },
+  "block_Fredriksdal_Nassjo_central_t1_2": {
+    "type": "block",
+    "edges": [
+      "edge_Fredriksdal_Nassjo_central_t1_2",
+      "edge_Nassjo_central_Fredriksdal_t1_4"
+    ],
+    "forward_edge": "edge_Fredriksdal_Nassjo_central_t1_2",
+    "reverse_edge": "edge_Nassjo_central_Fredriksdal_t1_4"
+  },
+  "block_Fredriksdal_Nassjo_central_t1_3": {
+    "type": "block",
+    "edges": [
+      "edge_Fredriksdal_Nassjo_central_t1_3",
+      "edge_Nassjo_central_Fredriksdal_t1_3"
+    ],
+    "forward_edge": "edge_Fredriksdal_Nassjo_central_t1_3",
+    "reverse_edge": "edge_Nassjo_central_Fredriksdal_t1_3"
+  },
+  "block_Fredriksdal_Nassjo_central_t1_4": {
+    "type": "block",
+    "edges": [
+      "edge_Fredriksdal_Nassjo_central_t1_4",
+      "edge_Nassjo_central_Fredriksdal_t1_2"
+    ],
+    "forward_edge": "edge_Fredriksdal_Nassjo_central_t1_4",
+    "reverse_edge": "edge_Nassjo_central_Fredriksdal_t1_2"
+  },
+  "block_Fredriksdal_Nassjo_central_t1_5": {
+    "type": "block",
+    "edges": [
+      "edge_Fredriksdal_Nassjo_central_t1_5",
+      "edge_Nassjo_central_Fredriksdal_t1_1"
+    ],
+    "forward_edge": "edge_Fredriksdal_Nassjo_central_t1_5",
+    "reverse_edge": "edge_Nassjo_central_Fredriksdal_t1_1"
+  },
+  "block_Fredriksdal_Nassjo_central_t1_6": {
+    "type": "block",
+    "edges": [
+      "edge_Fredriksdal_Nassjo_central_t1_6",
+      "edge_Nassjo_central_Fredriksdal_t1_0"
+    ],
+    "forward_edge": "edge_Fredriksdal_Nassjo_central_t1_6",
+    "reverse_edge": "edge_Nassjo_central_Fredriksdal_t1_0"
+  },
+  "block_Fredriksdal_Stolpen_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Stolpen_Fredriksdal_t0_0",
+      "edge_Fredriksdal_Stolpen_t0_3"
+    ],
+    "reverse_edge": "edge_Stolpen_Fredriksdal_t0_0",
+    "forward_edge": "edge_Fredriksdal_Stolpen_t0_3"
+  },
+  "block_Fredriksdal_Stolpen_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Stolpen_Fredriksdal_t0_1",
+      "edge_Fredriksdal_Stolpen_t0_2"
+    ],
+    "reverse_edge": "edge_Stolpen_Fredriksdal_t0_1",
+    "forward_edge": "edge_Fredriksdal_Stolpen_t0_2"
+  },
+  "block_Fredriksdal_Stolpen_t0_2": {
+    "type": "block",
+    "edges": [
+      "edge_Stolpen_Fredriksdal_t0_2",
+      "edge_Fredriksdal_Stolpen_t0_1"
+    ],
+    "reverse_edge": "edge_Stolpen_Fredriksdal_t0_2",
+    "forward_edge": "edge_Fredriksdal_Stolpen_t0_1"
+  },
+  "block_Fredriksdal_Stolpen_t0_3": {
+    "type": "block",
+    "edges": [
+      "edge_Stolpen_Fredriksdal_t0_3",
+      "edge_Fredriksdal_Stolpen_t0_0"
+    ],
+    "reverse_edge": "edge_Stolpen_Fredriksdal_t0_3",
+    "forward_edge": "edge_Fredriksdal_Stolpen_t0_0"
+  },
+  "block_Fredriksdal_Stolpen_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Stolpen_Fredriksdal_t1_0",
+      "edge_Fredriksdal_Stolpen_t1_3"
+    ],
+    "reverse_edge": "edge_Stolpen_Fredriksdal_t1_0",
+    "forward_edge": "edge_Fredriksdal_Stolpen_t1_3"
+  },
+  "block_Fredriksdal_Stolpen_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Stolpen_Fredriksdal_t1_1",
+      "edge_Fredriksdal_Stolpen_t1_2"
+    ],
+    "reverse_edge": "edge_Stolpen_Fredriksdal_t1_1",
+    "forward_edge": "edge_Fredriksdal_Stolpen_t1_2"
+  },
+  "block_Fredriksdal_Stolpen_t1_2": {
+    "type": "block",
+    "edges": [
+      "edge_Stolpen_Fredriksdal_t1_2",
+      "edge_Fredriksdal_Stolpen_t1_1"
+    ],
+    "reverse_edge": "edge_Stolpen_Fredriksdal_t1_2",
+    "forward_edge": "edge_Fredriksdal_Stolpen_t1_1"
+  },
+  "block_Fredriksdal_Stolpen_t1_3": {
+    "type": "block",
+    "edges": [
+      "edge_Stolpen_Fredriksdal_t1_3",
+      "edge_Fredriksdal_Stolpen_t1_0"
+    ],
+    "reverse_edge": "edge_Stolpen_Fredriksdal_t1_3",
+    "forward_edge": "edge_Fredriksdal_Stolpen_t1_0"
+  },
+  "block_Malmback_Stolpen_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Malmback_Stolpen_t0_0",
+      "edge_Stolpen_Malmback_t0_5"
+    ],
+    "forward_edge": "edge_Malmback_Stolpen_t0_0",
+    "reverse_edge": "edge_Stolpen_Malmback_t0_5"
+  },
+  "block_Malmback_Stolpen_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Malmback_Stolpen_t0_1",
+      "edge_Stolpen_Malmback_t0_4"
+    ],
+    "forward_edge": "edge_Malmback_Stolpen_t0_1",
+    "reverse_edge": "edge_Stolpen_Malmback_t0_4"
+  },
+  "block_Malmback_Stolpen_t0_2": {
+    "type": "block",
+    "edges": [
+      "edge_Malmback_Stolpen_t0_2",
+      "edge_Stolpen_Malmback_t0_3"
+    ],
+    "forward_edge": "edge_Malmback_Stolpen_t0_2",
+    "reverse_edge": "edge_Stolpen_Malmback_t0_3"
+  },
+  "block_Malmback_Stolpen_t0_3": {
+    "type": "block",
+    "edges": [
+      "edge_Malmback_Stolpen_t0_3",
+      "edge_Stolpen_Malmback_t0_2"
+    ],
+    "forward_edge": "edge_Malmback_Stolpen_t0_3",
+    "reverse_edge": "edge_Stolpen_Malmback_t0_2"
+  },
+  "block_Malmback_Stolpen_t0_4": {
+    "type": "block",
+    "edges": [
+      "edge_Malmback_Stolpen_t0_4",
+      "edge_Stolpen_Malmback_t0_1"
+    ],
+    "forward_edge": "edge_Malmback_Stolpen_t0_4",
+    "reverse_edge": "edge_Stolpen_Malmback_t0_1"
+  },
+  "block_Malmback_Stolpen_t0_5": {
+    "type": "block",
+    "edges": [
+      "edge_Malmback_Stolpen_t0_5",
+      "edge_Stolpen_Malmback_t0_0"
+    ],
+    "forward_edge": "edge_Malmback_Stolpen_t0_5",
+    "reverse_edge": "edge_Stolpen_Malmback_t0_0"
+  },
+  "block_Malmback_Stolpen_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Malmback_Stolpen_t1_0",
+      "edge_Stolpen_Malmback_t1_5"
+    ],
+    "forward_edge": "edge_Malmback_Stolpen_t1_0",
+    "reverse_edge": "edge_Stolpen_Malmback_t1_5"
+  },
+  "block_Malmback_Stolpen_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Malmback_Stolpen_t1_1",
+      "edge_Stolpen_Malmback_t1_4"
+    ],
+    "forward_edge": "edge_Malmback_Stolpen_t1_1",
+    "reverse_edge": "edge_Stolpen_Malmback_t1_4"
+  },
+  "block_Malmback_Stolpen_t1_2": {
+    "type": "block",
+    "edges": [
+      "edge_Malmback_Stolpen_t1_2",
+      "edge_Stolpen_Malmback_t1_3"
+    ],
+    "forward_edge": "edge_Malmback_Stolpen_t1_2",
+    "reverse_edge": "edge_Stolpen_Malmback_t1_3"
+  },
+  "block_Malmback_Stolpen_t1_3": {
+    "type": "block",
+    "edges": [
+      "edge_Malmback_Stolpen_t1_3",
+      "edge_Stolpen_Malmback_t1_2"
+    ],
+    "forward_edge": "edge_Malmback_Stolpen_t1_3",
+    "reverse_edge": "edge_Stolpen_Malmback_t1_2"
+  },
+  "block_Malmback_Stolpen_t1_4": {
+    "type": "block",
+    "edges": [
+      "edge_Malmback_Stolpen_t1_4",
+      "edge_Stolpen_Malmback_t1_1"
+    ],
+    "forward_edge": "edge_Malmback_Stolpen_t1_4",
+    "reverse_edge": "edge_Stolpen_Malmback_t1_1"
+  },
+  "block_Malmback_Stolpen_t1_5": {
+    "type": "block",
+    "edges": [
+      "edge_Malmback_Stolpen_t1_5",
+      "edge_Stolpen_Malmback_t1_0"
+    ],
+    "forward_edge": "edge_Malmback_Stolpen_t1_5",
+    "reverse_edge": "edge_Stolpen_Malmback_t1_0"
+  },
+  "block_Ang_Nassjo_central_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t0_0",
+      "edge_Nassjo_central_Ang_t0_8"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t0_0",
+    "reverse_edge": "edge_Nassjo_central_Ang_t0_8"
+  },
+  "block_Ang_Nassjo_central_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t0_1",
+      "edge_Nassjo_central_Ang_t0_7"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t0_1",
+    "reverse_edge": "edge_Nassjo_central_Ang_t0_7"
+  },
+  "block_Ang_Nassjo_central_t0_2": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t0_2",
+      "edge_Nassjo_central_Ang_t0_6"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t0_2",
+    "reverse_edge": "edge_Nassjo_central_Ang_t0_6"
+  },
+  "block_Ang_Nassjo_central_t0_3": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t0_3",
+      "edge_Nassjo_central_Ang_t0_5"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t0_3",
+    "reverse_edge": "edge_Nassjo_central_Ang_t0_5"
+  },
+  "block_Ang_Nassjo_central_t0_4": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t0_4",
+      "edge_Nassjo_central_Ang_t0_4"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t0_4",
+    "reverse_edge": "edge_Nassjo_central_Ang_t0_4"
+  },
+  "block_Ang_Nassjo_central_t0_5": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t0_5",
+      "edge_Nassjo_central_Ang_t0_3"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t0_5",
+    "reverse_edge": "edge_Nassjo_central_Ang_t0_3"
+  },
+  "block_Ang_Nassjo_central_t0_6": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t0_6",
+      "edge_Nassjo_central_Ang_t0_2"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t0_6",
+    "reverse_edge": "edge_Nassjo_central_Ang_t0_2"
+  },
+  "block_Ang_Nassjo_central_t0_7": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t0_7",
+      "edge_Nassjo_central_Ang_t0_1"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t0_7",
+    "reverse_edge": "edge_Nassjo_central_Ang_t0_1"
+  },
+  "block_Ang_Nassjo_central_t0_8": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t0_8",
+      "edge_Nassjo_central_Ang_t0_0"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t0_8",
+    "reverse_edge": "edge_Nassjo_central_Ang_t0_0"
+  },
+  "block_Ang_Nassjo_central_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t1_0",
+      "edge_Nassjo_central_Ang_t1_8"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t1_0",
+    "reverse_edge": "edge_Nassjo_central_Ang_t1_8"
+  },
+  "block_Ang_Nassjo_central_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t1_1",
+      "edge_Nassjo_central_Ang_t1_7"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t1_1",
+    "reverse_edge": "edge_Nassjo_central_Ang_t1_7"
+  },
+  "block_Ang_Nassjo_central_t1_2": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t1_2",
+      "edge_Nassjo_central_Ang_t1_6"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t1_2",
+    "reverse_edge": "edge_Nassjo_central_Ang_t1_6"
+  },
+  "block_Ang_Nassjo_central_t1_3": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t1_3",
+      "edge_Nassjo_central_Ang_t1_5"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t1_3",
+    "reverse_edge": "edge_Nassjo_central_Ang_t1_5"
+  },
+  "block_Ang_Nassjo_central_t1_4": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t1_4",
+      "edge_Nassjo_central_Ang_t1_4"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t1_4",
+    "reverse_edge": "edge_Nassjo_central_Ang_t1_4"
+  },
+  "block_Ang_Nassjo_central_t1_5": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t1_5",
+      "edge_Nassjo_central_Ang_t1_3"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t1_5",
+    "reverse_edge": "edge_Nassjo_central_Ang_t1_3"
+  },
+  "block_Ang_Nassjo_central_t1_6": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t1_6",
+      "edge_Nassjo_central_Ang_t1_2"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t1_6",
+    "reverse_edge": "edge_Nassjo_central_Ang_t1_2"
+  },
+  "block_Ang_Nassjo_central_t1_7": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t1_7",
+      "edge_Nassjo_central_Ang_t1_1"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t1_7",
+    "reverse_edge": "edge_Nassjo_central_Ang_t1_1"
+  },
+  "block_Ang_Nassjo_central_t1_8": {
+    "type": "block",
+    "edges": [
+      "edge_Ang_Nassjo_central_t1_8",
+      "edge_Nassjo_central_Ang_t1_0"
+    ],
+    "forward_edge": "edge_Ang_Nassjo_central_t1_8",
+    "reverse_edge": "edge_Nassjo_central_Ang_t1_0"
+  },
+  "block_Ang_Krokesbo_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Krokesbo_Ang_t0_0",
+      "edge_Ang_Krokesbo_t0_3"
+    ],
+    "reverse_edge": "edge_Krokesbo_Ang_t0_0",
+    "forward_edge": "edge_Ang_Krokesbo_t0_3"
+  },
+  "block_Ang_Krokesbo_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Krokesbo_Ang_t0_1",
+      "edge_Ang_Krokesbo_t0_2"
+    ],
+    "reverse_edge": "edge_Krokesbo_Ang_t0_1",
+    "forward_edge": "edge_Ang_Krokesbo_t0_2"
+  },
+  "block_Ang_Krokesbo_t0_2": {
+    "type": "block",
+    "edges": [
+      "edge_Krokesbo_Ang_t0_2",
+      "edge_Ang_Krokesbo_t0_1"
+    ],
+    "reverse_edge": "edge_Krokesbo_Ang_t0_2",
+    "forward_edge": "edge_Ang_Krokesbo_t0_1"
+  },
+  "block_Ang_Krokesbo_t0_3": {
+    "type": "block",
+    "edges": [
+      "edge_Krokesbo_Ang_t0_3",
+      "edge_Ang_Krokesbo_t0_0"
+    ],
+    "reverse_edge": "edge_Krokesbo_Ang_t0_3",
+    "forward_edge": "edge_Ang_Krokesbo_t0_0"
+  },
+  "block_Ang_Krokesbo_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Krokesbo_Ang_t1_0",
+      "edge_Ang_Krokesbo_t1_3"
+    ],
+    "reverse_edge": "edge_Krokesbo_Ang_t1_0",
+    "forward_edge": "edge_Ang_Krokesbo_t1_3"
+  },
+  "block_Ang_Krokesbo_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Krokesbo_Ang_t1_1",
+      "edge_Ang_Krokesbo_t1_2"
+    ],
+    "reverse_edge": "edge_Krokesbo_Ang_t1_1",
+    "forward_edge": "edge_Ang_Krokesbo_t1_2"
+  },
+  "block_Ang_Krokesbo_t1_2": {
+    "type": "block",
+    "edges": [
+      "edge_Krokesbo_Ang_t1_2",
+      "edge_Ang_Krokesbo_t1_1"
+    ],
+    "reverse_edge": "edge_Krokesbo_Ang_t1_2",
+    "forward_edge": "edge_Ang_Krokesbo_t1_1"
+  },
+  "block_Ang_Krokesbo_t1_3": {
+    "type": "block",
+    "edges": [
+      "edge_Krokesbo_Ang_t1_3",
+      "edge_Ang_Krokesbo_t1_0"
+    ],
+    "reverse_edge": "edge_Krokesbo_Ang_t1_3",
+    "forward_edge": "edge_Ang_Krokesbo_t1_0"
+  },
+  "block_Forserum_Krokesbo_t0_0": {
+    "type": "block",
+    "edges": [
+      "edge_Forserum_Krokesbo_t0_0",
+      "edge_Krokesbo_Forserum_t0_1"
+    ],
+    "forward_edge": "edge_Forserum_Krokesbo_t0_0",
+    "reverse_edge": "edge_Krokesbo_Forserum_t0_1"
+  },
+  "block_Forserum_Krokesbo_t0_1": {
+    "type": "block",
+    "edges": [
+      "edge_Forserum_Krokesbo_t0_1",
+      "edge_Krokesbo_Forserum_t0_0"
+    ],
+    "forward_edge": "edge_Forserum_Krokesbo_t0_1",
+    "reverse_edge": "edge_Krokesbo_Forserum_t0_0"
+  },
+  "block_Forserum_Krokesbo_t1_0": {
+    "type": "block",
+    "edges": [
+      "edge_Forserum_Krokesbo_t1_0",
+      "edge_Krokesbo_Forserum_t1_1"
+    ],
+    "forward_edge": "edge_Forserum_Krokesbo_t1_0",
+    "reverse_edge": "edge_Krokesbo_Forserum_t1_1"
+  },
+  "block_Forserum_Krokesbo_t1_1": {
+    "type": "block",
+    "edges": [
+      "edge_Forserum_Krokesbo_t1_1",
+      "edge_Krokesbo_Forserum_t1_0"
+    ],
+    "forward_edge": "edge_Forserum_Krokesbo_t1_1",
+    "reverse_edge": "edge_Krokesbo_Forserum_t1_0"
+  },
+  "connector_Flisby_Vimnarp_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Flisby_Vimnarp_t0_1_to_block_Flisby_Vimnarp_t1_1",
+      "crossover_block_Flisby_Vimnarp_t1_1_to_block_Flisby_Vimnarp_t0_1",
+      "crossover_block_Vimnarp_Flisby_t0_10_to_block_Vimnarp_Flisby_t1_10",
+      "crossover_block_Vimnarp_Flisby_t1_10_to_block_Vimnarp_Flisby_t0_10"
+    ],
+    "between": [
+      "block_Flisby_Vimnarp_t0_1",
+      "block_Flisby_Vimnarp_t1_1",
+      "block_Vimnarp_Flisby_t0_10",
+      "block_Vimnarp_Flisby_t1_10"
+    ]
+  },
+  "connector_Flisby_Vimnarp_2": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Flisby_Vimnarp_t0_2_to_block_Flisby_Vimnarp_t1_2",
+      "crossover_block_Flisby_Vimnarp_t1_2_to_block_Flisby_Vimnarp_t0_2",
+      "crossover_block_Vimnarp_Flisby_t0_9_to_block_Vimnarp_Flisby_t1_9",
+      "crossover_block_Vimnarp_Flisby_t1_9_to_block_Vimnarp_Flisby_t0_9"
+    ],
+    "between": [
+      "block_Flisby_Vimnarp_t0_2",
+      "block_Flisby_Vimnarp_t1_2",
+      "block_Vimnarp_Flisby_t0_9",
+      "block_Vimnarp_Flisby_t1_9"
+    ]
+  },
+  "connector_Flisby_Vimnarp_3": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Flisby_Vimnarp_t0_3_to_block_Flisby_Vimnarp_t1_3",
+      "crossover_block_Flisby_Vimnarp_t1_3_to_block_Flisby_Vimnarp_t0_3",
+      "crossover_block_Vimnarp_Flisby_t0_8_to_block_Vimnarp_Flisby_t1_8",
+      "crossover_block_Vimnarp_Flisby_t1_8_to_block_Vimnarp_Flisby_t0_8"
+    ],
+    "between": [
+      "block_Flisby_Vimnarp_t0_3",
+      "block_Flisby_Vimnarp_t1_3",
+      "block_Vimnarp_Flisby_t0_8",
+      "block_Vimnarp_Flisby_t1_8"
+    ]
+  },
+  "connector_Flisby_Vimnarp_4": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Flisby_Vimnarp_t0_4_to_block_Flisby_Vimnarp_t1_4",
+      "crossover_block_Flisby_Vimnarp_t1_4_to_block_Flisby_Vimnarp_t0_4",
+      "crossover_block_Vimnarp_Flisby_t0_7_to_block_Vimnarp_Flisby_t1_7",
+      "crossover_block_Vimnarp_Flisby_t1_7_to_block_Vimnarp_Flisby_t0_7"
+    ],
+    "between": [
+      "block_Flisby_Vimnarp_t0_4",
+      "block_Flisby_Vimnarp_t1_4",
+      "block_Vimnarp_Flisby_t0_7",
+      "block_Vimnarp_Flisby_t1_7"
+    ]
+  },
+  "connector_Flisby_Vimnarp_5": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Flisby_Vimnarp_t0_5_to_block_Flisby_Vimnarp_t1_5",
+      "crossover_block_Flisby_Vimnarp_t1_5_to_block_Flisby_Vimnarp_t0_5",
+      "crossover_block_Vimnarp_Flisby_t0_6_to_block_Vimnarp_Flisby_t1_6",
+      "crossover_block_Vimnarp_Flisby_t1_6_to_block_Vimnarp_Flisby_t0_6"
+    ],
+    "between": [
+      "block_Flisby_Vimnarp_t0_5",
+      "block_Flisby_Vimnarp_t1_5",
+      "block_Vimnarp_Flisby_t0_6",
+      "block_Vimnarp_Flisby_t1_6"
+    ]
+  },
+  "connector_Flisby_Vimnarp_6": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Flisby_Vimnarp_t0_6_to_block_Flisby_Vimnarp_t1_6",
+      "crossover_block_Flisby_Vimnarp_t1_6_to_block_Flisby_Vimnarp_t0_6",
+      "crossover_block_Vimnarp_Flisby_t0_5_to_block_Vimnarp_Flisby_t1_5",
+      "crossover_block_Vimnarp_Flisby_t1_5_to_block_Vimnarp_Flisby_t0_5"
+    ],
+    "between": [
+      "block_Flisby_Vimnarp_t0_6",
+      "block_Flisby_Vimnarp_t1_6",
+      "block_Vimnarp_Flisby_t0_5",
+      "block_Vimnarp_Flisby_t1_5"
+    ]
+  },
+  "connector_Flisby_Vimnarp_7": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Flisby_Vimnarp_t0_7_to_block_Flisby_Vimnarp_t1_7",
+      "crossover_block_Flisby_Vimnarp_t1_7_to_block_Flisby_Vimnarp_t0_7",
+      "crossover_block_Vimnarp_Flisby_t0_4_to_block_Vimnarp_Flisby_t1_4",
+      "crossover_block_Vimnarp_Flisby_t1_4_to_block_Vimnarp_Flisby_t0_4"
+    ],
+    "between": [
+      "block_Flisby_Vimnarp_t0_7",
+      "block_Flisby_Vimnarp_t1_7",
+      "block_Vimnarp_Flisby_t0_4",
+      "block_Vimnarp_Flisby_t1_4"
+    ]
+  },
+  "connector_Flisby_Vimnarp_8": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Flisby_Vimnarp_t0_8_to_block_Flisby_Vimnarp_t1_8",
+      "crossover_block_Flisby_Vimnarp_t1_8_to_block_Flisby_Vimnarp_t0_8",
+      "crossover_block_Vimnarp_Flisby_t0_3_to_block_Vimnarp_Flisby_t1_3",
+      "crossover_block_Vimnarp_Flisby_t1_3_to_block_Vimnarp_Flisby_t0_3"
+    ],
+    "between": [
+      "block_Flisby_Vimnarp_t0_8",
+      "block_Flisby_Vimnarp_t1_8",
+      "block_Vimnarp_Flisby_t0_3",
+      "block_Vimnarp_Flisby_t1_3"
+    ]
+  },
+  "connector_Flisby_Vimnarp_9": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Flisby_Vimnarp_t0_9_to_block_Flisby_Vimnarp_t1_9",
+      "crossover_block_Flisby_Vimnarp_t1_9_to_block_Flisby_Vimnarp_t0_9",
+      "crossover_block_Vimnarp_Flisby_t0_2_to_block_Vimnarp_Flisby_t1_2",
+      "crossover_block_Vimnarp_Flisby_t1_2_to_block_Vimnarp_Flisby_t0_2"
+    ],
+    "between": [
+      "block_Flisby_Vimnarp_t0_9",
+      "block_Flisby_Vimnarp_t1_9",
+      "block_Vimnarp_Flisby_t0_2",
+      "block_Vimnarp_Flisby_t1_2"
+    ]
+  },
+  "connector_Flisby_Vimnarp_10": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Flisby_Vimnarp_t0_10_to_block_Flisby_Vimnarp_t1_10",
+      "crossover_block_Flisby_Vimnarp_t1_10_to_block_Flisby_Vimnarp_t0_10",
+      "crossover_block_Vimnarp_Flisby_t0_1_to_block_Vimnarp_Flisby_t1_1",
+      "crossover_block_Vimnarp_Flisby_t1_1_to_block_Vimnarp_Flisby_t0_1"
+    ],
+    "between": [
+      "block_Flisby_Vimnarp_t0_10",
+      "block_Flisby_Vimnarp_t1_10",
+      "block_Vimnarp_Flisby_t0_1",
+      "block_Vimnarp_Flisby_t1_1"
+    ]
+  },
+  "connector_Gamlarp_Vimnarp_2": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Gamlarp_Vimnarp_t0_2_to_block_Gamlarp_Vimnarp_t1_2",
+      "crossover_block_Gamlarp_Vimnarp_t1_2_to_block_Gamlarp_Vimnarp_t0_2",
+      "crossover_block_Vimnarp_Gamlarp_t0_1_to_block_Vimnarp_Gamlarp_t1_1",
+      "crossover_block_Vimnarp_Gamlarp_t1_1_to_block_Vimnarp_Gamlarp_t0_1"
+    ],
+    "between": [
+      "block_Gamlarp_Vimnarp_t0_2",
+      "block_Gamlarp_Vimnarp_t1_2",
+      "block_Vimnarp_Gamlarp_t0_1",
+      "block_Vimnarp_Gamlarp_t1_1"
+    ]
+  },
+  "connector_Gamlarp_Vimnarp_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Gamlarp_Vimnarp_t0_1_to_block_Gamlarp_Vimnarp_t1_1",
+      "crossover_block_Gamlarp_Vimnarp_t1_1_to_block_Gamlarp_Vimnarp_t0_1",
+      "crossover_block_Vimnarp_Gamlarp_t0_2_to_block_Vimnarp_Gamlarp_t1_2",
+      "crossover_block_Vimnarp_Gamlarp_t1_2_to_block_Vimnarp_Gamlarp_t0_2"
+    ],
+    "between": [
+      "block_Gamlarp_Vimnarp_t0_1",
+      "block_Gamlarp_Vimnarp_t1_1",
+      "block_Vimnarp_Gamlarp_t0_2",
+      "block_Vimnarp_Gamlarp_t1_2"
+    ]
+  },
+  "connector_Gamlarp_Nassjo_central_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Gamlarp_Nassjo_central_t0_1_to_block_Gamlarp_Nassjo_central_t1_1",
+      "crossover_block_Gamlarp_Nassjo_central_t1_1_to_block_Gamlarp_Nassjo_central_t0_1",
+      "crossover_block_Nassjo_central_Gamlarp_t0_2_to_block_Nassjo_central_Gamlarp_t1_2",
+      "crossover_block_Nassjo_central_Gamlarp_t1_2_to_block_Nassjo_central_Gamlarp_t0_2"
+    ],
+    "between": [
+      "block_Gamlarp_Nassjo_central_t0_1",
+      "block_Gamlarp_Nassjo_central_t1_1",
+      "block_Nassjo_central_Gamlarp_t0_2",
+      "block_Nassjo_central_Gamlarp_t1_2"
+    ]
+  },
+  "connector_Gamlarp_Nassjo_central_2": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Gamlarp_Nassjo_central_t0_2_to_block_Gamlarp_Nassjo_central_t1_2",
+      "crossover_block_Gamlarp_Nassjo_central_t1_2_to_block_Gamlarp_Nassjo_central_t0_2",
+      "crossover_block_Nassjo_central_Gamlarp_t0_1_to_block_Nassjo_central_Gamlarp_t1_1",
+      "crossover_block_Nassjo_central_Gamlarp_t1_1_to_block_Nassjo_central_Gamlarp_t0_1"
+    ],
+    "between": [
+      "block_Gamlarp_Nassjo_central_t0_2",
+      "block_Gamlarp_Nassjo_central_t1_2",
+      "block_Nassjo_central_Gamlarp_t0_1",
+      "block_Nassjo_central_Gamlarp_t1_1"
+    ]
+  },
+  "connector_Brinellskolan_Nassjo_central_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Brinellskolan_Nassjo_central_t0_1_to_block_Brinellskolan_Nassjo_central_t1_1",
+      "crossover_block_Brinellskolan_Nassjo_central_t1_1_to_block_Brinellskolan_Nassjo_central_t0_1",
+      "crossover_block_Nassjo_central_Brinellskolan_t0_1_to_block_Nassjo_central_Brinellskolan_t1_1",
+      "crossover_block_Nassjo_central_Brinellskolan_t1_1_to_block_Nassjo_central_Brinellskolan_t0_1"
+    ],
+    "between": [
+      "block_Brinellskolan_Nassjo_central_t0_1",
+      "block_Brinellskolan_Nassjo_central_t1_1",
+      "block_Nassjo_central_Brinellskolan_t0_1",
+      "block_Nassjo_central_Brinellskolan_t1_1"
+    ]
+  },
+  "connector_Brinellskolan_Ormaryd_7": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Brinellskolan_Ormaryd_t0_7_to_block_Brinellskolan_Ormaryd_t1_7",
+      "crossover_block_Brinellskolan_Ormaryd_t1_7_to_block_Brinellskolan_Ormaryd_t0_7",
+      "crossover_block_Ormaryd_Brinellskolan_t0_1_to_block_Ormaryd_Brinellskolan_t1_1",
+      "crossover_block_Ormaryd_Brinellskolan_t1_1_to_block_Ormaryd_Brinellskolan_t0_1"
+    ],
+    "between": [
+      "block_Brinellskolan_Ormaryd_t0_7",
+      "block_Brinellskolan_Ormaryd_t1_7",
+      "block_Ormaryd_Brinellskolan_t0_1",
+      "block_Ormaryd_Brinellskolan_t1_1"
+    ]
+  },
+  "connector_Brinellskolan_Ormaryd_6": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Brinellskolan_Ormaryd_t0_6_to_block_Brinellskolan_Ormaryd_t1_6",
+      "crossover_block_Brinellskolan_Ormaryd_t1_6_to_block_Brinellskolan_Ormaryd_t0_6",
+      "crossover_block_Ormaryd_Brinellskolan_t0_2_to_block_Ormaryd_Brinellskolan_t1_2",
+      "crossover_block_Ormaryd_Brinellskolan_t1_2_to_block_Ormaryd_Brinellskolan_t0_2"
+    ],
+    "between": [
+      "block_Brinellskolan_Ormaryd_t0_6",
+      "block_Brinellskolan_Ormaryd_t1_6",
+      "block_Ormaryd_Brinellskolan_t0_2",
+      "block_Ormaryd_Brinellskolan_t1_2"
+    ]
+  },
+  "connector_Brinellskolan_Ormaryd_5": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Brinellskolan_Ormaryd_t0_5_to_block_Brinellskolan_Ormaryd_t1_5",
+      "crossover_block_Brinellskolan_Ormaryd_t1_5_to_block_Brinellskolan_Ormaryd_t0_5",
+      "crossover_block_Ormaryd_Brinellskolan_t0_3_to_block_Ormaryd_Brinellskolan_t1_3",
+      "crossover_block_Ormaryd_Brinellskolan_t1_3_to_block_Ormaryd_Brinellskolan_t0_3"
+    ],
+    "between": [
+      "block_Brinellskolan_Ormaryd_t0_5",
+      "block_Brinellskolan_Ormaryd_t1_5",
+      "block_Ormaryd_Brinellskolan_t0_3",
+      "block_Ormaryd_Brinellskolan_t1_3"
+    ]
+  },
+  "connector_Brinellskolan_Ormaryd_4": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Brinellskolan_Ormaryd_t0_4_to_block_Brinellskolan_Ormaryd_t1_4",
+      "crossover_block_Brinellskolan_Ormaryd_t1_4_to_block_Brinellskolan_Ormaryd_t0_4",
+      "crossover_block_Ormaryd_Brinellskolan_t0_4_to_block_Ormaryd_Brinellskolan_t1_4",
+      "crossover_block_Ormaryd_Brinellskolan_t1_4_to_block_Ormaryd_Brinellskolan_t0_4"
+    ],
+    "between": [
+      "block_Brinellskolan_Ormaryd_t0_4",
+      "block_Brinellskolan_Ormaryd_t1_4",
+      "block_Ormaryd_Brinellskolan_t0_4",
+      "block_Ormaryd_Brinellskolan_t1_4"
+    ]
+  },
+  "connector_Brinellskolan_Ormaryd_3": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Brinellskolan_Ormaryd_t0_3_to_block_Brinellskolan_Ormaryd_t1_3",
+      "crossover_block_Brinellskolan_Ormaryd_t1_3_to_block_Brinellskolan_Ormaryd_t0_3",
+      "crossover_block_Ormaryd_Brinellskolan_t0_5_to_block_Ormaryd_Brinellskolan_t1_5",
+      "crossover_block_Ormaryd_Brinellskolan_t1_5_to_block_Ormaryd_Brinellskolan_t0_5"
+    ],
+    "between": [
+      "block_Brinellskolan_Ormaryd_t0_3",
+      "block_Brinellskolan_Ormaryd_t1_3",
+      "block_Ormaryd_Brinellskolan_t0_5",
+      "block_Ormaryd_Brinellskolan_t1_5"
+    ]
+  },
+  "connector_Brinellskolan_Ormaryd_2": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Brinellskolan_Ormaryd_t0_2_to_block_Brinellskolan_Ormaryd_t1_2",
+      "crossover_block_Brinellskolan_Ormaryd_t1_2_to_block_Brinellskolan_Ormaryd_t0_2",
+      "crossover_block_Ormaryd_Brinellskolan_t0_6_to_block_Ormaryd_Brinellskolan_t1_6",
+      "crossover_block_Ormaryd_Brinellskolan_t1_6_to_block_Ormaryd_Brinellskolan_t0_6"
+    ],
+    "between": [
+      "block_Brinellskolan_Ormaryd_t0_2",
+      "block_Brinellskolan_Ormaryd_t1_2",
+      "block_Ormaryd_Brinellskolan_t0_6",
+      "block_Ormaryd_Brinellskolan_t1_6"
+    ]
+  },
+  "connector_Brinellskolan_Ormaryd_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Brinellskolan_Ormaryd_t0_1_to_block_Brinellskolan_Ormaryd_t1_1",
+      "crossover_block_Brinellskolan_Ormaryd_t1_1_to_block_Brinellskolan_Ormaryd_t0_1",
+      "crossover_block_Ormaryd_Brinellskolan_t0_7_to_block_Ormaryd_Brinellskolan_t1_7",
+      "crossover_block_Ormaryd_Brinellskolan_t1_7_to_block_Ormaryd_Brinellskolan_t0_7"
+    ],
+    "between": [
+      "block_Brinellskolan_Ormaryd_t0_1",
+      "block_Brinellskolan_Ormaryd_t1_1",
+      "block_Ormaryd_Brinellskolan_t0_7",
+      "block_Ormaryd_Brinellskolan_t1_7"
+    ]
+  },
+  "connector_Eksjo_Ormaryd_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Eksjo_Ormaryd_t0_1_to_block_Eksjo_Ormaryd_t1_1",
+      "crossover_block_Eksjo_Ormaryd_t1_1_to_block_Eksjo_Ormaryd_t0_1",
+      "crossover_block_Ormaryd_Eksjo_t0_8_to_block_Ormaryd_Eksjo_t1_8",
+      "crossover_block_Ormaryd_Eksjo_t1_8_to_block_Ormaryd_Eksjo_t0_8"
+    ],
+    "between": [
+      "block_Eksjo_Ormaryd_t0_1",
+      "block_Eksjo_Ormaryd_t1_1",
+      "block_Ormaryd_Eksjo_t0_8",
+      "block_Ormaryd_Eksjo_t1_8"
+    ]
+  },
+  "connector_Eksjo_Ormaryd_2": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Eksjo_Ormaryd_t0_2_to_block_Eksjo_Ormaryd_t1_2",
+      "crossover_block_Eksjo_Ormaryd_t1_2_to_block_Eksjo_Ormaryd_t0_2",
+      "crossover_block_Ormaryd_Eksjo_t0_7_to_block_Ormaryd_Eksjo_t1_7",
+      "crossover_block_Ormaryd_Eksjo_t1_7_to_block_Ormaryd_Eksjo_t0_7"
+    ],
+    "between": [
+      "block_Eksjo_Ormaryd_t0_2",
+      "block_Eksjo_Ormaryd_t1_2",
+      "block_Ormaryd_Eksjo_t0_7",
+      "block_Ormaryd_Eksjo_t1_7"
+    ]
+  },
+  "connector_Eksjo_Ormaryd_3": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Eksjo_Ormaryd_t0_3_to_block_Eksjo_Ormaryd_t1_3",
+      "crossover_block_Eksjo_Ormaryd_t1_3_to_block_Eksjo_Ormaryd_t0_3",
+      "crossover_block_Ormaryd_Eksjo_t0_6_to_block_Ormaryd_Eksjo_t1_6",
+      "crossover_block_Ormaryd_Eksjo_t1_6_to_block_Ormaryd_Eksjo_t0_6"
+    ],
+    "between": [
+      "block_Eksjo_Ormaryd_t0_3",
+      "block_Eksjo_Ormaryd_t1_3",
+      "block_Ormaryd_Eksjo_t0_6",
+      "block_Ormaryd_Eksjo_t1_6"
+    ]
+  },
+  "connector_Eksjo_Ormaryd_4": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Eksjo_Ormaryd_t0_4_to_block_Eksjo_Ormaryd_t1_4",
+      "crossover_block_Eksjo_Ormaryd_t1_4_to_block_Eksjo_Ormaryd_t0_4",
+      "crossover_block_Ormaryd_Eksjo_t0_5_to_block_Ormaryd_Eksjo_t1_5",
+      "crossover_block_Ormaryd_Eksjo_t1_5_to_block_Ormaryd_Eksjo_t0_5"
+    ],
+    "between": [
+      "block_Eksjo_Ormaryd_t0_4",
+      "block_Eksjo_Ormaryd_t1_4",
+      "block_Ormaryd_Eksjo_t0_5",
+      "block_Ormaryd_Eksjo_t1_5"
+    ]
+  },
+  "connector_Eksjo_Ormaryd_5": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Eksjo_Ormaryd_t0_5_to_block_Eksjo_Ormaryd_t1_5",
+      "crossover_block_Eksjo_Ormaryd_t1_5_to_block_Eksjo_Ormaryd_t0_5",
+      "crossover_block_Ormaryd_Eksjo_t0_4_to_block_Ormaryd_Eksjo_t1_4",
+      "crossover_block_Ormaryd_Eksjo_t1_4_to_block_Ormaryd_Eksjo_t0_4"
+    ],
+    "between": [
+      "block_Eksjo_Ormaryd_t0_5",
+      "block_Eksjo_Ormaryd_t1_5",
+      "block_Ormaryd_Eksjo_t0_4",
+      "block_Ormaryd_Eksjo_t1_4"
+    ]
+  },
+  "connector_Eksjo_Ormaryd_6": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Eksjo_Ormaryd_t0_6_to_block_Eksjo_Ormaryd_t1_6",
+      "crossover_block_Eksjo_Ormaryd_t1_6_to_block_Eksjo_Ormaryd_t0_6",
+      "crossover_block_Ormaryd_Eksjo_t0_3_to_block_Ormaryd_Eksjo_t1_3",
+      "crossover_block_Ormaryd_Eksjo_t1_3_to_block_Ormaryd_Eksjo_t0_3"
+    ],
+    "between": [
+      "block_Eksjo_Ormaryd_t0_6",
+      "block_Eksjo_Ormaryd_t1_6",
+      "block_Ormaryd_Eksjo_t0_3",
+      "block_Ormaryd_Eksjo_t1_3"
+    ]
+  },
+  "connector_Eksjo_Ormaryd_7": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Eksjo_Ormaryd_t0_7_to_block_Eksjo_Ormaryd_t1_7",
+      "crossover_block_Eksjo_Ormaryd_t1_7_to_block_Eksjo_Ormaryd_t0_7",
+      "crossover_block_Ormaryd_Eksjo_t0_2_to_block_Ormaryd_Eksjo_t1_2",
+      "crossover_block_Ormaryd_Eksjo_t1_2_to_block_Ormaryd_Eksjo_t0_2"
+    ],
+    "between": [
+      "block_Eksjo_Ormaryd_t0_7",
+      "block_Eksjo_Ormaryd_t1_7",
+      "block_Ormaryd_Eksjo_t0_2",
+      "block_Ormaryd_Eksjo_t1_2"
+    ]
+  },
+  "connector_Eksjo_Ormaryd_8": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Eksjo_Ormaryd_t0_8_to_block_Eksjo_Ormaryd_t1_8",
+      "crossover_block_Eksjo_Ormaryd_t1_8_to_block_Eksjo_Ormaryd_t0_8",
+      "crossover_block_Ormaryd_Eksjo_t0_1_to_block_Ormaryd_Eksjo_t1_1",
+      "crossover_block_Ormaryd_Eksjo_t1_1_to_block_Ormaryd_Eksjo_t0_1"
+    ],
+    "between": [
+      "block_Eksjo_Ormaryd_t0_8",
+      "block_Eksjo_Ormaryd_t1_8",
+      "block_Ormaryd_Eksjo_t0_1",
+      "block_Ormaryd_Eksjo_t1_1"
+    ]
+  },
+  "connector_Nassjo_central_Stensjon_10": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Nassjo_central_Stensjon_t0_10_to_block_Nassjo_central_Stensjon_t1_10",
+      "crossover_block_Nassjo_central_Stensjon_t1_10_to_block_Nassjo_central_Stensjon_t0_10",
+      "crossover_block_Stensjon_Nassjo_central_t0_1_to_block_Stensjon_Nassjo_central_t1_1",
+      "crossover_block_Stensjon_Nassjo_central_t1_1_to_block_Stensjon_Nassjo_central_t0_1"
+    ],
+    "between": [
+      "block_Nassjo_central_Stensjon_t0_10",
+      "block_Nassjo_central_Stensjon_t1_10",
+      "block_Stensjon_Nassjo_central_t0_1",
+      "block_Stensjon_Nassjo_central_t1_1"
+    ]
+  },
+  "connector_Nassjo_central_Stensjon_9": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Nassjo_central_Stensjon_t0_9_to_block_Nassjo_central_Stensjon_t1_9",
+      "crossover_block_Nassjo_central_Stensjon_t1_9_to_block_Nassjo_central_Stensjon_t0_9",
+      "crossover_block_Stensjon_Nassjo_central_t0_2_to_block_Stensjon_Nassjo_central_t1_2",
+      "crossover_block_Stensjon_Nassjo_central_t1_2_to_block_Stensjon_Nassjo_central_t0_2"
+    ],
+    "between": [
+      "block_Nassjo_central_Stensjon_t0_9",
+      "block_Nassjo_central_Stensjon_t1_9",
+      "block_Stensjon_Nassjo_central_t0_2",
+      "block_Stensjon_Nassjo_central_t1_2"
+    ]
+  },
+  "connector_Nassjo_central_Stensjon_8": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Nassjo_central_Stensjon_t0_8_to_block_Nassjo_central_Stensjon_t1_8",
+      "crossover_block_Nassjo_central_Stensjon_t1_8_to_block_Nassjo_central_Stensjon_t0_8",
+      "crossover_block_Stensjon_Nassjo_central_t0_3_to_block_Stensjon_Nassjo_central_t1_3",
+      "crossover_block_Stensjon_Nassjo_central_t1_3_to_block_Stensjon_Nassjo_central_t0_3"
+    ],
+    "between": [
+      "block_Nassjo_central_Stensjon_t0_8",
+      "block_Nassjo_central_Stensjon_t1_8",
+      "block_Stensjon_Nassjo_central_t0_3",
+      "block_Stensjon_Nassjo_central_t1_3"
+    ]
+  },
+  "connector_Nassjo_central_Stensjon_7": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Nassjo_central_Stensjon_t0_7_to_block_Nassjo_central_Stensjon_t1_7",
+      "crossover_block_Nassjo_central_Stensjon_t1_7_to_block_Nassjo_central_Stensjon_t0_7",
+      "crossover_block_Stensjon_Nassjo_central_t0_4_to_block_Stensjon_Nassjo_central_t1_4",
+      "crossover_block_Stensjon_Nassjo_central_t1_4_to_block_Stensjon_Nassjo_central_t0_4"
+    ],
+    "between": [
+      "block_Nassjo_central_Stensjon_t0_7",
+      "block_Nassjo_central_Stensjon_t1_7",
+      "block_Stensjon_Nassjo_central_t0_4",
+      "block_Stensjon_Nassjo_central_t1_4"
+    ]
+  },
+  "connector_Nassjo_central_Stensjon_6": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Nassjo_central_Stensjon_t0_6_to_block_Nassjo_central_Stensjon_t1_6",
+      "crossover_block_Nassjo_central_Stensjon_t1_6_to_block_Nassjo_central_Stensjon_t0_6",
+      "crossover_block_Stensjon_Nassjo_central_t0_5_to_block_Stensjon_Nassjo_central_t1_5",
+      "crossover_block_Stensjon_Nassjo_central_t1_5_to_block_Stensjon_Nassjo_central_t0_5"
+    ],
+    "between": [
+      "block_Nassjo_central_Stensjon_t0_6",
+      "block_Nassjo_central_Stensjon_t1_6",
+      "block_Stensjon_Nassjo_central_t0_5",
+      "block_Stensjon_Nassjo_central_t1_5"
+    ]
+  },
+  "connector_Nassjo_central_Stensjon_5": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Nassjo_central_Stensjon_t0_5_to_block_Nassjo_central_Stensjon_t1_5",
+      "crossover_block_Nassjo_central_Stensjon_t1_5_to_block_Nassjo_central_Stensjon_t0_5",
+      "crossover_block_Stensjon_Nassjo_central_t0_6_to_block_Stensjon_Nassjo_central_t1_6",
+      "crossover_block_Stensjon_Nassjo_central_t1_6_to_block_Stensjon_Nassjo_central_t0_6"
+    ],
+    "between": [
+      "block_Nassjo_central_Stensjon_t0_5",
+      "block_Nassjo_central_Stensjon_t1_5",
+      "block_Stensjon_Nassjo_central_t0_6",
+      "block_Stensjon_Nassjo_central_t1_6"
+    ]
+  },
+  "connector_Nassjo_central_Stensjon_4": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Nassjo_central_Stensjon_t0_4_to_block_Nassjo_central_Stensjon_t1_4",
+      "crossover_block_Nassjo_central_Stensjon_t1_4_to_block_Nassjo_central_Stensjon_t0_4",
+      "crossover_block_Stensjon_Nassjo_central_t0_7_to_block_Stensjon_Nassjo_central_t1_7",
+      "crossover_block_Stensjon_Nassjo_central_t1_7_to_block_Stensjon_Nassjo_central_t0_7"
+    ],
+    "between": [
+      "block_Nassjo_central_Stensjon_t0_4",
+      "block_Nassjo_central_Stensjon_t1_4",
+      "block_Stensjon_Nassjo_central_t0_7",
+      "block_Stensjon_Nassjo_central_t1_7"
+    ]
+  },
+  "connector_Nassjo_central_Stensjon_3": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Nassjo_central_Stensjon_t0_3_to_block_Nassjo_central_Stensjon_t1_3",
+      "crossover_block_Nassjo_central_Stensjon_t1_3_to_block_Nassjo_central_Stensjon_t0_3",
+      "crossover_block_Stensjon_Nassjo_central_t0_8_to_block_Stensjon_Nassjo_central_t1_8",
+      "crossover_block_Stensjon_Nassjo_central_t1_8_to_block_Stensjon_Nassjo_central_t0_8"
+    ],
+    "between": [
+      "block_Nassjo_central_Stensjon_t0_3",
+      "block_Nassjo_central_Stensjon_t1_3",
+      "block_Stensjon_Nassjo_central_t0_8",
+      "block_Stensjon_Nassjo_central_t1_8"
+    ]
+  },
+  "connector_Nassjo_central_Stensjon_2": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Nassjo_central_Stensjon_t0_2_to_block_Nassjo_central_Stensjon_t1_2",
+      "crossover_block_Nassjo_central_Stensjon_t1_2_to_block_Nassjo_central_Stensjon_t0_2",
+      "crossover_block_Stensjon_Nassjo_central_t0_9_to_block_Stensjon_Nassjo_central_t1_9",
+      "crossover_block_Stensjon_Nassjo_central_t1_9_to_block_Stensjon_Nassjo_central_t0_9"
+    ],
+    "between": [
+      "block_Nassjo_central_Stensjon_t0_2",
+      "block_Nassjo_central_Stensjon_t1_2",
+      "block_Stensjon_Nassjo_central_t0_9",
+      "block_Stensjon_Nassjo_central_t1_9"
+    ]
+  },
+  "connector_Nassjo_central_Stensjon_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Nassjo_central_Stensjon_t0_1_to_block_Nassjo_central_Stensjon_t1_1",
+      "crossover_block_Nassjo_central_Stensjon_t1_1_to_block_Nassjo_central_Stensjon_t0_1",
+      "crossover_block_Stensjon_Nassjo_central_t0_10_to_block_Stensjon_Nassjo_central_t1_10",
+      "crossover_block_Stensjon_Nassjo_central_t1_10_to_block_Stensjon_Nassjo_central_t0_10"
+    ],
+    "between": [
+      "block_Nassjo_central_Stensjon_t0_1",
+      "block_Nassjo_central_Stensjon_t1_1",
+      "block_Stensjon_Nassjo_central_t0_10",
+      "block_Stensjon_Nassjo_central_t1_10"
+    ]
+  },
+  "connector_Bjorkoby_Stensjon_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bjorkoby_Stensjon_t0_1_to_block_Bjorkoby_Stensjon_t1_1",
+      "crossover_block_Bjorkoby_Stensjon_t1_1_to_block_Bjorkoby_Stensjon_t0_1",
+      "crossover_block_Stensjon_Bjorkoby_t0_8_to_block_Stensjon_Bjorkoby_t1_8",
+      "crossover_block_Stensjon_Bjorkoby_t1_8_to_block_Stensjon_Bjorkoby_t0_8"
+    ],
+    "between": [
+      "block_Bjorkoby_Stensjon_t0_1",
+      "block_Bjorkoby_Stensjon_t1_1",
+      "block_Stensjon_Bjorkoby_t0_8",
+      "block_Stensjon_Bjorkoby_t1_8"
+    ]
+  },
+  "connector_Bjorkoby_Stensjon_2": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bjorkoby_Stensjon_t0_2_to_block_Bjorkoby_Stensjon_t1_2",
+      "crossover_block_Bjorkoby_Stensjon_t1_2_to_block_Bjorkoby_Stensjon_t0_2",
+      "crossover_block_Stensjon_Bjorkoby_t0_7_to_block_Stensjon_Bjorkoby_t1_7",
+      "crossover_block_Stensjon_Bjorkoby_t1_7_to_block_Stensjon_Bjorkoby_t0_7"
+    ],
+    "between": [
+      "block_Bjorkoby_Stensjon_t0_2",
+      "block_Bjorkoby_Stensjon_t1_2",
+      "block_Stensjon_Bjorkoby_t0_7",
+      "block_Stensjon_Bjorkoby_t1_7"
+    ]
+  },
+  "connector_Bjorkoby_Stensjon_3": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bjorkoby_Stensjon_t0_3_to_block_Bjorkoby_Stensjon_t1_3",
+      "crossover_block_Bjorkoby_Stensjon_t1_3_to_block_Bjorkoby_Stensjon_t0_3",
+      "crossover_block_Stensjon_Bjorkoby_t0_6_to_block_Stensjon_Bjorkoby_t1_6",
+      "crossover_block_Stensjon_Bjorkoby_t1_6_to_block_Stensjon_Bjorkoby_t0_6"
+    ],
+    "between": [
+      "block_Bjorkoby_Stensjon_t0_3",
+      "block_Bjorkoby_Stensjon_t1_3",
+      "block_Stensjon_Bjorkoby_t0_6",
+      "block_Stensjon_Bjorkoby_t1_6"
+    ]
+  },
+  "connector_Bjorkoby_Stensjon_4": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bjorkoby_Stensjon_t0_4_to_block_Bjorkoby_Stensjon_t1_4",
+      "crossover_block_Bjorkoby_Stensjon_t1_4_to_block_Bjorkoby_Stensjon_t0_4",
+      "crossover_block_Stensjon_Bjorkoby_t0_5_to_block_Stensjon_Bjorkoby_t1_5",
+      "crossover_block_Stensjon_Bjorkoby_t1_5_to_block_Stensjon_Bjorkoby_t0_5"
+    ],
+    "between": [
+      "block_Bjorkoby_Stensjon_t0_4",
+      "block_Bjorkoby_Stensjon_t1_4",
+      "block_Stensjon_Bjorkoby_t0_5",
+      "block_Stensjon_Bjorkoby_t1_5"
+    ]
+  },
+  "connector_Bjorkoby_Stensjon_5": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bjorkoby_Stensjon_t0_5_to_block_Bjorkoby_Stensjon_t1_5",
+      "crossover_block_Bjorkoby_Stensjon_t1_5_to_block_Bjorkoby_Stensjon_t0_5",
+      "crossover_block_Stensjon_Bjorkoby_t0_4_to_block_Stensjon_Bjorkoby_t1_4",
+      "crossover_block_Stensjon_Bjorkoby_t1_4_to_block_Stensjon_Bjorkoby_t0_4"
+    ],
+    "between": [
+      "block_Bjorkoby_Stensjon_t0_5",
+      "block_Bjorkoby_Stensjon_t1_5",
+      "block_Stensjon_Bjorkoby_t0_4",
+      "block_Stensjon_Bjorkoby_t1_4"
+    ]
+  },
+  "connector_Bjorkoby_Stensjon_6": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bjorkoby_Stensjon_t0_6_to_block_Bjorkoby_Stensjon_t1_6",
+      "crossover_block_Bjorkoby_Stensjon_t1_6_to_block_Bjorkoby_Stensjon_t0_6",
+      "crossover_block_Stensjon_Bjorkoby_t0_3_to_block_Stensjon_Bjorkoby_t1_3",
+      "crossover_block_Stensjon_Bjorkoby_t1_3_to_block_Stensjon_Bjorkoby_t0_3"
+    ],
+    "between": [
+      "block_Bjorkoby_Stensjon_t0_6",
+      "block_Bjorkoby_Stensjon_t1_6",
+      "block_Stensjon_Bjorkoby_t0_3",
+      "block_Stensjon_Bjorkoby_t1_3"
+    ]
+  },
+  "connector_Bjorkoby_Stensjon_7": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bjorkoby_Stensjon_t0_7_to_block_Bjorkoby_Stensjon_t1_7",
+      "crossover_block_Bjorkoby_Stensjon_t1_7_to_block_Bjorkoby_Stensjon_t0_7",
+      "crossover_block_Stensjon_Bjorkoby_t0_2_to_block_Stensjon_Bjorkoby_t1_2",
+      "crossover_block_Stensjon_Bjorkoby_t1_2_to_block_Stensjon_Bjorkoby_t0_2"
+    ],
+    "between": [
+      "block_Bjorkoby_Stensjon_t0_7",
+      "block_Bjorkoby_Stensjon_t1_7",
+      "block_Stensjon_Bjorkoby_t0_2",
+      "block_Stensjon_Bjorkoby_t1_2"
+    ]
+  },
+  "connector_Bjorkoby_Stensjon_8": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bjorkoby_Stensjon_t0_8_to_block_Bjorkoby_Stensjon_t1_8",
+      "crossover_block_Bjorkoby_Stensjon_t1_8_to_block_Bjorkoby_Stensjon_t0_8",
+      "crossover_block_Stensjon_Bjorkoby_t0_1_to_block_Stensjon_Bjorkoby_t1_1",
+      "crossover_block_Stensjon_Bjorkoby_t1_1_to_block_Stensjon_Bjorkoby_t0_1"
+    ],
+    "between": [
+      "block_Bjorkoby_Stensjon_t0_8",
+      "block_Bjorkoby_Stensjon_t1_8",
+      "block_Stensjon_Bjorkoby_t0_1",
+      "block_Stensjon_Bjorkoby_t1_1"
+    ]
+  },
+  "connector_Bjorkoby_Tjunnaryd_3": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bjorkoby_Tjunnaryd_t0_3_to_block_Bjorkoby_Tjunnaryd_t1_3",
+      "crossover_block_Bjorkoby_Tjunnaryd_t1_3_to_block_Bjorkoby_Tjunnaryd_t0_3",
+      "crossover_block_Tjunnaryd_Bjorkoby_t0_1_to_block_Tjunnaryd_Bjorkoby_t1_1",
+      "crossover_block_Tjunnaryd_Bjorkoby_t1_1_to_block_Tjunnaryd_Bjorkoby_t0_1"
+    ],
+    "between": [
+      "block_Bjorkoby_Tjunnaryd_t0_3",
+      "block_Bjorkoby_Tjunnaryd_t1_3",
+      "block_Tjunnaryd_Bjorkoby_t0_1",
+      "block_Tjunnaryd_Bjorkoby_t1_1"
+    ]
+  },
+  "connector_Bjorkoby_Tjunnaryd_2": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bjorkoby_Tjunnaryd_t0_2_to_block_Bjorkoby_Tjunnaryd_t1_2",
+      "crossover_block_Bjorkoby_Tjunnaryd_t1_2_to_block_Bjorkoby_Tjunnaryd_t0_2",
+      "crossover_block_Tjunnaryd_Bjorkoby_t0_2_to_block_Tjunnaryd_Bjorkoby_t1_2",
+      "crossover_block_Tjunnaryd_Bjorkoby_t1_2_to_block_Tjunnaryd_Bjorkoby_t0_2"
+    ],
+    "between": [
+      "block_Bjorkoby_Tjunnaryd_t0_2",
+      "block_Bjorkoby_Tjunnaryd_t1_2",
+      "block_Tjunnaryd_Bjorkoby_t0_2",
+      "block_Tjunnaryd_Bjorkoby_t1_2"
+    ]
+  },
+  "connector_Bjorkoby_Tjunnaryd_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bjorkoby_Tjunnaryd_t0_1_to_block_Bjorkoby_Tjunnaryd_t1_1",
+      "crossover_block_Bjorkoby_Tjunnaryd_t1_1_to_block_Bjorkoby_Tjunnaryd_t0_1",
+      "crossover_block_Tjunnaryd_Bjorkoby_t0_3_to_block_Tjunnaryd_Bjorkoby_t1_3",
+      "crossover_block_Tjunnaryd_Bjorkoby_t1_3_to_block_Tjunnaryd_Bjorkoby_t0_3"
+    ],
+    "between": [
+      "block_Bjorkoby_Tjunnaryd_t0_1",
+      "block_Bjorkoby_Tjunnaryd_t1_1",
+      "block_Tjunnaryd_Bjorkoby_t0_3",
+      "block_Tjunnaryd_Bjorkoby_t1_3"
+    ]
+  },
+  "connector_Grimstorp_Nassjo_central_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Grimstorp_Nassjo_central_t0_1_to_block_Grimstorp_Nassjo_central_t1_1",
+      "crossover_block_Grimstorp_Nassjo_central_t1_1_to_block_Grimstorp_Nassjo_central_t0_1",
+      "crossover_block_Nassjo_central_Grimstorp_t0_10_to_block_Nassjo_central_Grimstorp_t1_10",
+      "crossover_block_Nassjo_central_Grimstorp_t1_10_to_block_Nassjo_central_Grimstorp_t0_10"
+    ],
+    "between": [
+      "block_Grimstorp_Nassjo_central_t0_1",
+      "block_Grimstorp_Nassjo_central_t1_1",
+      "block_Nassjo_central_Grimstorp_t0_10",
+      "block_Nassjo_central_Grimstorp_t1_10"
+    ]
+  },
+  "connector_Grimstorp_Nassjo_central_2": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Grimstorp_Nassjo_central_t0_2_to_block_Grimstorp_Nassjo_central_t1_2",
+      "crossover_block_Grimstorp_Nassjo_central_t1_2_to_block_Grimstorp_Nassjo_central_t0_2",
+      "crossover_block_Nassjo_central_Grimstorp_t0_9_to_block_Nassjo_central_Grimstorp_t1_9",
+      "crossover_block_Nassjo_central_Grimstorp_t1_9_to_block_Nassjo_central_Grimstorp_t0_9"
+    ],
+    "between": [
+      "block_Grimstorp_Nassjo_central_t0_2",
+      "block_Grimstorp_Nassjo_central_t1_2",
+      "block_Nassjo_central_Grimstorp_t0_9",
+      "block_Nassjo_central_Grimstorp_t1_9"
+    ]
+  },
+  "connector_Grimstorp_Nassjo_central_3": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Grimstorp_Nassjo_central_t0_3_to_block_Grimstorp_Nassjo_central_t1_3",
+      "crossover_block_Grimstorp_Nassjo_central_t1_3_to_block_Grimstorp_Nassjo_central_t0_3",
+      "crossover_block_Nassjo_central_Grimstorp_t0_8_to_block_Nassjo_central_Grimstorp_t1_8",
+      "crossover_block_Nassjo_central_Grimstorp_t1_8_to_block_Nassjo_central_Grimstorp_t0_8"
+    ],
+    "between": [
+      "block_Grimstorp_Nassjo_central_t0_3",
+      "block_Grimstorp_Nassjo_central_t1_3",
+      "block_Nassjo_central_Grimstorp_t0_8",
+      "block_Nassjo_central_Grimstorp_t1_8"
+    ]
+  },
+  "connector_Grimstorp_Nassjo_central_4": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Grimstorp_Nassjo_central_t0_4_to_block_Grimstorp_Nassjo_central_t1_4",
+      "crossover_block_Grimstorp_Nassjo_central_t1_4_to_block_Grimstorp_Nassjo_central_t0_4",
+      "crossover_block_Nassjo_central_Grimstorp_t0_7_to_block_Nassjo_central_Grimstorp_t1_7",
+      "crossover_block_Nassjo_central_Grimstorp_t1_7_to_block_Nassjo_central_Grimstorp_t0_7"
+    ],
+    "between": [
+      "block_Grimstorp_Nassjo_central_t0_4",
+      "block_Grimstorp_Nassjo_central_t1_4",
+      "block_Nassjo_central_Grimstorp_t0_7",
+      "block_Nassjo_central_Grimstorp_t1_7"
+    ]
+  },
+  "connector_Grimstorp_Nassjo_central_5": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Grimstorp_Nassjo_central_t0_5_to_block_Grimstorp_Nassjo_central_t1_5",
+      "crossover_block_Grimstorp_Nassjo_central_t1_5_to_block_Grimstorp_Nassjo_central_t0_5",
+      "crossover_block_Nassjo_central_Grimstorp_t0_6_to_block_Nassjo_central_Grimstorp_t1_6",
+      "crossover_block_Nassjo_central_Grimstorp_t1_6_to_block_Nassjo_central_Grimstorp_t0_6"
+    ],
+    "between": [
+      "block_Grimstorp_Nassjo_central_t0_5",
+      "block_Grimstorp_Nassjo_central_t1_5",
+      "block_Nassjo_central_Grimstorp_t0_6",
+      "block_Nassjo_central_Grimstorp_t1_6"
+    ]
+  },
+  "connector_Grimstorp_Nassjo_central_6": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Grimstorp_Nassjo_central_t0_6_to_block_Grimstorp_Nassjo_central_t1_6",
+      "crossover_block_Grimstorp_Nassjo_central_t1_6_to_block_Grimstorp_Nassjo_central_t0_6",
+      "crossover_block_Nassjo_central_Grimstorp_t0_5_to_block_Nassjo_central_Grimstorp_t1_5",
+      "crossover_block_Nassjo_central_Grimstorp_t1_5_to_block_Nassjo_central_Grimstorp_t0_5"
+    ],
+    "between": [
+      "block_Grimstorp_Nassjo_central_t0_6",
+      "block_Grimstorp_Nassjo_central_t1_6",
+      "block_Nassjo_central_Grimstorp_t0_5",
+      "block_Nassjo_central_Grimstorp_t1_5"
+    ]
+  },
+  "connector_Grimstorp_Nassjo_central_7": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Grimstorp_Nassjo_central_t0_7_to_block_Grimstorp_Nassjo_central_t1_7",
+      "crossover_block_Grimstorp_Nassjo_central_t1_7_to_block_Grimstorp_Nassjo_central_t0_7",
+      "crossover_block_Nassjo_central_Grimstorp_t0_4_to_block_Nassjo_central_Grimstorp_t1_4",
+      "crossover_block_Nassjo_central_Grimstorp_t1_4_to_block_Nassjo_central_Grimstorp_t0_4"
+    ],
+    "between": [
+      "block_Grimstorp_Nassjo_central_t0_7",
+      "block_Grimstorp_Nassjo_central_t1_7",
+      "block_Nassjo_central_Grimstorp_t0_4",
+      "block_Nassjo_central_Grimstorp_t1_4"
+    ]
+  },
+  "connector_Grimstorp_Nassjo_central_8": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Grimstorp_Nassjo_central_t0_8_to_block_Grimstorp_Nassjo_central_t1_8",
+      "crossover_block_Grimstorp_Nassjo_central_t1_8_to_block_Grimstorp_Nassjo_central_t0_8",
+      "crossover_block_Nassjo_central_Grimstorp_t0_3_to_block_Nassjo_central_Grimstorp_t1_3",
+      "crossover_block_Nassjo_central_Grimstorp_t1_3_to_block_Nassjo_central_Grimstorp_t0_3"
+    ],
+    "between": [
+      "block_Grimstorp_Nassjo_central_t0_8",
+      "block_Grimstorp_Nassjo_central_t1_8",
+      "block_Nassjo_central_Grimstorp_t0_3",
+      "block_Nassjo_central_Grimstorp_t1_3"
+    ]
+  },
+  "connector_Grimstorp_Nassjo_central_9": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Grimstorp_Nassjo_central_t0_9_to_block_Grimstorp_Nassjo_central_t1_9",
+      "crossover_block_Grimstorp_Nassjo_central_t1_9_to_block_Grimstorp_Nassjo_central_t0_9",
+      "crossover_block_Nassjo_central_Grimstorp_t0_2_to_block_Nassjo_central_Grimstorp_t1_2",
+      "crossover_block_Nassjo_central_Grimstorp_t1_2_to_block_Nassjo_central_Grimstorp_t0_2"
+    ],
+    "between": [
+      "block_Grimstorp_Nassjo_central_t0_9",
+      "block_Grimstorp_Nassjo_central_t1_9",
+      "block_Nassjo_central_Grimstorp_t0_2",
+      "block_Nassjo_central_Grimstorp_t1_2"
+    ]
+  },
+  "connector_Grimstorp_Nassjo_central_10": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Grimstorp_Nassjo_central_t0_10_to_block_Grimstorp_Nassjo_central_t1_10",
+      "crossover_block_Grimstorp_Nassjo_central_t1_10_to_block_Grimstorp_Nassjo_central_t0_10",
+      "crossover_block_Nassjo_central_Grimstorp_t0_1_to_block_Nassjo_central_Grimstorp_t1_1",
+      "crossover_block_Nassjo_central_Grimstorp_t1_1_to_block_Nassjo_central_Grimstorp_t0_1"
+    ],
+    "between": [
+      "block_Grimstorp_Nassjo_central_t0_10",
+      "block_Grimstorp_Nassjo_central_t1_10",
+      "block_Nassjo_central_Grimstorp_t0_1",
+      "block_Nassjo_central_Grimstorp_t1_1"
+    ]
+  },
+  "connector_Bodafors_Grimstorp_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bodafors_Grimstorp_t0_1_to_block_Bodafors_Grimstorp_t1_1",
+      "crossover_block_Bodafors_Grimstorp_t1_1_to_block_Bodafors_Grimstorp_t0_1",
+      "crossover_block_Grimstorp_Bodafors_t0_5_to_block_Grimstorp_Bodafors_t1_5",
+      "crossover_block_Grimstorp_Bodafors_t1_5_to_block_Grimstorp_Bodafors_t0_5"
+    ],
+    "between": [
+      "block_Bodafors_Grimstorp_t0_1",
+      "block_Bodafors_Grimstorp_t1_1",
+      "block_Grimstorp_Bodafors_t0_5",
+      "block_Grimstorp_Bodafors_t1_5"
+    ]
+  },
+  "connector_Bodafors_Grimstorp_2": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bodafors_Grimstorp_t0_2_to_block_Bodafors_Grimstorp_t1_2",
+      "crossover_block_Bodafors_Grimstorp_t1_2_to_block_Bodafors_Grimstorp_t0_2",
+      "crossover_block_Grimstorp_Bodafors_t0_4_to_block_Grimstorp_Bodafors_t1_4",
+      "crossover_block_Grimstorp_Bodafors_t1_4_to_block_Grimstorp_Bodafors_t0_4"
+    ],
+    "between": [
+      "block_Bodafors_Grimstorp_t0_2",
+      "block_Bodafors_Grimstorp_t1_2",
+      "block_Grimstorp_Bodafors_t0_4",
+      "block_Grimstorp_Bodafors_t1_4"
+    ]
+  },
+  "connector_Bodafors_Grimstorp_3": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bodafors_Grimstorp_t0_3_to_block_Bodafors_Grimstorp_t1_3",
+      "crossover_block_Bodafors_Grimstorp_t1_3_to_block_Bodafors_Grimstorp_t0_3",
+      "crossover_block_Grimstorp_Bodafors_t0_3_to_block_Grimstorp_Bodafors_t1_3",
+      "crossover_block_Grimstorp_Bodafors_t1_3_to_block_Grimstorp_Bodafors_t0_3"
+    ],
+    "between": [
+      "block_Bodafors_Grimstorp_t0_3",
+      "block_Bodafors_Grimstorp_t1_3",
+      "block_Grimstorp_Bodafors_t0_3",
+      "block_Grimstorp_Bodafors_t1_3"
+    ]
+  },
+  "connector_Bodafors_Grimstorp_4": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bodafors_Grimstorp_t0_4_to_block_Bodafors_Grimstorp_t1_4",
+      "crossover_block_Bodafors_Grimstorp_t1_4_to_block_Bodafors_Grimstorp_t0_4",
+      "crossover_block_Grimstorp_Bodafors_t0_2_to_block_Grimstorp_Bodafors_t1_2",
+      "crossover_block_Grimstorp_Bodafors_t1_2_to_block_Grimstorp_Bodafors_t0_2"
+    ],
+    "between": [
+      "block_Bodafors_Grimstorp_t0_4",
+      "block_Bodafors_Grimstorp_t1_4",
+      "block_Grimstorp_Bodafors_t0_2",
+      "block_Grimstorp_Bodafors_t1_2"
+    ]
+  },
+  "connector_Bodafors_Grimstorp_5": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bodafors_Grimstorp_t0_5_to_block_Bodafors_Grimstorp_t1_5",
+      "crossover_block_Bodafors_Grimstorp_t1_5_to_block_Bodafors_Grimstorp_t0_5",
+      "crossover_block_Grimstorp_Bodafors_t0_1_to_block_Grimstorp_Bodafors_t1_1",
+      "crossover_block_Grimstorp_Bodafors_t1_1_to_block_Grimstorp_Bodafors_t0_1"
+    ],
+    "between": [
+      "block_Bodafors_Grimstorp_t0_5",
+      "block_Bodafors_Grimstorp_t1_5",
+      "block_Grimstorp_Bodafors_t0_1",
+      "block_Grimstorp_Bodafors_t1_1"
+    ]
+  },
+  "connector_Bodafors_Ulvstorp_2": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bodafors_Ulvstorp_t0_2_to_block_Bodafors_Ulvstorp_t1_2",
+      "crossover_block_Bodafors_Ulvstorp_t1_2_to_block_Bodafors_Ulvstorp_t0_2",
+      "crossover_block_Ulvstorp_Bodafors_t0_1_to_block_Ulvstorp_Bodafors_t1_1",
+      "crossover_block_Ulvstorp_Bodafors_t1_1_to_block_Ulvstorp_Bodafors_t0_1"
+    ],
+    "between": [
+      "block_Bodafors_Ulvstorp_t0_2",
+      "block_Bodafors_Ulvstorp_t1_2",
+      "block_Ulvstorp_Bodafors_t0_1",
+      "block_Ulvstorp_Bodafors_t1_1"
+    ]
+  },
+  "connector_Bodafors_Ulvstorp_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Bodafors_Ulvstorp_t0_1_to_block_Bodafors_Ulvstorp_t1_1",
+      "crossover_block_Bodafors_Ulvstorp_t1_1_to_block_Bodafors_Ulvstorp_t0_1",
+      "crossover_block_Ulvstorp_Bodafors_t0_2_to_block_Ulvstorp_Bodafors_t1_2",
+      "crossover_block_Ulvstorp_Bodafors_t1_2_to_block_Ulvstorp_Bodafors_t0_2"
+    ],
+    "between": [
+      "block_Bodafors_Ulvstorp_t0_1",
+      "block_Bodafors_Ulvstorp_t1_1",
+      "block_Ulvstorp_Bodafors_t0_2",
+      "block_Ulvstorp_Bodafors_t1_2"
+    ]
+  },
+  "connector_Fredriksdal_Nassjo_central_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Fredriksdal_Nassjo_central_t0_1_to_block_Fredriksdal_Nassjo_central_t1_1",
+      "crossover_block_Fredriksdal_Nassjo_central_t1_1_to_block_Fredriksdal_Nassjo_central_t0_1",
+      "crossover_block_Nassjo_central_Fredriksdal_t0_6_to_block_Nassjo_central_Fredriksdal_t1_6",
+      "crossover_block_Nassjo_central_Fredriksdal_t1_6_to_block_Nassjo_central_Fredriksdal_t0_6"
+    ],
+    "between": [
+      "block_Fredriksdal_Nassjo_central_t0_1",
+      "block_Fredriksdal_Nassjo_central_t1_1",
+      "block_Nassjo_central_Fredriksdal_t0_6",
+      "block_Nassjo_central_Fredriksdal_t1_6"
+    ]
+  },
+  "connector_Fredriksdal_Nassjo_central_2": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Fredriksdal_Nassjo_central_t0_2_to_block_Fredriksdal_Nassjo_central_t1_2",
+      "crossover_block_Fredriksdal_Nassjo_central_t1_2_to_block_Fredriksdal_Nassjo_central_t0_2",
+      "crossover_block_Nassjo_central_Fredriksdal_t0_5_to_block_Nassjo_central_Fredriksdal_t1_5",
+      "crossover_block_Nassjo_central_Fredriksdal_t1_5_to_block_Nassjo_central_Fredriksdal_t0_5"
+    ],
+    "between": [
+      "block_Fredriksdal_Nassjo_central_t0_2",
+      "block_Fredriksdal_Nassjo_central_t1_2",
+      "block_Nassjo_central_Fredriksdal_t0_5",
+      "block_Nassjo_central_Fredriksdal_t1_5"
+    ]
+  },
+  "connector_Fredriksdal_Nassjo_central_3": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Fredriksdal_Nassjo_central_t0_3_to_block_Fredriksdal_Nassjo_central_t1_3",
+      "crossover_block_Fredriksdal_Nassjo_central_t1_3_to_block_Fredriksdal_Nassjo_central_t0_3",
+      "crossover_block_Nassjo_central_Fredriksdal_t0_4_to_block_Nassjo_central_Fredriksdal_t1_4",
+      "crossover_block_Nassjo_central_Fredriksdal_t1_4_to_block_Nassjo_central_Fredriksdal_t0_4"
+    ],
+    "between": [
+      "block_Fredriksdal_Nassjo_central_t0_3",
+      "block_Fredriksdal_Nassjo_central_t1_3",
+      "block_Nassjo_central_Fredriksdal_t0_4",
+      "block_Nassjo_central_Fredriksdal_t1_4"
+    ]
+  },
+  "connector_Fredriksdal_Nassjo_central_4": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Fredriksdal_Nassjo_central_t0_4_to_block_Fredriksdal_Nassjo_central_t1_4",
+      "crossover_block_Fredriksdal_Nassjo_central_t1_4_to_block_Fredriksdal_Nassjo_central_t0_4",
+      "crossover_block_Nassjo_central_Fredriksdal_t0_3_to_block_Nassjo_central_Fredriksdal_t1_3",
+      "crossover_block_Nassjo_central_Fredriksdal_t1_3_to_block_Nassjo_central_Fredriksdal_t0_3"
+    ],
+    "between": [
+      "block_Fredriksdal_Nassjo_central_t0_4",
+      "block_Fredriksdal_Nassjo_central_t1_4",
+      "block_Nassjo_central_Fredriksdal_t0_3",
+      "block_Nassjo_central_Fredriksdal_t1_3"
+    ]
+  },
+  "connector_Fredriksdal_Nassjo_central_5": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Fredriksdal_Nassjo_central_t0_5_to_block_Fredriksdal_Nassjo_central_t1_5",
+      "crossover_block_Fredriksdal_Nassjo_central_t1_5_to_block_Fredriksdal_Nassjo_central_t0_5",
+      "crossover_block_Nassjo_central_Fredriksdal_t0_2_to_block_Nassjo_central_Fredriksdal_t1_2",
+      "crossover_block_Nassjo_central_Fredriksdal_t1_2_to_block_Nassjo_central_Fredriksdal_t0_2"
+    ],
+    "between": [
+      "block_Fredriksdal_Nassjo_central_t0_5",
+      "block_Fredriksdal_Nassjo_central_t1_5",
+      "block_Nassjo_central_Fredriksdal_t0_2",
+      "block_Nassjo_central_Fredriksdal_t1_2"
+    ]
+  },
+  "connector_Fredriksdal_Nassjo_central_6": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Fredriksdal_Nassjo_central_t0_6_to_block_Fredriksdal_Nassjo_central_t1_6",
+      "crossover_block_Fredriksdal_Nassjo_central_t1_6_to_block_Fredriksdal_Nassjo_central_t0_6",
+      "crossover_block_Nassjo_central_Fredriksdal_t0_1_to_block_Nassjo_central_Fredriksdal_t1_1",
+      "crossover_block_Nassjo_central_Fredriksdal_t1_1_to_block_Nassjo_central_Fredriksdal_t0_1"
+    ],
+    "between": [
+      "block_Fredriksdal_Nassjo_central_t0_6",
+      "block_Fredriksdal_Nassjo_central_t1_6",
+      "block_Nassjo_central_Fredriksdal_t0_1",
+      "block_Nassjo_central_Fredriksdal_t1_1"
+    ]
+  },
+  "connector_Fredriksdal_Stolpen_3": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Fredriksdal_Stolpen_t0_3_to_block_Fredriksdal_Stolpen_t1_3",
+      "crossover_block_Fredriksdal_Stolpen_t1_3_to_block_Fredriksdal_Stolpen_t0_3",
+      "crossover_block_Stolpen_Fredriksdal_t0_1_to_block_Stolpen_Fredriksdal_t1_1",
+      "crossover_block_Stolpen_Fredriksdal_t1_1_to_block_Stolpen_Fredriksdal_t0_1"
+    ],
+    "between": [
+      "block_Fredriksdal_Stolpen_t0_3",
+      "block_Fredriksdal_Stolpen_t1_3",
+      "block_Stolpen_Fredriksdal_t0_1",
+      "block_Stolpen_Fredriksdal_t1_1"
+    ]
+  },
+  "connector_Fredriksdal_Stolpen_2": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Fredriksdal_Stolpen_t0_2_to_block_Fredriksdal_Stolpen_t1_2",
+      "crossover_block_Fredriksdal_Stolpen_t1_2_to_block_Fredriksdal_Stolpen_t0_2",
+      "crossover_block_Stolpen_Fredriksdal_t0_2_to_block_Stolpen_Fredriksdal_t1_2",
+      "crossover_block_Stolpen_Fredriksdal_t1_2_to_block_Stolpen_Fredriksdal_t0_2"
+    ],
+    "between": [
+      "block_Fredriksdal_Stolpen_t0_2",
+      "block_Fredriksdal_Stolpen_t1_2",
+      "block_Stolpen_Fredriksdal_t0_2",
+      "block_Stolpen_Fredriksdal_t1_2"
+    ]
+  },
+  "connector_Fredriksdal_Stolpen_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Fredriksdal_Stolpen_t0_1_to_block_Fredriksdal_Stolpen_t1_1",
+      "crossover_block_Fredriksdal_Stolpen_t1_1_to_block_Fredriksdal_Stolpen_t0_1",
+      "crossover_block_Stolpen_Fredriksdal_t0_3_to_block_Stolpen_Fredriksdal_t1_3",
+      "crossover_block_Stolpen_Fredriksdal_t1_3_to_block_Stolpen_Fredriksdal_t0_3"
+    ],
+    "between": [
+      "block_Fredriksdal_Stolpen_t0_1",
+      "block_Fredriksdal_Stolpen_t1_1",
+      "block_Stolpen_Fredriksdal_t0_3",
+      "block_Stolpen_Fredriksdal_t1_3"
+    ]
+  },
+  "connector_Malmback_Stolpen_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Malmback_Stolpen_t0_1_to_block_Malmback_Stolpen_t1_1",
+      "crossover_block_Malmback_Stolpen_t1_1_to_block_Malmback_Stolpen_t0_1",
+      "crossover_block_Stolpen_Malmback_t0_5_to_block_Stolpen_Malmback_t1_5",
+      "crossover_block_Stolpen_Malmback_t1_5_to_block_Stolpen_Malmback_t0_5"
+    ],
+    "between": [
+      "block_Malmback_Stolpen_t0_1",
+      "block_Malmback_Stolpen_t1_1",
+      "block_Stolpen_Malmback_t0_5",
+      "block_Stolpen_Malmback_t1_5"
+    ]
+  },
+  "connector_Malmback_Stolpen_2": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Malmback_Stolpen_t0_2_to_block_Malmback_Stolpen_t1_2",
+      "crossover_block_Malmback_Stolpen_t1_2_to_block_Malmback_Stolpen_t0_2",
+      "crossover_block_Stolpen_Malmback_t0_4_to_block_Stolpen_Malmback_t1_4",
+      "crossover_block_Stolpen_Malmback_t1_4_to_block_Stolpen_Malmback_t0_4"
+    ],
+    "between": [
+      "block_Malmback_Stolpen_t0_2",
+      "block_Malmback_Stolpen_t1_2",
+      "block_Stolpen_Malmback_t0_4",
+      "block_Stolpen_Malmback_t1_4"
+    ]
+  },
+  "connector_Malmback_Stolpen_3": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Malmback_Stolpen_t0_3_to_block_Malmback_Stolpen_t1_3",
+      "crossover_block_Malmback_Stolpen_t1_3_to_block_Malmback_Stolpen_t0_3",
+      "crossover_block_Stolpen_Malmback_t0_3_to_block_Stolpen_Malmback_t1_3",
+      "crossover_block_Stolpen_Malmback_t1_3_to_block_Stolpen_Malmback_t0_3"
+    ],
+    "between": [
+      "block_Malmback_Stolpen_t0_3",
+      "block_Malmback_Stolpen_t1_3",
+      "block_Stolpen_Malmback_t0_3",
+      "block_Stolpen_Malmback_t1_3"
+    ]
+  },
+  "connector_Malmback_Stolpen_4": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Malmback_Stolpen_t0_4_to_block_Malmback_Stolpen_t1_4",
+      "crossover_block_Malmback_Stolpen_t1_4_to_block_Malmback_Stolpen_t0_4",
+      "crossover_block_Stolpen_Malmback_t0_2_to_block_Stolpen_Malmback_t1_2",
+      "crossover_block_Stolpen_Malmback_t1_2_to_block_Stolpen_Malmback_t0_2"
+    ],
+    "between": [
+      "block_Malmback_Stolpen_t0_4",
+      "block_Malmback_Stolpen_t1_4",
+      "block_Stolpen_Malmback_t0_2",
+      "block_Stolpen_Malmback_t1_2"
+    ]
+  },
+  "connector_Malmback_Stolpen_5": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Malmback_Stolpen_t0_5_to_block_Malmback_Stolpen_t1_5",
+      "crossover_block_Malmback_Stolpen_t1_5_to_block_Malmback_Stolpen_t0_5",
+      "crossover_block_Stolpen_Malmback_t0_1_to_block_Stolpen_Malmback_t1_1",
+      "crossover_block_Stolpen_Malmback_t1_1_to_block_Stolpen_Malmback_t0_1"
+    ],
+    "between": [
+      "block_Malmback_Stolpen_t0_5",
+      "block_Malmback_Stolpen_t1_5",
+      "block_Stolpen_Malmback_t0_1",
+      "block_Stolpen_Malmback_t1_1"
+    ]
+  },
+  "connector_Ang_Nassjo_central_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Ang_Nassjo_central_t0_1_to_block_Ang_Nassjo_central_t1_1",
+      "crossover_block_Ang_Nassjo_central_t1_1_to_block_Ang_Nassjo_central_t0_1",
+      "crossover_block_Nassjo_central_Ang_t0_8_to_block_Nassjo_central_Ang_t1_8",
+      "crossover_block_Nassjo_central_Ang_t1_8_to_block_Nassjo_central_Ang_t0_8"
+    ],
+    "between": [
+      "block_Ang_Nassjo_central_t0_1",
+      "block_Ang_Nassjo_central_t1_1",
+      "block_Nassjo_central_Ang_t0_8",
+      "block_Nassjo_central_Ang_t1_8"
+    ]
+  },
+  "connector_Ang_Nassjo_central_2": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Ang_Nassjo_central_t0_2_to_block_Ang_Nassjo_central_t1_2",
+      "crossover_block_Ang_Nassjo_central_t1_2_to_block_Ang_Nassjo_central_t0_2",
+      "crossover_block_Nassjo_central_Ang_t0_7_to_block_Nassjo_central_Ang_t1_7",
+      "crossover_block_Nassjo_central_Ang_t1_7_to_block_Nassjo_central_Ang_t0_7"
+    ],
+    "between": [
+      "block_Ang_Nassjo_central_t0_2",
+      "block_Ang_Nassjo_central_t1_2",
+      "block_Nassjo_central_Ang_t0_7",
+      "block_Nassjo_central_Ang_t1_7"
+    ]
+  },
+  "connector_Ang_Nassjo_central_3": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Ang_Nassjo_central_t0_3_to_block_Ang_Nassjo_central_t1_3",
+      "crossover_block_Ang_Nassjo_central_t1_3_to_block_Ang_Nassjo_central_t0_3",
+      "crossover_block_Nassjo_central_Ang_t0_6_to_block_Nassjo_central_Ang_t1_6",
+      "crossover_block_Nassjo_central_Ang_t1_6_to_block_Nassjo_central_Ang_t0_6"
+    ],
+    "between": [
+      "block_Ang_Nassjo_central_t0_3",
+      "block_Ang_Nassjo_central_t1_3",
+      "block_Nassjo_central_Ang_t0_6",
+      "block_Nassjo_central_Ang_t1_6"
+    ]
+  },
+  "connector_Ang_Nassjo_central_4": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Ang_Nassjo_central_t0_4_to_block_Ang_Nassjo_central_t1_4",
+      "crossover_block_Ang_Nassjo_central_t1_4_to_block_Ang_Nassjo_central_t0_4",
+      "crossover_block_Nassjo_central_Ang_t0_5_to_block_Nassjo_central_Ang_t1_5",
+      "crossover_block_Nassjo_central_Ang_t1_5_to_block_Nassjo_central_Ang_t0_5"
+    ],
+    "between": [
+      "block_Ang_Nassjo_central_t0_4",
+      "block_Ang_Nassjo_central_t1_4",
+      "block_Nassjo_central_Ang_t0_5",
+      "block_Nassjo_central_Ang_t1_5"
+    ]
+  },
+  "connector_Ang_Nassjo_central_5": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Ang_Nassjo_central_t0_5_to_block_Ang_Nassjo_central_t1_5",
+      "crossover_block_Ang_Nassjo_central_t1_5_to_block_Ang_Nassjo_central_t0_5",
+      "crossover_block_Nassjo_central_Ang_t0_4_to_block_Nassjo_central_Ang_t1_4",
+      "crossover_block_Nassjo_central_Ang_t1_4_to_block_Nassjo_central_Ang_t0_4"
+    ],
+    "between": [
+      "block_Ang_Nassjo_central_t0_5",
+      "block_Ang_Nassjo_central_t1_5",
+      "block_Nassjo_central_Ang_t0_4",
+      "block_Nassjo_central_Ang_t1_4"
+    ]
+  },
+  "connector_Ang_Nassjo_central_6": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Ang_Nassjo_central_t0_6_to_block_Ang_Nassjo_central_t1_6",
+      "crossover_block_Ang_Nassjo_central_t1_6_to_block_Ang_Nassjo_central_t0_6",
+      "crossover_block_Nassjo_central_Ang_t0_3_to_block_Nassjo_central_Ang_t1_3",
+      "crossover_block_Nassjo_central_Ang_t1_3_to_block_Nassjo_central_Ang_t0_3"
+    ],
+    "between": [
+      "block_Ang_Nassjo_central_t0_6",
+      "block_Ang_Nassjo_central_t1_6",
+      "block_Nassjo_central_Ang_t0_3",
+      "block_Nassjo_central_Ang_t1_3"
+    ]
+  },
+  "connector_Ang_Nassjo_central_7": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Ang_Nassjo_central_t0_7_to_block_Ang_Nassjo_central_t1_7",
+      "crossover_block_Ang_Nassjo_central_t1_7_to_block_Ang_Nassjo_central_t0_7",
+      "crossover_block_Nassjo_central_Ang_t0_2_to_block_Nassjo_central_Ang_t1_2",
+      "crossover_block_Nassjo_central_Ang_t1_2_to_block_Nassjo_central_Ang_t0_2"
+    ],
+    "between": [
+      "block_Ang_Nassjo_central_t0_7",
+      "block_Ang_Nassjo_central_t1_7",
+      "block_Nassjo_central_Ang_t0_2",
+      "block_Nassjo_central_Ang_t1_2"
+    ]
+  },
+  "connector_Ang_Nassjo_central_8": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Ang_Nassjo_central_t0_8_to_block_Ang_Nassjo_central_t1_8",
+      "crossover_block_Ang_Nassjo_central_t1_8_to_block_Ang_Nassjo_central_t0_8",
+      "crossover_block_Nassjo_central_Ang_t0_1_to_block_Nassjo_central_Ang_t1_1",
+      "crossover_block_Nassjo_central_Ang_t1_1_to_block_Nassjo_central_Ang_t0_1"
+    ],
+    "between": [
+      "block_Ang_Nassjo_central_t0_8",
+      "block_Ang_Nassjo_central_t1_8",
+      "block_Nassjo_central_Ang_t0_1",
+      "block_Nassjo_central_Ang_t1_1"
+    ]
+  },
+  "connector_Ang_Krokesbo_3": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Ang_Krokesbo_t0_3_to_block_Ang_Krokesbo_t1_3",
+      "crossover_block_Ang_Krokesbo_t1_3_to_block_Ang_Krokesbo_t0_3",
+      "crossover_block_Krokesbo_Ang_t0_1_to_block_Krokesbo_Ang_t1_1",
+      "crossover_block_Krokesbo_Ang_t1_1_to_block_Krokesbo_Ang_t0_1"
+    ],
+    "between": [
+      "block_Ang_Krokesbo_t0_3",
+      "block_Ang_Krokesbo_t1_3",
+      "block_Krokesbo_Ang_t0_1",
+      "block_Krokesbo_Ang_t1_1"
+    ]
+  },
+  "connector_Ang_Krokesbo_2": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Ang_Krokesbo_t0_2_to_block_Ang_Krokesbo_t1_2",
+      "crossover_block_Ang_Krokesbo_t1_2_to_block_Ang_Krokesbo_t0_2",
+      "crossover_block_Krokesbo_Ang_t0_2_to_block_Krokesbo_Ang_t1_2",
+      "crossover_block_Krokesbo_Ang_t1_2_to_block_Krokesbo_Ang_t0_2"
+    ],
+    "between": [
+      "block_Ang_Krokesbo_t0_2",
+      "block_Ang_Krokesbo_t1_2",
+      "block_Krokesbo_Ang_t0_2",
+      "block_Krokesbo_Ang_t1_2"
+    ]
+  },
+  "connector_Ang_Krokesbo_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Ang_Krokesbo_t0_1_to_block_Ang_Krokesbo_t1_1",
+      "crossover_block_Ang_Krokesbo_t1_1_to_block_Ang_Krokesbo_t0_1",
+      "crossover_block_Krokesbo_Ang_t0_3_to_block_Krokesbo_Ang_t1_3",
+      "crossover_block_Krokesbo_Ang_t1_3_to_block_Krokesbo_Ang_t0_3"
+    ],
+    "between": [
+      "block_Ang_Krokesbo_t0_1",
+      "block_Ang_Krokesbo_t1_1",
+      "block_Krokesbo_Ang_t0_3",
+      "block_Krokesbo_Ang_t1_3"
+    ]
+  },
+  "connector_Forserum_Krokesbo_1": {
+    "type": "connector",
+    "edges": [
+      "crossover_block_Forserum_Krokesbo_t0_1_to_block_Forserum_Krokesbo_t1_1",
+      "crossover_block_Forserum_Krokesbo_t1_1_to_block_Forserum_Krokesbo_t0_1",
+      "crossover_block_Krokesbo_Forserum_t0_1_to_block_Krokesbo_Forserum_t1_1",
+      "crossover_block_Krokesbo_Forserum_t1_1_to_block_Krokesbo_Forserum_t0_1"
+    ],
+    "between": [
+      "block_Forserum_Krokesbo_t0_1",
+      "block_Forserum_Krokesbo_t1_1",
+      "block_Krokesbo_Forserum_t0_1",
+      "block_Krokesbo_Forserum_t1_1"
+    ]
+  }
+}

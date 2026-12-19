@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <!-- Station Stops -->
+    <busStop id="stop_Bodafors_platform_0" lane="Bodafors_platform_0_0" startPos="0" endPos="200" name="Bodafors_platform_0"/>
+    <busStop id="stop_Bodafors_platform_1" lane="Bodafors_platform_1_0" startPos="0" endPos="200" name="Bodafors_platform_1"/>
+    <busStop id="stop_Bjorkoby_platform_0" lane="Bjorkoby_platform_0_0" startPos="0" endPos="200" name="Bjorkoby_platform_0"/>
+    <busStop id="stop_Bjorkoby_platform_1" lane="Bjorkoby_platform_1_0" startPos="0" endPos="200" name="Bjorkoby_platform_1"/>
+    <busStop id="stop_Brinellskolan_platform_0" lane="Brinellskolan_platform_0_0" startPos="0" endPos="200" name="Brinellskolan_platform_0"/>
+    <busStop id="stop_Brinellskolan_platform_1" lane="Brinellskolan_platform_1_0" startPos="0" endPos="200" name="Brinellskolan_platform_1"/>
+    <busStop id="stop_Eksjo_platform_0" lane="Eksjo_platform_0_0" startPos="0" endPos="200" name="Eksjo_platform_0"/>
+    <busStop id="stop_Eksjo_platform_1" lane="Eksjo_platform_1_0" startPos="0" endPos="200" name="Eksjo_platform_1"/>
+    <busStop id="stop_Fredriksdal_platform_0" lane="Fredriksdal_platform_0_0" startPos="0" endPos="200" name="Fredriksdal_platform_0"/>
+    <busStop id="stop_Fredriksdal_platform_1" lane="Fredriksdal_platform_1_0" startPos="0" endPos="200" name="Fredriksdal_platform_1"/>
+    <busStop id="stop_Flisby_platform_0" lane="Flisby_platform_0_0" startPos="0" endPos="200" name="Flisby_platform_0"/>
+    <busStop id="stop_Flisby_platform_1" lane="Flisby_platform_1_0" startPos="0" endPos="200" name="Flisby_platform_1"/>
+    <busStop id="stop_Forserum_platform_0" lane="Forserum_platform_0_0" startPos="0" endPos="200" name="Forserum_platform_0"/>
+    <busStop id="stop_Forserum_platform_1" lane="Forserum_platform_1_0" startPos="0" endPos="200" name="Forserum_platform_1"/>
+    <busStop id="stop_Gamlarp_platform_0" lane="Gamlarp_platform_0_0" startPos="0" endPos="200" name="Gamlarp_platform_0"/>
+    <busStop id="stop_Gamlarp_platform_1" lane="Gamlarp_platform_1_0" startPos="0" endPos="200" name="Gamlarp_platform_1"/>
+    <busStop id="stop_Grimstorp_platform_0" lane="Grimstorp_platform_0_0" startPos="0" endPos="200" name="Grimstorp_platform_0"/>
+    <busStop id="stop_Grimstorp_platform_1" lane="Grimstorp_platform_1_0" startPos="0" endPos="200" name="Grimstorp_platform_1"/>
+    <busStop id="stop_Krokesbo_platform_0" lane="Krokesbo_platform_0_0" startPos="0" endPos="200" name="Krokesbo_platform_0"/>
+    <busStop id="stop_Krokesbo_platform_1" lane="Krokesbo_platform_1_0" startPos="0" endPos="200" name="Krokesbo_platform_1"/>
+    <busStop id="stop_Malmback_platform_0" lane="Malmback_platform_0_0" startPos="0" endPos="200" name="Malmback_platform_0"/>
+    <busStop id="stop_Malmback_platform_1" lane="Malmback_platform_1_0" startPos="0" endPos="200" name="Malmback_platform_1"/>
+    <busStop id="stop_Nassjo_central_platform_0" lane="Nassjo_central_platform_0_0" startPos="0" endPos="200" name="Nassjo_central_platform_0"/>
+    <busStop id="stop_Nassjo_central_platform_1" lane="Nassjo_central_platform_1_0" startPos="0" endPos="200" name="Nassjo_central_platform_1"/>
+    <busStop id="stop_Nassjo_central_platform_2" lane="Nassjo_central_platform_2_0" startPos="0" endPos="200" name="Nassjo_central_platform_2"/>
+    <busStop id="stop_Nassjo_central_platform_3" lane="Nassjo_central_platform_3_0" startPos="0" endPos="200" name="Nassjo_central_platform_3"/>
+    <busStop id="stop_Nassjo_central_platform_4" lane="Nassjo_central_platform_4_0" startPos="0" endPos="200" name="Nassjo_central_platform_4"/>
+    <busStop id="stop_Nassjo_central_platform_5" lane="Nassjo_central_platform_5_0" startPos="0" endPos="200" name="Nassjo_central_platform_5"/>
+    <busStop id="stop_Ormaryd_platform_0" lane="Ormaryd_platform_0_0" startPos="0" endPos="200" name="Ormaryd_platform_0"/>
+    <busStop id="stop_Ormaryd_platform_1" lane="Ormaryd_platform_1_0" startPos="0" endPos="200" name="Ormaryd_platform_1"/>
+    <busStop id="stop_Stensjon_platform_0" lane="Stensjon_platform_0_0" startPos="0" endPos="200" name="Stensjon_platform_0"/>
+    <busStop id="stop_Stensjon_platform_1" lane="Stensjon_platform_1_0" startPos="0" endPos="200" name="Stensjon_platform_1"/>
+    <busStop id="stop_Stolpen_platform_0" lane="Stolpen_platform_0_0" startPos="0" endPos="200" name="Stolpen_platform_0"/>
+    <busStop id="stop_Stolpen_platform_1" lane="Stolpen_platform_1_0" startPos="0" endPos="200" name="Stolpen_platform_1"/>
+    <busStop id="stop_Tjunnaryd_platform_0" lane="Tjunnaryd_platform_0_0" startPos="0" endPos="200" name="Tjunnaryd_platform_0"/>
+    <busStop id="stop_Tjunnaryd_platform_1" lane="Tjunnaryd_platform_1_0" startPos="0" endPos="200" name="Tjunnaryd_platform_1"/>
+    <busStop id="stop_Ulvstorp_platform_0" lane="Ulvstorp_platform_0_0" startPos="0" endPos="200" name="Ulvstorp_platform_0"/>
+    <busStop id="stop_Ulvstorp_platform_1" lane="Ulvstorp_platform_1_0" startPos="0" endPos="200" name="Ulvstorp_platform_1"/>
+    <busStop id="stop_Vimnarp_platform_0" lane="Vimnarp_platform_0_0" startPos="0" endPos="200" name="Vimnarp_platform_0"/>
+    <busStop id="stop_Vimnarp_platform_1" lane="Vimnarp_platform_1_0" startPos="0" endPos="200" name="Vimnarp_platform_1"/>
+    <busStop id="stop_Ang_platform_0" lane="Ang_platform_0_0" startPos="0" endPos="200" name="Ang_platform_0"/>
+    <busStop id="stop_Ang_platform_1" lane="Ang_platform_1_0" startPos="0" endPos="200" name="Ang_platform_1"/>
+</additional>

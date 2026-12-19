@@ -1,0 +1,167 @@
+RAILWAY NETWORK: Nassjo_junction
+======================================================================
+
+STATIONS:
+----------------------------------------------------------------------
+Ang                            (Ang_in)
+Bjorkoby                       (Bjorkoby_in)
+Bodafors                       (Bodafors_in)
+Brinellskolan                  (Brinellskolan_in)
+Eksjo                          (Eksjo_in)
+Flisby                         (Flisby_in)
+Forserum                       (Forserum_in)
+Fredriksdal                    (Fredriksdal_in)
+Gamlarp                        (Gamlarp_in)
+Grimstorp                      (Grimstorp_in)
+Krokesbo                       (Krokesbo_in)
+Malmback                       (Malmback_in)
+Nassjo                         (Nassjo_central_in)
+Ormaryd                        (Ormaryd_in)
+Stensjon                       (Stensjon_in)
+Stolpen                        (Stolpen_in)
+Tjunnaryd                      (Tjunnaryd_in)
+Ulvstorp                       (Ulvstorp_in)
+Vimnarp                        (Vimnarp_in)
+
+
+CONNECTIONS WITH BLOCK SECTIONS:
+----------------------------------------------------------------------
+
+Flisby -> Vimnarp
+  Distance: 11011m
+  Tracks: 2
+  Speed: 180km/h
+  Block sections: 11
+  Crossovers: 48
+
+Vimnarp -> Gamlarp
+  Distance: 3010m
+  Tracks: 2
+  Speed: 180km/h
+  Block sections: 3
+  Crossovers: 56
+
+Gamlarp -> Nässjö central
+  Distance: 3332m
+  Tracks: 2
+  Speed: 180km/h
+  Block sections: 3
+  Crossovers: 156
+
+Brinellskolan -> Nässjö central
+  Distance: 2051m
+  Tracks: 2
+  Speed: 70km/h
+  Block sections: 2
+  Crossovers: 176
+
+Ormaryd -> Brinellskolan
+  Distance: 7820m
+  Tracks: 2
+  Speed: 90km/h
+  Block sections: 8
+  Crossovers: 64
+
+Eksjö -> Ormaryd
+  Distance: 8589m
+  Tracks: 2
+  Speed: 90km/h
+  Block sections: 9
+  Crossovers: 60
+
+Stensjön -> Nässjö central
+  Distance: 10828m
+  Tracks: 2
+  Speed: 100km/h
+  Block sections: 11
+  Crossovers: 180
+
+Björköby -> Stensjön
+  Distance: 8596m
+  Tracks: 2
+  Speed: 100km/h
+  Block sections: 9
+  Crossovers: 84
+
+Tjunnaryd -> Björköby
+  Distance: 4297m
+  Tracks: 2
+  Speed: 100km/h
+  Block sections: 4
+  Crossovers: 44
+
+Grimstorp -> Nässjö central
+  Distance: 10519m
+  Tracks: 2
+  Speed: 200km/h
+  Block sections: 11
+  Crossovers: 168
+
+Bodafors -> Grimstorp
+  Distance: 5651m
+  Tracks: 2
+  Speed: 200km/h
+  Block sections: 6
+  Crossovers: 68
+
+Ulvstorp -> Bodafors
+  Distance: 3248m
+  Tracks: 2
+  Speed: 200km/h
+  Block sections: 3
+  Crossovers: 28
+
+Fredriksdal -> Nässjö central
+  Distance: 7185m
+  Tracks: 2
+  Speed: 100km/h
+  Block sections: 7
+  Crossovers: 160
+
+Stolpen -> Fredriksdal
+  Distance: 3657m
+  Tracks: 2
+  Speed: 100km/h
+  Block sections: 4
+  Crossovers: 56
+
+Malmbäck -> Stolpen
+  Distance: 5756m
+  Tracks: 2
+  Speed: 120km/h
+  Block sections: 6
+  Crossovers: 32
+
+Äng -> Nässjö central
+  Distance: 8917m
+  Tracks: 2
+  Speed: 140km/h
+  Block sections: 9
+  Crossovers: 160
+
+Krökesbo -> Äng
+  Distance: 4145m
+  Tracks: 2
+  Speed: 160km/h
+  Block sections: 4
+  Crossovers: 48
+
+Forserum -> Krökesbo
+  Distance: 2019m
+  Tracks: 2
+  Speed: 160km/h
+  Block sections: 2
+  Crossovers: 16
+
+
+NETWORK STATISTICS:
+----------------------------------------------------------------------
+Total stations: 19
+Total block boundaries: 376
+Total nodes: 517
+Total edges: 593
+Total block sections (TraCI): 224
+Total crossovers: 376
+
+Total track length: 456.40 km
+Average block section length: 770m

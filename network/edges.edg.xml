@@ -1,0 +1,972 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+<edge id="Bodafors_p0_in_edge" from="Bodafors_in" to="Bodafors_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Bodafors_platform_0" from="Bodafors_p0_in" to="Bodafors_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Bodafors_p0_out_edge" from="Bodafors_p0_out" to="Bodafors_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Bodafors_p1_in_edge" from="Bodafors_in" to="Bodafors_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Bodafors_platform_1" from="Bodafors_p1_in" to="Bodafors_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Bodafors_p1_out_edge" from="Bodafors_p1_out" to="Bodafors_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Bjorkoby_p0_in_edge" from="Bjorkoby_in" to="Bjorkoby_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Bjorkoby_platform_0" from="Bjorkoby_p0_in" to="Bjorkoby_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Bjorkoby_p0_out_edge" from="Bjorkoby_p0_out" to="Bjorkoby_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Bjorkoby_p1_in_edge" from="Bjorkoby_in" to="Bjorkoby_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Bjorkoby_platform_1" from="Bjorkoby_p1_in" to="Bjorkoby_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Bjorkoby_p1_out_edge" from="Bjorkoby_p1_out" to="Bjorkoby_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Brinellskolan_p0_in_edge" from="Brinellskolan_in" to="Brinellskolan_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Brinellskolan_platform_0" from="Brinellskolan_p0_in" to="Brinellskolan_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Brinellskolan_p0_out_edge" from="Brinellskolan_p0_out" to="Brinellskolan_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Brinellskolan_p1_in_edge" from="Brinellskolan_in" to="Brinellskolan_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Brinellskolan_platform_1" from="Brinellskolan_p1_in" to="Brinellskolan_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Brinellskolan_p1_out_edge" from="Brinellskolan_p1_out" to="Brinellskolan_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Eksjo_p0_in_edge" from="Eksjo_in" to="Eksjo_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Eksjo_platform_0" from="Eksjo_p0_in" to="Eksjo_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Eksjo_p0_out_edge" from="Eksjo_p0_out" to="Eksjo_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Eksjo_p1_in_edge" from="Eksjo_in" to="Eksjo_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Eksjo_platform_1" from="Eksjo_p1_in" to="Eksjo_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Eksjo_p1_out_edge" from="Eksjo_p1_out" to="Eksjo_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Fredriksdal_p0_in_edge" from="Fredriksdal_in" to="Fredriksdal_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Fredriksdal_platform_0" from="Fredriksdal_p0_in" to="Fredriksdal_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Fredriksdal_p0_out_edge" from="Fredriksdal_p0_out" to="Fredriksdal_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Fredriksdal_p1_in_edge" from="Fredriksdal_in" to="Fredriksdal_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Fredriksdal_platform_1" from="Fredriksdal_p1_in" to="Fredriksdal_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Fredriksdal_p1_out_edge" from="Fredriksdal_p1_out" to="Fredriksdal_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Flisby_p0_in_edge" from="Flisby_in" to="Flisby_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Flisby_platform_0" from="Flisby_p0_in" to="Flisby_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Flisby_p0_out_edge" from="Flisby_p0_out" to="Flisby_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Flisby_p1_in_edge" from="Flisby_in" to="Flisby_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Flisby_platform_1" from="Flisby_p1_in" to="Flisby_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Flisby_p1_out_edge" from="Flisby_p1_out" to="Flisby_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Forserum_p0_in_edge" from="Forserum_in" to="Forserum_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Forserum_platform_0" from="Forserum_p0_in" to="Forserum_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Forserum_p0_out_edge" from="Forserum_p0_out" to="Forserum_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Forserum_p1_in_edge" from="Forserum_in" to="Forserum_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Forserum_platform_1" from="Forserum_p1_in" to="Forserum_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Forserum_p1_out_edge" from="Forserum_p1_out" to="Forserum_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Gamlarp_p0_in_edge" from="Gamlarp_in" to="Gamlarp_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Gamlarp_platform_0" from="Gamlarp_p0_in" to="Gamlarp_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Gamlarp_p0_out_edge" from="Gamlarp_p0_out" to="Gamlarp_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Gamlarp_p1_in_edge" from="Gamlarp_in" to="Gamlarp_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Gamlarp_platform_1" from="Gamlarp_p1_in" to="Gamlarp_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Gamlarp_p1_out_edge" from="Gamlarp_p1_out" to="Gamlarp_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Grimstorp_p0_in_edge" from="Grimstorp_in" to="Grimstorp_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Grimstorp_platform_0" from="Grimstorp_p0_in" to="Grimstorp_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Grimstorp_p0_out_edge" from="Grimstorp_p0_out" to="Grimstorp_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Grimstorp_p1_in_edge" from="Grimstorp_in" to="Grimstorp_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Grimstorp_platform_1" from="Grimstorp_p1_in" to="Grimstorp_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Grimstorp_p1_out_edge" from="Grimstorp_p1_out" to="Grimstorp_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Krokesbo_p0_in_edge" from="Krokesbo_in" to="Krokesbo_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Krokesbo_platform_0" from="Krokesbo_p0_in" to="Krokesbo_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Krokesbo_p0_out_edge" from="Krokesbo_p0_out" to="Krokesbo_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Krokesbo_p1_in_edge" from="Krokesbo_in" to="Krokesbo_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Krokesbo_platform_1" from="Krokesbo_p1_in" to="Krokesbo_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Krokesbo_p1_out_edge" from="Krokesbo_p1_out" to="Krokesbo_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Malmback_p0_in_edge" from="Malmback_in" to="Malmback_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Malmback_platform_0" from="Malmback_p0_in" to="Malmback_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Malmback_p0_out_edge" from="Malmback_p0_out" to="Malmback_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Malmback_p1_in_edge" from="Malmback_in" to="Malmback_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Malmback_platform_1" from="Malmback_p1_in" to="Malmback_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Malmback_p1_out_edge" from="Malmback_p1_out" to="Malmback_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Nassjo_central_p0_in_edge" from="Nassjo_central_in" to="Nassjo_central_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Nassjo_central_platform_0" from="Nassjo_central_p0_in" to="Nassjo_central_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Nassjo_central_p0_out_edge" from="Nassjo_central_p0_out" to="Nassjo_central_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Nassjo_central_p1_in_edge" from="Nassjo_central_in" to="Nassjo_central_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Nassjo_central_platform_1" from="Nassjo_central_p1_in" to="Nassjo_central_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Nassjo_central_p1_out_edge" from="Nassjo_central_p1_out" to="Nassjo_central_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Nassjo_central_p2_in_edge" from="Nassjo_central_in" to="Nassjo_central_p2_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Nassjo_central_platform_2" from="Nassjo_central_p2_in" to="Nassjo_central_p2_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Nassjo_central_p2_out_edge" from="Nassjo_central_p2_out" to="Nassjo_central_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Nassjo_central_p3_in_edge" from="Nassjo_central_in" to="Nassjo_central_p3_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Nassjo_central_platform_3" from="Nassjo_central_p3_in" to="Nassjo_central_p3_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Nassjo_central_p3_out_edge" from="Nassjo_central_p3_out" to="Nassjo_central_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Nassjo_central_p4_in_edge" from="Nassjo_central_in" to="Nassjo_central_p4_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Nassjo_central_platform_4" from="Nassjo_central_p4_in" to="Nassjo_central_p4_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Nassjo_central_p4_out_edge" from="Nassjo_central_p4_out" to="Nassjo_central_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Nassjo_central_p5_in_edge" from="Nassjo_central_in" to="Nassjo_central_p5_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Nassjo_central_platform_5" from="Nassjo_central_p5_in" to="Nassjo_central_p5_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Nassjo_central_p5_out_edge" from="Nassjo_central_p5_out" to="Nassjo_central_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Ormaryd_p0_in_edge" from="Ormaryd_in" to="Ormaryd_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Ormaryd_platform_0" from="Ormaryd_p0_in" to="Ormaryd_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Ormaryd_p0_out_edge" from="Ormaryd_p0_out" to="Ormaryd_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Ormaryd_p1_in_edge" from="Ormaryd_in" to="Ormaryd_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Ormaryd_platform_1" from="Ormaryd_p1_in" to="Ormaryd_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Ormaryd_p1_out_edge" from="Ormaryd_p1_out" to="Ormaryd_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Stensjon_p0_in_edge" from="Stensjon_in" to="Stensjon_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Stensjon_platform_0" from="Stensjon_p0_in" to="Stensjon_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Stensjon_p0_out_edge" from="Stensjon_p0_out" to="Stensjon_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Stensjon_p1_in_edge" from="Stensjon_in" to="Stensjon_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Stensjon_platform_1" from="Stensjon_p1_in" to="Stensjon_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Stensjon_p1_out_edge" from="Stensjon_p1_out" to="Stensjon_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Stolpen_p0_in_edge" from="Stolpen_in" to="Stolpen_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Stolpen_platform_0" from="Stolpen_p0_in" to="Stolpen_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Stolpen_p0_out_edge" from="Stolpen_p0_out" to="Stolpen_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Stolpen_p1_in_edge" from="Stolpen_in" to="Stolpen_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Stolpen_platform_1" from="Stolpen_p1_in" to="Stolpen_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Stolpen_p1_out_edge" from="Stolpen_p1_out" to="Stolpen_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Tjunnaryd_p0_in_edge" from="Tjunnaryd_in" to="Tjunnaryd_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Tjunnaryd_platform_0" from="Tjunnaryd_p0_in" to="Tjunnaryd_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Tjunnaryd_p0_out_edge" from="Tjunnaryd_p0_out" to="Tjunnaryd_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Tjunnaryd_p1_in_edge" from="Tjunnaryd_in" to="Tjunnaryd_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Tjunnaryd_platform_1" from="Tjunnaryd_p1_in" to="Tjunnaryd_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Tjunnaryd_p1_out_edge" from="Tjunnaryd_p1_out" to="Tjunnaryd_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Ulvstorp_p0_in_edge" from="Ulvstorp_in" to="Ulvstorp_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Ulvstorp_platform_0" from="Ulvstorp_p0_in" to="Ulvstorp_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Ulvstorp_p0_out_edge" from="Ulvstorp_p0_out" to="Ulvstorp_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Ulvstorp_p1_in_edge" from="Ulvstorp_in" to="Ulvstorp_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Ulvstorp_platform_1" from="Ulvstorp_p1_in" to="Ulvstorp_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Ulvstorp_p1_out_edge" from="Ulvstorp_p1_out" to="Ulvstorp_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Vimnarp_p0_in_edge" from="Vimnarp_in" to="Vimnarp_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Vimnarp_platform_0" from="Vimnarp_p0_in" to="Vimnarp_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Vimnarp_p0_out_edge" from="Vimnarp_p0_out" to="Vimnarp_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Vimnarp_p1_in_edge" from="Vimnarp_in" to="Vimnarp_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Vimnarp_platform_1" from="Vimnarp_p1_in" to="Vimnarp_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Vimnarp_p1_out_edge" from="Vimnarp_p1_out" to="Vimnarp_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Ang_p0_in_edge" from="Ang_in" to="Ang_p0_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Ang_platform_0" from="Ang_p0_in" to="Ang_p0_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Ang_p0_out_edge" from="Ang_p0_out" to="Ang_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Ang_p1_in_edge" from="Ang_in" to="Ang_p1_in" numLanes="1" speed="8.33" length="20"/>
+<edge id="Ang_platform_1" from="Ang_p1_in" to="Ang_p1_out" numLanes="1" speed="8.33" length="200"/>
+<edge id="Ang_p1_out_edge" from="Ang_p1_out" to="Ang_out" numLanes="1" speed="8.33" length="20"/>
+<edge id="Bodafors_depot_siding" from="Bodafors_out" to="Bodafors_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Bjorkoby_depot_siding" from="Bjorkoby_out" to="Bjorkoby_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Brinellskolan_depot_siding" from="Brinellskolan_out" to="Brinellskolan_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Eksjo_depot_siding" from="Eksjo_out" to="Eksjo_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Fredriksdal_depot_siding" from="Fredriksdal_out" to="Fredriksdal_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Flisby_depot_siding" from="Flisby_out" to="Flisby_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Forserum_depot_siding" from="Forserum_out" to="Forserum_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Gamlarp_depot_siding" from="Gamlarp_out" to="Gamlarp_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Grimstorp_depot_siding" from="Grimstorp_out" to="Grimstorp_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Krokesbo_depot_siding" from="Krokesbo_out" to="Krokesbo_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Malmback_depot_siding" from="Malmback_out" to="Malmback_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Nassjo_central_depot_siding" from="Nassjo_central_out" to="Nassjo_central_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Ormaryd_depot_siding" from="Ormaryd_out" to="Ormaryd_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Stensjon_depot_siding" from="Stensjon_out" to="Stensjon_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Stolpen_depot_siding" from="Stolpen_out" to="Stolpen_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Tjunnaryd_depot_siding" from="Tjunnaryd_out" to="Tjunnaryd_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Ulvstorp_depot_siding" from="Ulvstorp_out" to="Ulvstorp_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Vimnarp_depot_siding" from="Vimnarp_out" to="Vimnarp_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="Ang_depot_siding" from="Ang_out" to="Ang_depot_node" numLanes="1" speed="8.33" length="200.0"/>
+<edge id="edge_Flisby_Vimnarp_t0_0" from="Flisby_out" to="block_Flisby_Vimnarp_t0_1" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t0_1" from="block_Flisby_Vimnarp_t0_1" to="block_Flisby_Vimnarp_t0_2" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t0_2" from="block_Flisby_Vimnarp_t0_2" to="block_Flisby_Vimnarp_t0_3" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t0_3" from="block_Flisby_Vimnarp_t0_3" to="block_Flisby_Vimnarp_t0_4" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t0_4" from="block_Flisby_Vimnarp_t0_4" to="block_Flisby_Vimnarp_t0_5" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t0_5" from="block_Flisby_Vimnarp_t0_5" to="block_Flisby_Vimnarp_t0_6" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t0_6" from="block_Flisby_Vimnarp_t0_6" to="block_Flisby_Vimnarp_t0_7" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t0_7" from="block_Flisby_Vimnarp_t0_7" to="block_Flisby_Vimnarp_t0_8" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t0_8" from="block_Flisby_Vimnarp_t0_8" to="block_Flisby_Vimnarp_t0_9" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t0_9" from="block_Flisby_Vimnarp_t0_9" to="block_Flisby_Vimnarp_t0_10" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t0_10" from="block_Flisby_Vimnarp_t0_10" to="Vimnarp_in" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t0_0" from="Vimnarp_out" to="block_Vimnarp_Flisby_t0_1" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t0_1" from="block_Vimnarp_Flisby_t0_1" to="block_Vimnarp_Flisby_t0_2" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t0_2" from="block_Vimnarp_Flisby_t0_2" to="block_Vimnarp_Flisby_t0_3" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t0_3" from="block_Vimnarp_Flisby_t0_3" to="block_Vimnarp_Flisby_t0_4" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t0_4" from="block_Vimnarp_Flisby_t0_4" to="block_Vimnarp_Flisby_t0_5" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t0_5" from="block_Vimnarp_Flisby_t0_5" to="block_Vimnarp_Flisby_t0_6" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t0_6" from="block_Vimnarp_Flisby_t0_6" to="block_Vimnarp_Flisby_t0_7" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t0_7" from="block_Vimnarp_Flisby_t0_7" to="block_Vimnarp_Flisby_t0_8" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t0_8" from="block_Vimnarp_Flisby_t0_8" to="block_Vimnarp_Flisby_t0_9" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t0_9" from="block_Vimnarp_Flisby_t0_9" to="block_Vimnarp_Flisby_t0_10" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t0_10" from="block_Vimnarp_Flisby_t0_10" to="Flisby_in" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t1_0" from="Flisby_out" to="block_Flisby_Vimnarp_t1_1" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t1_1" from="block_Flisby_Vimnarp_t1_1" to="block_Flisby_Vimnarp_t1_2" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t1_2" from="block_Flisby_Vimnarp_t1_2" to="block_Flisby_Vimnarp_t1_3" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t1_3" from="block_Flisby_Vimnarp_t1_3" to="block_Flisby_Vimnarp_t1_4" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t1_4" from="block_Flisby_Vimnarp_t1_4" to="block_Flisby_Vimnarp_t1_5" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t1_5" from="block_Flisby_Vimnarp_t1_5" to="block_Flisby_Vimnarp_t1_6" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t1_6" from="block_Flisby_Vimnarp_t1_6" to="block_Flisby_Vimnarp_t1_7" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t1_7" from="block_Flisby_Vimnarp_t1_7" to="block_Flisby_Vimnarp_t1_8" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t1_8" from="block_Flisby_Vimnarp_t1_8" to="block_Flisby_Vimnarp_t1_9" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t1_9" from="block_Flisby_Vimnarp_t1_9" to="block_Flisby_Vimnarp_t1_10" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Flisby_Vimnarp_t1_10" from="block_Flisby_Vimnarp_t1_10" to="Vimnarp_in" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t1_0" from="Vimnarp_out" to="block_Vimnarp_Flisby_t1_1" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t1_1" from="block_Vimnarp_Flisby_t1_1" to="block_Vimnarp_Flisby_t1_2" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t1_2" from="block_Vimnarp_Flisby_t1_2" to="block_Vimnarp_Flisby_t1_3" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t1_3" from="block_Vimnarp_Flisby_t1_3" to="block_Vimnarp_Flisby_t1_4" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t1_4" from="block_Vimnarp_Flisby_t1_4" to="block_Vimnarp_Flisby_t1_5" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t1_5" from="block_Vimnarp_Flisby_t1_5" to="block_Vimnarp_Flisby_t1_6" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t1_6" from="block_Vimnarp_Flisby_t1_6" to="block_Vimnarp_Flisby_t1_7" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t1_7" from="block_Vimnarp_Flisby_t1_7" to="block_Vimnarp_Flisby_t1_8" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t1_8" from="block_Vimnarp_Flisby_t1_8" to="block_Vimnarp_Flisby_t1_9" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t1_9" from="block_Vimnarp_Flisby_t1_9" to="block_Vimnarp_Flisby_t1_10" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Flisby_t1_10" from="block_Vimnarp_Flisby_t1_10" to="Flisby_in" numLanes="1" speed="50.00" length="1000.9983512672846"/>
+<edge id="edge_Vimnarp_Gamlarp_t0_0" from="Vimnarp_out" to="block_Vimnarp_Gamlarp_t0_1" numLanes="1" speed="50.00" length="1003.2541289452637"/>
+<edge id="edge_Vimnarp_Gamlarp_t0_1" from="block_Vimnarp_Gamlarp_t0_1" to="block_Vimnarp_Gamlarp_t0_2" numLanes="1" speed="50.00" length="1003.2541289452637"/>
+<edge id="edge_Vimnarp_Gamlarp_t0_2" from="block_Vimnarp_Gamlarp_t0_2" to="Gamlarp_in" numLanes="1" speed="50.00" length="1003.2541289452637"/>
+<edge id="edge_Gamlarp_Vimnarp_t0_0" from="Gamlarp_out" to="block_Gamlarp_Vimnarp_t0_1" numLanes="1" speed="50.00" length="1003.2541289452637"/>
+<edge id="edge_Gamlarp_Vimnarp_t0_1" from="block_Gamlarp_Vimnarp_t0_1" to="block_Gamlarp_Vimnarp_t0_2" numLanes="1" speed="50.00" length="1003.2541289452637"/>
+<edge id="edge_Gamlarp_Vimnarp_t0_2" from="block_Gamlarp_Vimnarp_t0_2" to="Vimnarp_in" numLanes="1" speed="50.00" length="1003.2541289452637"/>
+<edge id="edge_Vimnarp_Gamlarp_t1_0" from="Vimnarp_out" to="block_Vimnarp_Gamlarp_t1_1" numLanes="1" speed="50.00" length="1003.2541289452637"/>
+<edge id="edge_Vimnarp_Gamlarp_t1_1" from="block_Vimnarp_Gamlarp_t1_1" to="block_Vimnarp_Gamlarp_t1_2" numLanes="1" speed="50.00" length="1003.2541289452637"/>
+<edge id="edge_Vimnarp_Gamlarp_t1_2" from="block_Vimnarp_Gamlarp_t1_2" to="Gamlarp_in" numLanes="1" speed="50.00" length="1003.2541289452637"/>
+<edge id="edge_Gamlarp_Vimnarp_t1_0" from="Gamlarp_out" to="block_Gamlarp_Vimnarp_t1_1" numLanes="1" speed="50.00" length="1003.2541289452637"/>
+<edge id="edge_Gamlarp_Vimnarp_t1_1" from="block_Gamlarp_Vimnarp_t1_1" to="block_Gamlarp_Vimnarp_t1_2" numLanes="1" speed="50.00" length="1003.2541289452637"/>
+<edge id="edge_Gamlarp_Vimnarp_t1_2" from="block_Gamlarp_Vimnarp_t1_2" to="Vimnarp_in" numLanes="1" speed="50.00" length="1003.2541289452637"/>
+<edge id="edge_Gamlarp_Nassjo_central_t0_0" from="Gamlarp_out" to="block_Gamlarp_Nassjo_central_t0_1" numLanes="1" speed="50.00" length="1110.6020197607852"/>
+<edge id="edge_Gamlarp_Nassjo_central_t0_1" from="block_Gamlarp_Nassjo_central_t0_1" to="block_Gamlarp_Nassjo_central_t0_2" numLanes="1" speed="50.00" length="1110.6020197607852"/>
+<edge id="edge_Gamlarp_Nassjo_central_t0_2" from="block_Gamlarp_Nassjo_central_t0_2" to="Nassjo_central_in" numLanes="1" speed="50.00" length="1110.6020197607852"/>
+<edge id="edge_Nassjo_central_Gamlarp_t0_0" from="Nassjo_central_out" to="block_Nassjo_central_Gamlarp_t0_1" numLanes="1" speed="50.00" length="1110.6020197607852"/>
+<edge id="edge_Nassjo_central_Gamlarp_t0_1" from="block_Nassjo_central_Gamlarp_t0_1" to="block_Nassjo_central_Gamlarp_t0_2" numLanes="1" speed="50.00" length="1110.6020197607852"/>
+<edge id="edge_Nassjo_central_Gamlarp_t0_2" from="block_Nassjo_central_Gamlarp_t0_2" to="Gamlarp_in" numLanes="1" speed="50.00" length="1110.6020197607852"/>
+<edge id="edge_Gamlarp_Nassjo_central_t1_0" from="Gamlarp_out" to="block_Gamlarp_Nassjo_central_t1_1" numLanes="1" speed="50.00" length="1110.6020197607852"/>
+<edge id="edge_Gamlarp_Nassjo_central_t1_1" from="block_Gamlarp_Nassjo_central_t1_1" to="block_Gamlarp_Nassjo_central_t1_2" numLanes="1" speed="50.00" length="1110.6020197607852"/>
+<edge id="edge_Gamlarp_Nassjo_central_t1_2" from="block_Gamlarp_Nassjo_central_t1_2" to="Nassjo_central_in" numLanes="1" speed="50.00" length="1110.6020197607852"/>
+<edge id="edge_Nassjo_central_Gamlarp_t1_0" from="Nassjo_central_out" to="block_Nassjo_central_Gamlarp_t1_1" numLanes="1" speed="50.00" length="1110.6020197607852"/>
+<edge id="edge_Nassjo_central_Gamlarp_t1_1" from="block_Nassjo_central_Gamlarp_t1_1" to="block_Nassjo_central_Gamlarp_t1_2" numLanes="1" speed="50.00" length="1110.6020197607852"/>
+<edge id="edge_Nassjo_central_Gamlarp_t1_2" from="block_Nassjo_central_Gamlarp_t1_2" to="Gamlarp_in" numLanes="1" speed="50.00" length="1110.6020197607852"/>
+<edge id="edge_Brinellskolan_Nassjo_central_t0_0" from="Brinellskolan_out" to="block_Brinellskolan_Nassjo_central_t0_1" numLanes="1" speed="19.44" length="1025.6958390403304"/>
+<edge id="edge_Brinellskolan_Nassjo_central_t0_1" from="block_Brinellskolan_Nassjo_central_t0_1" to="Nassjo_central_in" numLanes="1" speed="19.44" length="1025.6958390403304"/>
+<edge id="edge_Nassjo_central_Brinellskolan_t0_0" from="Nassjo_central_out" to="block_Nassjo_central_Brinellskolan_t0_1" numLanes="1" speed="19.44" length="1025.6958390403304"/>
+<edge id="edge_Nassjo_central_Brinellskolan_t0_1" from="block_Nassjo_central_Brinellskolan_t0_1" to="Brinellskolan_in" numLanes="1" speed="19.44" length="1025.6958390403304"/>
+<edge id="edge_Brinellskolan_Nassjo_central_t1_0" from="Brinellskolan_out" to="block_Brinellskolan_Nassjo_central_t1_1" numLanes="1" speed="19.44" length="1025.6958390403304"/>
+<edge id="edge_Brinellskolan_Nassjo_central_t1_1" from="block_Brinellskolan_Nassjo_central_t1_1" to="Nassjo_central_in" numLanes="1" speed="19.44" length="1025.6958390403304"/>
+<edge id="edge_Nassjo_central_Brinellskolan_t1_0" from="Nassjo_central_out" to="block_Nassjo_central_Brinellskolan_t1_1" numLanes="1" speed="19.44" length="1025.6958390403304"/>
+<edge id="edge_Nassjo_central_Brinellskolan_t1_1" from="block_Nassjo_central_Brinellskolan_t1_1" to="Brinellskolan_in" numLanes="1" speed="19.44" length="1025.6958390403304"/>
+<edge id="edge_Ormaryd_Brinellskolan_t0_0" from="Ormaryd_out" to="block_Ormaryd_Brinellskolan_t0_1" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Ormaryd_Brinellskolan_t0_1" from="block_Ormaryd_Brinellskolan_t0_1" to="block_Ormaryd_Brinellskolan_t0_2" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Ormaryd_Brinellskolan_t0_2" from="block_Ormaryd_Brinellskolan_t0_2" to="block_Ormaryd_Brinellskolan_t0_3" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Ormaryd_Brinellskolan_t0_3" from="block_Ormaryd_Brinellskolan_t0_3" to="block_Ormaryd_Brinellskolan_t0_4" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Ormaryd_Brinellskolan_t0_4" from="block_Ormaryd_Brinellskolan_t0_4" to="block_Ormaryd_Brinellskolan_t0_5" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Ormaryd_Brinellskolan_t0_5" from="block_Ormaryd_Brinellskolan_t0_5" to="block_Ormaryd_Brinellskolan_t0_6" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Ormaryd_Brinellskolan_t0_6" from="block_Ormaryd_Brinellskolan_t0_6" to="block_Ormaryd_Brinellskolan_t0_7" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Ormaryd_Brinellskolan_t0_7" from="block_Ormaryd_Brinellskolan_t0_7" to="Brinellskolan_in" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Brinellskolan_Ormaryd_t0_0" from="Brinellskolan_out" to="block_Brinellskolan_Ormaryd_t0_1" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Brinellskolan_Ormaryd_t0_1" from="block_Brinellskolan_Ormaryd_t0_1" to="block_Brinellskolan_Ormaryd_t0_2" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Brinellskolan_Ormaryd_t0_2" from="block_Brinellskolan_Ormaryd_t0_2" to="block_Brinellskolan_Ormaryd_t0_3" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Brinellskolan_Ormaryd_t0_3" from="block_Brinellskolan_Ormaryd_t0_3" to="block_Brinellskolan_Ormaryd_t0_4" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Brinellskolan_Ormaryd_t0_4" from="block_Brinellskolan_Ormaryd_t0_4" to="block_Brinellskolan_Ormaryd_t0_5" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Brinellskolan_Ormaryd_t0_5" from="block_Brinellskolan_Ormaryd_t0_5" to="block_Brinellskolan_Ormaryd_t0_6" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Brinellskolan_Ormaryd_t0_6" from="block_Brinellskolan_Ormaryd_t0_6" to="block_Brinellskolan_Ormaryd_t0_7" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Brinellskolan_Ormaryd_t0_7" from="block_Brinellskolan_Ormaryd_t0_7" to="Ormaryd_in" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Ormaryd_Brinellskolan_t1_0" from="Ormaryd_out" to="block_Ormaryd_Brinellskolan_t1_1" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Ormaryd_Brinellskolan_t1_1" from="block_Ormaryd_Brinellskolan_t1_1" to="block_Ormaryd_Brinellskolan_t1_2" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Ormaryd_Brinellskolan_t1_2" from="block_Ormaryd_Brinellskolan_t1_2" to="block_Ormaryd_Brinellskolan_t1_3" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Ormaryd_Brinellskolan_t1_3" from="block_Ormaryd_Brinellskolan_t1_3" to="block_Ormaryd_Brinellskolan_t1_4" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Ormaryd_Brinellskolan_t1_4" from="block_Ormaryd_Brinellskolan_t1_4" to="block_Ormaryd_Brinellskolan_t1_5" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Ormaryd_Brinellskolan_t1_5" from="block_Ormaryd_Brinellskolan_t1_5" to="block_Ormaryd_Brinellskolan_t1_6" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Ormaryd_Brinellskolan_t1_6" from="block_Ormaryd_Brinellskolan_t1_6" to="block_Ormaryd_Brinellskolan_t1_7" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Ormaryd_Brinellskolan_t1_7" from="block_Ormaryd_Brinellskolan_t1_7" to="Brinellskolan_in" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Brinellskolan_Ormaryd_t1_0" from="Brinellskolan_out" to="block_Brinellskolan_Ormaryd_t1_1" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Brinellskolan_Ormaryd_t1_1" from="block_Brinellskolan_Ormaryd_t1_1" to="block_Brinellskolan_Ormaryd_t1_2" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Brinellskolan_Ormaryd_t1_2" from="block_Brinellskolan_Ormaryd_t1_2" to="block_Brinellskolan_Ormaryd_t1_3" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Brinellskolan_Ormaryd_t1_3" from="block_Brinellskolan_Ormaryd_t1_3" to="block_Brinellskolan_Ormaryd_t1_4" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Brinellskolan_Ormaryd_t1_4" from="block_Brinellskolan_Ormaryd_t1_4" to="block_Brinellskolan_Ormaryd_t1_5" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Brinellskolan_Ormaryd_t1_5" from="block_Brinellskolan_Ormaryd_t1_5" to="block_Brinellskolan_Ormaryd_t1_6" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Brinellskolan_Ormaryd_t1_6" from="block_Brinellskolan_Ormaryd_t1_6" to="block_Brinellskolan_Ormaryd_t1_7" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Brinellskolan_Ormaryd_t1_7" from="block_Brinellskolan_Ormaryd_t1_7" to="Ormaryd_in" numLanes="1" speed="25.00" length="977.447415458414"/>
+<edge id="edge_Eksjo_Ormaryd_t0_0" from="Eksjo_out" to="block_Eksjo_Ormaryd_t0_1" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Eksjo_Ormaryd_t0_1" from="block_Eksjo_Ormaryd_t0_1" to="block_Eksjo_Ormaryd_t0_2" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Eksjo_Ormaryd_t0_2" from="block_Eksjo_Ormaryd_t0_2" to="block_Eksjo_Ormaryd_t0_3" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Eksjo_Ormaryd_t0_3" from="block_Eksjo_Ormaryd_t0_3" to="block_Eksjo_Ormaryd_t0_4" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Eksjo_Ormaryd_t0_4" from="block_Eksjo_Ormaryd_t0_4" to="block_Eksjo_Ormaryd_t0_5" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Eksjo_Ormaryd_t0_5" from="block_Eksjo_Ormaryd_t0_5" to="block_Eksjo_Ormaryd_t0_6" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Eksjo_Ormaryd_t0_6" from="block_Eksjo_Ormaryd_t0_6" to="block_Eksjo_Ormaryd_t0_7" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Eksjo_Ormaryd_t0_7" from="block_Eksjo_Ormaryd_t0_7" to="block_Eksjo_Ormaryd_t0_8" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Eksjo_Ormaryd_t0_8" from="block_Eksjo_Ormaryd_t0_8" to="Ormaryd_in" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t0_0" from="Ormaryd_out" to="block_Ormaryd_Eksjo_t0_1" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t0_1" from="block_Ormaryd_Eksjo_t0_1" to="block_Ormaryd_Eksjo_t0_2" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t0_2" from="block_Ormaryd_Eksjo_t0_2" to="block_Ormaryd_Eksjo_t0_3" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t0_3" from="block_Ormaryd_Eksjo_t0_3" to="block_Ormaryd_Eksjo_t0_4" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t0_4" from="block_Ormaryd_Eksjo_t0_4" to="block_Ormaryd_Eksjo_t0_5" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t0_5" from="block_Ormaryd_Eksjo_t0_5" to="block_Ormaryd_Eksjo_t0_6" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t0_6" from="block_Ormaryd_Eksjo_t0_6" to="block_Ormaryd_Eksjo_t0_7" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t0_7" from="block_Ormaryd_Eksjo_t0_7" to="block_Ormaryd_Eksjo_t0_8" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t0_8" from="block_Ormaryd_Eksjo_t0_8" to="Eksjo_in" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Eksjo_Ormaryd_t1_0" from="Eksjo_out" to="block_Eksjo_Ormaryd_t1_1" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Eksjo_Ormaryd_t1_1" from="block_Eksjo_Ormaryd_t1_1" to="block_Eksjo_Ormaryd_t1_2" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Eksjo_Ormaryd_t1_2" from="block_Eksjo_Ormaryd_t1_2" to="block_Eksjo_Ormaryd_t1_3" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Eksjo_Ormaryd_t1_3" from="block_Eksjo_Ormaryd_t1_3" to="block_Eksjo_Ormaryd_t1_4" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Eksjo_Ormaryd_t1_4" from="block_Eksjo_Ormaryd_t1_4" to="block_Eksjo_Ormaryd_t1_5" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Eksjo_Ormaryd_t1_5" from="block_Eksjo_Ormaryd_t1_5" to="block_Eksjo_Ormaryd_t1_6" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Eksjo_Ormaryd_t1_6" from="block_Eksjo_Ormaryd_t1_6" to="block_Eksjo_Ormaryd_t1_7" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Eksjo_Ormaryd_t1_7" from="block_Eksjo_Ormaryd_t1_7" to="block_Eksjo_Ormaryd_t1_8" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Eksjo_Ormaryd_t1_8" from="block_Eksjo_Ormaryd_t1_8" to="Ormaryd_in" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t1_0" from="Ormaryd_out" to="block_Ormaryd_Eksjo_t1_1" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t1_1" from="block_Ormaryd_Eksjo_t1_1" to="block_Ormaryd_Eksjo_t1_2" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t1_2" from="block_Ormaryd_Eksjo_t1_2" to="block_Ormaryd_Eksjo_t1_3" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t1_3" from="block_Ormaryd_Eksjo_t1_3" to="block_Ormaryd_Eksjo_t1_4" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t1_4" from="block_Ormaryd_Eksjo_t1_4" to="block_Ormaryd_Eksjo_t1_5" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t1_5" from="block_Ormaryd_Eksjo_t1_5" to="block_Ormaryd_Eksjo_t1_6" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t1_6" from="block_Ormaryd_Eksjo_t1_6" to="block_Ormaryd_Eksjo_t1_7" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t1_7" from="block_Ormaryd_Eksjo_t1_7" to="block_Ormaryd_Eksjo_t1_8" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Ormaryd_Eksjo_t1_8" from="block_Ormaryd_Eksjo_t1_8" to="Eksjo_in" numLanes="1" speed="25.00" length="954.3234102751808"/>
+<edge id="edge_Stensjon_Nassjo_central_t0_0" from="Stensjon_out" to="block_Stensjon_Nassjo_central_t0_1" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t0_1" from="block_Stensjon_Nassjo_central_t0_1" to="block_Stensjon_Nassjo_central_t0_2" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t0_2" from="block_Stensjon_Nassjo_central_t0_2" to="block_Stensjon_Nassjo_central_t0_3" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t0_3" from="block_Stensjon_Nassjo_central_t0_3" to="block_Stensjon_Nassjo_central_t0_4" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t0_4" from="block_Stensjon_Nassjo_central_t0_4" to="block_Stensjon_Nassjo_central_t0_5" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t0_5" from="block_Stensjon_Nassjo_central_t0_5" to="block_Stensjon_Nassjo_central_t0_6" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t0_6" from="block_Stensjon_Nassjo_central_t0_6" to="block_Stensjon_Nassjo_central_t0_7" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t0_7" from="block_Stensjon_Nassjo_central_t0_7" to="block_Stensjon_Nassjo_central_t0_8" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t0_8" from="block_Stensjon_Nassjo_central_t0_8" to="block_Stensjon_Nassjo_central_t0_9" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t0_9" from="block_Stensjon_Nassjo_central_t0_9" to="block_Stensjon_Nassjo_central_t0_10" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t0_10" from="block_Stensjon_Nassjo_central_t0_10" to="Nassjo_central_in" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t0_0" from="Nassjo_central_out" to="block_Nassjo_central_Stensjon_t0_1" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t0_1" from="block_Nassjo_central_Stensjon_t0_1" to="block_Nassjo_central_Stensjon_t0_2" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t0_2" from="block_Nassjo_central_Stensjon_t0_2" to="block_Nassjo_central_Stensjon_t0_3" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t0_3" from="block_Nassjo_central_Stensjon_t0_3" to="block_Nassjo_central_Stensjon_t0_4" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t0_4" from="block_Nassjo_central_Stensjon_t0_4" to="block_Nassjo_central_Stensjon_t0_5" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t0_5" from="block_Nassjo_central_Stensjon_t0_5" to="block_Nassjo_central_Stensjon_t0_6" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t0_6" from="block_Nassjo_central_Stensjon_t0_6" to="block_Nassjo_central_Stensjon_t0_7" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t0_7" from="block_Nassjo_central_Stensjon_t0_7" to="block_Nassjo_central_Stensjon_t0_8" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t0_8" from="block_Nassjo_central_Stensjon_t0_8" to="block_Nassjo_central_Stensjon_t0_9" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t0_9" from="block_Nassjo_central_Stensjon_t0_9" to="block_Nassjo_central_Stensjon_t0_10" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t0_10" from="block_Nassjo_central_Stensjon_t0_10" to="Stensjon_in" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t1_0" from="Stensjon_out" to="block_Stensjon_Nassjo_central_t1_1" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t1_1" from="block_Stensjon_Nassjo_central_t1_1" to="block_Stensjon_Nassjo_central_t1_2" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t1_2" from="block_Stensjon_Nassjo_central_t1_2" to="block_Stensjon_Nassjo_central_t1_3" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t1_3" from="block_Stensjon_Nassjo_central_t1_3" to="block_Stensjon_Nassjo_central_t1_4" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t1_4" from="block_Stensjon_Nassjo_central_t1_4" to="block_Stensjon_Nassjo_central_t1_5" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t1_5" from="block_Stensjon_Nassjo_central_t1_5" to="block_Stensjon_Nassjo_central_t1_6" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t1_6" from="block_Stensjon_Nassjo_central_t1_6" to="block_Stensjon_Nassjo_central_t1_7" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t1_7" from="block_Stensjon_Nassjo_central_t1_7" to="block_Stensjon_Nassjo_central_t1_8" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t1_8" from="block_Stensjon_Nassjo_central_t1_8" to="block_Stensjon_Nassjo_central_t1_9" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t1_9" from="block_Stensjon_Nassjo_central_t1_9" to="block_Stensjon_Nassjo_central_t1_10" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Stensjon_Nassjo_central_t1_10" from="block_Stensjon_Nassjo_central_t1_10" to="Nassjo_central_in" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t1_0" from="Nassjo_central_out" to="block_Nassjo_central_Stensjon_t1_1" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t1_1" from="block_Nassjo_central_Stensjon_t1_1" to="block_Nassjo_central_Stensjon_t1_2" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t1_2" from="block_Nassjo_central_Stensjon_t1_2" to="block_Nassjo_central_Stensjon_t1_3" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t1_3" from="block_Nassjo_central_Stensjon_t1_3" to="block_Nassjo_central_Stensjon_t1_4" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t1_4" from="block_Nassjo_central_Stensjon_t1_4" to="block_Nassjo_central_Stensjon_t1_5" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t1_5" from="block_Nassjo_central_Stensjon_t1_5" to="block_Nassjo_central_Stensjon_t1_6" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t1_6" from="block_Nassjo_central_Stensjon_t1_6" to="block_Nassjo_central_Stensjon_t1_7" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t1_7" from="block_Nassjo_central_Stensjon_t1_7" to="block_Nassjo_central_Stensjon_t1_8" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t1_8" from="block_Nassjo_central_Stensjon_t1_8" to="block_Nassjo_central_Stensjon_t1_9" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t1_9" from="block_Nassjo_central_Stensjon_t1_9" to="block_Nassjo_central_Stensjon_t1_10" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Nassjo_central_Stensjon_t1_10" from="block_Nassjo_central_Stensjon_t1_10" to="Stensjon_in" numLanes="1" speed="27.78" length="984.3263429000166"/>
+<edge id="edge_Bjorkoby_Stensjon_t0_0" from="Bjorkoby_out" to="block_Bjorkoby_Stensjon_t0_1" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Bjorkoby_Stensjon_t0_1" from="block_Bjorkoby_Stensjon_t0_1" to="block_Bjorkoby_Stensjon_t0_2" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Bjorkoby_Stensjon_t0_2" from="block_Bjorkoby_Stensjon_t0_2" to="block_Bjorkoby_Stensjon_t0_3" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Bjorkoby_Stensjon_t0_3" from="block_Bjorkoby_Stensjon_t0_3" to="block_Bjorkoby_Stensjon_t0_4" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Bjorkoby_Stensjon_t0_4" from="block_Bjorkoby_Stensjon_t0_4" to="block_Bjorkoby_Stensjon_t0_5" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Bjorkoby_Stensjon_t0_5" from="block_Bjorkoby_Stensjon_t0_5" to="block_Bjorkoby_Stensjon_t0_6" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Bjorkoby_Stensjon_t0_6" from="block_Bjorkoby_Stensjon_t0_6" to="block_Bjorkoby_Stensjon_t0_7" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Bjorkoby_Stensjon_t0_7" from="block_Bjorkoby_Stensjon_t0_7" to="block_Bjorkoby_Stensjon_t0_8" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Bjorkoby_Stensjon_t0_8" from="block_Bjorkoby_Stensjon_t0_8" to="Stensjon_in" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t0_0" from="Stensjon_out" to="block_Stensjon_Bjorkoby_t0_1" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t0_1" from="block_Stensjon_Bjorkoby_t0_1" to="block_Stensjon_Bjorkoby_t0_2" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t0_2" from="block_Stensjon_Bjorkoby_t0_2" to="block_Stensjon_Bjorkoby_t0_3" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t0_3" from="block_Stensjon_Bjorkoby_t0_3" to="block_Stensjon_Bjorkoby_t0_4" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t0_4" from="block_Stensjon_Bjorkoby_t0_4" to="block_Stensjon_Bjorkoby_t0_5" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t0_5" from="block_Stensjon_Bjorkoby_t0_5" to="block_Stensjon_Bjorkoby_t0_6" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t0_6" from="block_Stensjon_Bjorkoby_t0_6" to="block_Stensjon_Bjorkoby_t0_7" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t0_7" from="block_Stensjon_Bjorkoby_t0_7" to="block_Stensjon_Bjorkoby_t0_8" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t0_8" from="block_Stensjon_Bjorkoby_t0_8" to="Bjorkoby_in" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Bjorkoby_Stensjon_t1_0" from="Bjorkoby_out" to="block_Bjorkoby_Stensjon_t1_1" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Bjorkoby_Stensjon_t1_1" from="block_Bjorkoby_Stensjon_t1_1" to="block_Bjorkoby_Stensjon_t1_2" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Bjorkoby_Stensjon_t1_2" from="block_Bjorkoby_Stensjon_t1_2" to="block_Bjorkoby_Stensjon_t1_3" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Bjorkoby_Stensjon_t1_3" from="block_Bjorkoby_Stensjon_t1_3" to="block_Bjorkoby_Stensjon_t1_4" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Bjorkoby_Stensjon_t1_4" from="block_Bjorkoby_Stensjon_t1_4" to="block_Bjorkoby_Stensjon_t1_5" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Bjorkoby_Stensjon_t1_5" from="block_Bjorkoby_Stensjon_t1_5" to="block_Bjorkoby_Stensjon_t1_6" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Bjorkoby_Stensjon_t1_6" from="block_Bjorkoby_Stensjon_t1_6" to="block_Bjorkoby_Stensjon_t1_7" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Bjorkoby_Stensjon_t1_7" from="block_Bjorkoby_Stensjon_t1_7" to="block_Bjorkoby_Stensjon_t1_8" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Bjorkoby_Stensjon_t1_8" from="block_Bjorkoby_Stensjon_t1_8" to="Stensjon_in" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t1_0" from="Stensjon_out" to="block_Stensjon_Bjorkoby_t1_1" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t1_1" from="block_Stensjon_Bjorkoby_t1_1" to="block_Stensjon_Bjorkoby_t1_2" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t1_2" from="block_Stensjon_Bjorkoby_t1_2" to="block_Stensjon_Bjorkoby_t1_3" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t1_3" from="block_Stensjon_Bjorkoby_t1_3" to="block_Stensjon_Bjorkoby_t1_4" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t1_4" from="block_Stensjon_Bjorkoby_t1_4" to="block_Stensjon_Bjorkoby_t1_5" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t1_5" from="block_Stensjon_Bjorkoby_t1_5" to="block_Stensjon_Bjorkoby_t1_6" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t1_6" from="block_Stensjon_Bjorkoby_t1_6" to="block_Stensjon_Bjorkoby_t1_7" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t1_7" from="block_Stensjon_Bjorkoby_t1_7" to="block_Stensjon_Bjorkoby_t1_8" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Stensjon_Bjorkoby_t1_8" from="block_Stensjon_Bjorkoby_t1_8" to="Bjorkoby_in" numLanes="1" speed="27.78" length="955.0888172214804"/>
+<edge id="edge_Tjunnaryd_Bjorkoby_t0_0" from="Tjunnaryd_out" to="block_Tjunnaryd_Bjorkoby_t0_1" numLanes="1" speed="27.78" length="1074.2329546289266"/>
+<edge id="edge_Tjunnaryd_Bjorkoby_t0_1" from="block_Tjunnaryd_Bjorkoby_t0_1" to="block_Tjunnaryd_Bjorkoby_t0_2" numLanes="1" speed="27.78" length="1074.2329546289266"/>
+<edge id="edge_Tjunnaryd_Bjorkoby_t0_2" from="block_Tjunnaryd_Bjorkoby_t0_2" to="block_Tjunnaryd_Bjorkoby_t0_3" numLanes="1" speed="27.78" length="1074.2329546289266"/>
+<edge id="edge_Tjunnaryd_Bjorkoby_t0_3" from="block_Tjunnaryd_Bjorkoby_t0_3" to="Bjorkoby_in" numLanes="1" speed="27.78" length="1074.2329546289266"/>
+<edge id="edge_Bjorkoby_Tjunnaryd_t0_0" from="Bjorkoby_out" to="block_Bjorkoby_Tjunnaryd_t0_1" numLanes="1" speed="27.78" length="1074.2329546289266"/>
+<edge id="edge_Bjorkoby_Tjunnaryd_t0_1" from="block_Bjorkoby_Tjunnaryd_t0_1" to="block_Bjorkoby_Tjunnaryd_t0_2" numLanes="1" speed="27.78" length="1074.2329546289266"/>
+<edge id="edge_Bjorkoby_Tjunnaryd_t0_2" from="block_Bjorkoby_Tjunnaryd_t0_2" to="block_Bjorkoby_Tjunnaryd_t0_3" numLanes="1" speed="27.78" length="1074.2329546289266"/>
+<edge id="edge_Bjorkoby_Tjunnaryd_t0_3" from="block_Bjorkoby_Tjunnaryd_t0_3" to="Tjunnaryd_in" numLanes="1" speed="27.78" length="1074.2329546289266"/>
+<edge id="edge_Tjunnaryd_Bjorkoby_t1_0" from="Tjunnaryd_out" to="block_Tjunnaryd_Bjorkoby_t1_1" numLanes="1" speed="27.78" length="1074.2329546289266"/>
+<edge id="edge_Tjunnaryd_Bjorkoby_t1_1" from="block_Tjunnaryd_Bjorkoby_t1_1" to="block_Tjunnaryd_Bjorkoby_t1_2" numLanes="1" speed="27.78" length="1074.2329546289266"/>
+<edge id="edge_Tjunnaryd_Bjorkoby_t1_2" from="block_Tjunnaryd_Bjorkoby_t1_2" to="block_Tjunnaryd_Bjorkoby_t1_3" numLanes="1" speed="27.78" length="1074.2329546289266"/>
+<edge id="edge_Tjunnaryd_Bjorkoby_t1_3" from="block_Tjunnaryd_Bjorkoby_t1_3" to="Bjorkoby_in" numLanes="1" speed="27.78" length="1074.2329546289266"/>
+<edge id="edge_Bjorkoby_Tjunnaryd_t1_0" from="Bjorkoby_out" to="block_Bjorkoby_Tjunnaryd_t1_1" numLanes="1" speed="27.78" length="1074.2329546289266"/>
+<edge id="edge_Bjorkoby_Tjunnaryd_t1_1" from="block_Bjorkoby_Tjunnaryd_t1_1" to="block_Bjorkoby_Tjunnaryd_t1_2" numLanes="1" speed="27.78" length="1074.2329546289266"/>
+<edge id="edge_Bjorkoby_Tjunnaryd_t1_2" from="block_Bjorkoby_Tjunnaryd_t1_2" to="block_Bjorkoby_Tjunnaryd_t1_3" numLanes="1" speed="27.78" length="1074.2329546289266"/>
+<edge id="edge_Bjorkoby_Tjunnaryd_t1_3" from="block_Bjorkoby_Tjunnaryd_t1_3" to="Tjunnaryd_in" numLanes="1" speed="27.78" length="1074.2329546289266"/>
+<edge id="edge_Grimstorp_Nassjo_central_t0_0" from="Grimstorp_out" to="block_Grimstorp_Nassjo_central_t0_1" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t0_1" from="block_Grimstorp_Nassjo_central_t0_1" to="block_Grimstorp_Nassjo_central_t0_2" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t0_2" from="block_Grimstorp_Nassjo_central_t0_2" to="block_Grimstorp_Nassjo_central_t0_3" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t0_3" from="block_Grimstorp_Nassjo_central_t0_3" to="block_Grimstorp_Nassjo_central_t0_4" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t0_4" from="block_Grimstorp_Nassjo_central_t0_4" to="block_Grimstorp_Nassjo_central_t0_5" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t0_5" from="block_Grimstorp_Nassjo_central_t0_5" to="block_Grimstorp_Nassjo_central_t0_6" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t0_6" from="block_Grimstorp_Nassjo_central_t0_6" to="block_Grimstorp_Nassjo_central_t0_7" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t0_7" from="block_Grimstorp_Nassjo_central_t0_7" to="block_Grimstorp_Nassjo_central_t0_8" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t0_8" from="block_Grimstorp_Nassjo_central_t0_8" to="block_Grimstorp_Nassjo_central_t0_9" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t0_9" from="block_Grimstorp_Nassjo_central_t0_9" to="block_Grimstorp_Nassjo_central_t0_10" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t0_10" from="block_Grimstorp_Nassjo_central_t0_10" to="Nassjo_central_in" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t0_0" from="Nassjo_central_out" to="block_Nassjo_central_Grimstorp_t0_1" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t0_1" from="block_Nassjo_central_Grimstorp_t0_1" to="block_Nassjo_central_Grimstorp_t0_2" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t0_2" from="block_Nassjo_central_Grimstorp_t0_2" to="block_Nassjo_central_Grimstorp_t0_3" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t0_3" from="block_Nassjo_central_Grimstorp_t0_3" to="block_Nassjo_central_Grimstorp_t0_4" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t0_4" from="block_Nassjo_central_Grimstorp_t0_4" to="block_Nassjo_central_Grimstorp_t0_5" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t0_5" from="block_Nassjo_central_Grimstorp_t0_5" to="block_Nassjo_central_Grimstorp_t0_6" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t0_6" from="block_Nassjo_central_Grimstorp_t0_6" to="block_Nassjo_central_Grimstorp_t0_7" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t0_7" from="block_Nassjo_central_Grimstorp_t0_7" to="block_Nassjo_central_Grimstorp_t0_8" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t0_8" from="block_Nassjo_central_Grimstorp_t0_8" to="block_Nassjo_central_Grimstorp_t0_9" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t0_9" from="block_Nassjo_central_Grimstorp_t0_9" to="block_Nassjo_central_Grimstorp_t0_10" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t0_10" from="block_Nassjo_central_Grimstorp_t0_10" to="Grimstorp_in" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t1_0" from="Grimstorp_out" to="block_Grimstorp_Nassjo_central_t1_1" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t1_1" from="block_Grimstorp_Nassjo_central_t1_1" to="block_Grimstorp_Nassjo_central_t1_2" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t1_2" from="block_Grimstorp_Nassjo_central_t1_2" to="block_Grimstorp_Nassjo_central_t1_3" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t1_3" from="block_Grimstorp_Nassjo_central_t1_3" to="block_Grimstorp_Nassjo_central_t1_4" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t1_4" from="block_Grimstorp_Nassjo_central_t1_4" to="block_Grimstorp_Nassjo_central_t1_5" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t1_5" from="block_Grimstorp_Nassjo_central_t1_5" to="block_Grimstorp_Nassjo_central_t1_6" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t1_6" from="block_Grimstorp_Nassjo_central_t1_6" to="block_Grimstorp_Nassjo_central_t1_7" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t1_7" from="block_Grimstorp_Nassjo_central_t1_7" to="block_Grimstorp_Nassjo_central_t1_8" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t1_8" from="block_Grimstorp_Nassjo_central_t1_8" to="block_Grimstorp_Nassjo_central_t1_9" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t1_9" from="block_Grimstorp_Nassjo_central_t1_9" to="block_Grimstorp_Nassjo_central_t1_10" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Grimstorp_Nassjo_central_t1_10" from="block_Grimstorp_Nassjo_central_t1_10" to="Nassjo_central_in" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t1_0" from="Nassjo_central_out" to="block_Nassjo_central_Grimstorp_t1_1" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t1_1" from="block_Nassjo_central_Grimstorp_t1_1" to="block_Nassjo_central_Grimstorp_t1_2" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t1_2" from="block_Nassjo_central_Grimstorp_t1_2" to="block_Nassjo_central_Grimstorp_t1_3" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t1_3" from="block_Nassjo_central_Grimstorp_t1_3" to="block_Nassjo_central_Grimstorp_t1_4" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t1_4" from="block_Nassjo_central_Grimstorp_t1_4" to="block_Nassjo_central_Grimstorp_t1_5" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t1_5" from="block_Nassjo_central_Grimstorp_t1_5" to="block_Nassjo_central_Grimstorp_t1_6" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t1_6" from="block_Nassjo_central_Grimstorp_t1_6" to="block_Nassjo_central_Grimstorp_t1_7" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t1_7" from="block_Nassjo_central_Grimstorp_t1_7" to="block_Nassjo_central_Grimstorp_t1_8" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t1_8" from="block_Nassjo_central_Grimstorp_t1_8" to="block_Nassjo_central_Grimstorp_t1_9" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t1_9" from="block_Nassjo_central_Grimstorp_t1_9" to="block_Nassjo_central_Grimstorp_t1_10" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Nassjo_central_Grimstorp_t1_10" from="block_Nassjo_central_Grimstorp_t1_10" to="Grimstorp_in" numLanes="1" speed="55.56" length="956.2594046168066"/>
+<edge id="edge_Bodafors_Grimstorp_t0_0" from="Bodafors_out" to="block_Bodafors_Grimstorp_t0_1" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Bodafors_Grimstorp_t0_1" from="block_Bodafors_Grimstorp_t0_1" to="block_Bodafors_Grimstorp_t0_2" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Bodafors_Grimstorp_t0_2" from="block_Bodafors_Grimstorp_t0_2" to="block_Bodafors_Grimstorp_t0_3" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Bodafors_Grimstorp_t0_3" from="block_Bodafors_Grimstorp_t0_3" to="block_Bodafors_Grimstorp_t0_4" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Bodafors_Grimstorp_t0_4" from="block_Bodafors_Grimstorp_t0_4" to="block_Bodafors_Grimstorp_t0_5" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Bodafors_Grimstorp_t0_5" from="block_Bodafors_Grimstorp_t0_5" to="Grimstorp_in" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Grimstorp_Bodafors_t0_0" from="Grimstorp_out" to="block_Grimstorp_Bodafors_t0_1" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Grimstorp_Bodafors_t0_1" from="block_Grimstorp_Bodafors_t0_1" to="block_Grimstorp_Bodafors_t0_2" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Grimstorp_Bodafors_t0_2" from="block_Grimstorp_Bodafors_t0_2" to="block_Grimstorp_Bodafors_t0_3" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Grimstorp_Bodafors_t0_3" from="block_Grimstorp_Bodafors_t0_3" to="block_Grimstorp_Bodafors_t0_4" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Grimstorp_Bodafors_t0_4" from="block_Grimstorp_Bodafors_t0_4" to="block_Grimstorp_Bodafors_t0_5" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Grimstorp_Bodafors_t0_5" from="block_Grimstorp_Bodafors_t0_5" to="Bodafors_in" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Bodafors_Grimstorp_t1_0" from="Bodafors_out" to="block_Bodafors_Grimstorp_t1_1" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Bodafors_Grimstorp_t1_1" from="block_Bodafors_Grimstorp_t1_1" to="block_Bodafors_Grimstorp_t1_2" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Bodafors_Grimstorp_t1_2" from="block_Bodafors_Grimstorp_t1_2" to="block_Bodafors_Grimstorp_t1_3" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Bodafors_Grimstorp_t1_3" from="block_Bodafors_Grimstorp_t1_3" to="block_Bodafors_Grimstorp_t1_4" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Bodafors_Grimstorp_t1_4" from="block_Bodafors_Grimstorp_t1_4" to="block_Bodafors_Grimstorp_t1_5" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Bodafors_Grimstorp_t1_5" from="block_Bodafors_Grimstorp_t1_5" to="Grimstorp_in" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Grimstorp_Bodafors_t1_0" from="Grimstorp_out" to="block_Grimstorp_Bodafors_t1_1" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Grimstorp_Bodafors_t1_1" from="block_Grimstorp_Bodafors_t1_1" to="block_Grimstorp_Bodafors_t1_2" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Grimstorp_Bodafors_t1_2" from="block_Grimstorp_Bodafors_t1_2" to="block_Grimstorp_Bodafors_t1_3" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Grimstorp_Bodafors_t1_3" from="block_Grimstorp_Bodafors_t1_3" to="block_Grimstorp_Bodafors_t1_4" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Grimstorp_Bodafors_t1_4" from="block_Grimstorp_Bodafors_t1_4" to="block_Grimstorp_Bodafors_t1_5" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Grimstorp_Bodafors_t1_5" from="block_Grimstorp_Bodafors_t1_5" to="Bodafors_in" numLanes="1" speed="55.56" length="941.8310190060059"/>
+<edge id="edge_Ulvstorp_Bodafors_t0_0" from="Ulvstorp_out" to="block_Ulvstorp_Bodafors_t0_1" numLanes="1" speed="55.56" length="1082.66330694798"/>
+<edge id="edge_Ulvstorp_Bodafors_t0_1" from="block_Ulvstorp_Bodafors_t0_1" to="block_Ulvstorp_Bodafors_t0_2" numLanes="1" speed="55.56" length="1082.66330694798"/>
+<edge id="edge_Ulvstorp_Bodafors_t0_2" from="block_Ulvstorp_Bodafors_t0_2" to="Bodafors_in" numLanes="1" speed="55.56" length="1082.66330694798"/>
+<edge id="edge_Bodafors_Ulvstorp_t0_0" from="Bodafors_out" to="block_Bodafors_Ulvstorp_t0_1" numLanes="1" speed="55.56" length="1082.66330694798"/>
+<edge id="edge_Bodafors_Ulvstorp_t0_1" from="block_Bodafors_Ulvstorp_t0_1" to="block_Bodafors_Ulvstorp_t0_2" numLanes="1" speed="55.56" length="1082.66330694798"/>
+<edge id="edge_Bodafors_Ulvstorp_t0_2" from="block_Bodafors_Ulvstorp_t0_2" to="Ulvstorp_in" numLanes="1" speed="55.56" length="1082.66330694798"/>
+<edge id="edge_Ulvstorp_Bodafors_t1_0" from="Ulvstorp_out" to="block_Ulvstorp_Bodafors_t1_1" numLanes="1" speed="55.56" length="1082.66330694798"/>
+<edge id="edge_Ulvstorp_Bodafors_t1_1" from="block_Ulvstorp_Bodafors_t1_1" to="block_Ulvstorp_Bodafors_t1_2" numLanes="1" speed="55.56" length="1082.66330694798"/>
+<edge id="edge_Ulvstorp_Bodafors_t1_2" from="block_Ulvstorp_Bodafors_t1_2" to="Bodafors_in" numLanes="1" speed="55.56" length="1082.66330694798"/>
+<edge id="edge_Bodafors_Ulvstorp_t1_0" from="Bodafors_out" to="block_Bodafors_Ulvstorp_t1_1" numLanes="1" speed="55.56" length="1082.66330694798"/>
+<edge id="edge_Bodafors_Ulvstorp_t1_1" from="block_Bodafors_Ulvstorp_t1_1" to="block_Bodafors_Ulvstorp_t1_2" numLanes="1" speed="55.56" length="1082.66330694798"/>
+<edge id="edge_Bodafors_Ulvstorp_t1_2" from="block_Bodafors_Ulvstorp_t1_2" to="Ulvstorp_in" numLanes="1" speed="55.56" length="1082.66330694798"/>
+<edge id="edge_Fredriksdal_Nassjo_central_t0_0" from="Fredriksdal_out" to="block_Fredriksdal_Nassjo_central_t0_1" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Fredriksdal_Nassjo_central_t0_1" from="block_Fredriksdal_Nassjo_central_t0_1" to="block_Fredriksdal_Nassjo_central_t0_2" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Fredriksdal_Nassjo_central_t0_2" from="block_Fredriksdal_Nassjo_central_t0_2" to="block_Fredriksdal_Nassjo_central_t0_3" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Fredriksdal_Nassjo_central_t0_3" from="block_Fredriksdal_Nassjo_central_t0_3" to="block_Fredriksdal_Nassjo_central_t0_4" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Fredriksdal_Nassjo_central_t0_4" from="block_Fredriksdal_Nassjo_central_t0_4" to="block_Fredriksdal_Nassjo_central_t0_5" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Fredriksdal_Nassjo_central_t0_5" from="block_Fredriksdal_Nassjo_central_t0_5" to="block_Fredriksdal_Nassjo_central_t0_6" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Fredriksdal_Nassjo_central_t0_6" from="block_Fredriksdal_Nassjo_central_t0_6" to="Nassjo_central_in" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Nassjo_central_Fredriksdal_t0_0" from="Nassjo_central_out" to="block_Nassjo_central_Fredriksdal_t0_1" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Nassjo_central_Fredriksdal_t0_1" from="block_Nassjo_central_Fredriksdal_t0_1" to="block_Nassjo_central_Fredriksdal_t0_2" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Nassjo_central_Fredriksdal_t0_2" from="block_Nassjo_central_Fredriksdal_t0_2" to="block_Nassjo_central_Fredriksdal_t0_3" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Nassjo_central_Fredriksdal_t0_3" from="block_Nassjo_central_Fredriksdal_t0_3" to="block_Nassjo_central_Fredriksdal_t0_4" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Nassjo_central_Fredriksdal_t0_4" from="block_Nassjo_central_Fredriksdal_t0_4" to="block_Nassjo_central_Fredriksdal_t0_5" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Nassjo_central_Fredriksdal_t0_5" from="block_Nassjo_central_Fredriksdal_t0_5" to="block_Nassjo_central_Fredriksdal_t0_6" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Nassjo_central_Fredriksdal_t0_6" from="block_Nassjo_central_Fredriksdal_t0_6" to="Fredriksdal_in" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Fredriksdal_Nassjo_central_t1_0" from="Fredriksdal_out" to="block_Fredriksdal_Nassjo_central_t1_1" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Fredriksdal_Nassjo_central_t1_1" from="block_Fredriksdal_Nassjo_central_t1_1" to="block_Fredriksdal_Nassjo_central_t1_2" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Fredriksdal_Nassjo_central_t1_2" from="block_Fredriksdal_Nassjo_central_t1_2" to="block_Fredriksdal_Nassjo_central_t1_3" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Fredriksdal_Nassjo_central_t1_3" from="block_Fredriksdal_Nassjo_central_t1_3" to="block_Fredriksdal_Nassjo_central_t1_4" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Fredriksdal_Nassjo_central_t1_4" from="block_Fredriksdal_Nassjo_central_t1_4" to="block_Fredriksdal_Nassjo_central_t1_5" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Fredriksdal_Nassjo_central_t1_5" from="block_Fredriksdal_Nassjo_central_t1_5" to="block_Fredriksdal_Nassjo_central_t1_6" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Fredriksdal_Nassjo_central_t1_6" from="block_Fredriksdal_Nassjo_central_t1_6" to="Nassjo_central_in" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Nassjo_central_Fredriksdal_t1_0" from="Nassjo_central_out" to="block_Nassjo_central_Fredriksdal_t1_1" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Nassjo_central_Fredriksdal_t1_1" from="block_Nassjo_central_Fredriksdal_t1_1" to="block_Nassjo_central_Fredriksdal_t1_2" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Nassjo_central_Fredriksdal_t1_2" from="block_Nassjo_central_Fredriksdal_t1_2" to="block_Nassjo_central_Fredriksdal_t1_3" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Nassjo_central_Fredriksdal_t1_3" from="block_Nassjo_central_Fredriksdal_t1_3" to="block_Nassjo_central_Fredriksdal_t1_4" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Nassjo_central_Fredriksdal_t1_4" from="block_Nassjo_central_Fredriksdal_t1_4" to="block_Nassjo_central_Fredriksdal_t1_5" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Nassjo_central_Fredriksdal_t1_5" from="block_Nassjo_central_Fredriksdal_t1_5" to="block_Nassjo_central_Fredriksdal_t1_6" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Nassjo_central_Fredriksdal_t1_6" from="block_Nassjo_central_Fredriksdal_t1_6" to="Fredriksdal_in" numLanes="1" speed="27.78" length="1026.411009960164"/>
+<edge id="edge_Stolpen_Fredriksdal_t0_0" from="Stolpen_out" to="block_Stolpen_Fredriksdal_t0_1" numLanes="1" speed="27.78" length="914.3098583360867"/>
+<edge id="edge_Stolpen_Fredriksdal_t0_1" from="block_Stolpen_Fredriksdal_t0_1" to="block_Stolpen_Fredriksdal_t0_2" numLanes="1" speed="27.78" length="914.3098583360867"/>
+<edge id="edge_Stolpen_Fredriksdal_t0_2" from="block_Stolpen_Fredriksdal_t0_2" to="block_Stolpen_Fredriksdal_t0_3" numLanes="1" speed="27.78" length="914.3098583360867"/>
+<edge id="edge_Stolpen_Fredriksdal_t0_3" from="block_Stolpen_Fredriksdal_t0_3" to="Fredriksdal_in" numLanes="1" speed="27.78" length="914.3098583360867"/>
+<edge id="edge_Fredriksdal_Stolpen_t0_0" from="Fredriksdal_out" to="block_Fredriksdal_Stolpen_t0_1" numLanes="1" speed="27.78" length="914.3098583360867"/>
+<edge id="edge_Fredriksdal_Stolpen_t0_1" from="block_Fredriksdal_Stolpen_t0_1" to="block_Fredriksdal_Stolpen_t0_2" numLanes="1" speed="27.78" length="914.3098583360867"/>
+<edge id="edge_Fredriksdal_Stolpen_t0_2" from="block_Fredriksdal_Stolpen_t0_2" to="block_Fredriksdal_Stolpen_t0_3" numLanes="1" speed="27.78" length="914.3098583360867"/>
+<edge id="edge_Fredriksdal_Stolpen_t0_3" from="block_Fredriksdal_Stolpen_t0_3" to="Stolpen_in" numLanes="1" speed="27.78" length="914.3098583360867"/>
+<edge id="edge_Stolpen_Fredriksdal_t1_0" from="Stolpen_out" to="block_Stolpen_Fredriksdal_t1_1" numLanes="1" speed="27.78" length="914.3098583360867"/>
+<edge id="edge_Stolpen_Fredriksdal_t1_1" from="block_Stolpen_Fredriksdal_t1_1" to="block_Stolpen_Fredriksdal_t1_2" numLanes="1" speed="27.78" length="914.3098583360867"/>
+<edge id="edge_Stolpen_Fredriksdal_t1_2" from="block_Stolpen_Fredriksdal_t1_2" to="block_Stolpen_Fredriksdal_t1_3" numLanes="1" speed="27.78" length="914.3098583360867"/>
+<edge id="edge_Stolpen_Fredriksdal_t1_3" from="block_Stolpen_Fredriksdal_t1_3" to="Fredriksdal_in" numLanes="1" speed="27.78" length="914.3098583360867"/>
+<edge id="edge_Fredriksdal_Stolpen_t1_0" from="Fredriksdal_out" to="block_Fredriksdal_Stolpen_t1_1" numLanes="1" speed="27.78" length="914.3098583360867"/>
+<edge id="edge_Fredriksdal_Stolpen_t1_1" from="block_Fredriksdal_Stolpen_t1_1" to="block_Fredriksdal_Stolpen_t1_2" numLanes="1" speed="27.78" length="914.3098583360867"/>
+<edge id="edge_Fredriksdal_Stolpen_t1_2" from="block_Fredriksdal_Stolpen_t1_2" to="block_Fredriksdal_Stolpen_t1_3" numLanes="1" speed="27.78" length="914.3098583360867"/>
+<edge id="edge_Fredriksdal_Stolpen_t1_3" from="block_Fredriksdal_Stolpen_t1_3" to="Stolpen_in" numLanes="1" speed="27.78" length="914.3098583360867"/>
+<edge id="edge_Malmback_Stolpen_t0_0" from="Malmback_out" to="block_Malmback_Stolpen_t0_1" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Malmback_Stolpen_t0_1" from="block_Malmback_Stolpen_t0_1" to="block_Malmback_Stolpen_t0_2" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Malmback_Stolpen_t0_2" from="block_Malmback_Stolpen_t0_2" to="block_Malmback_Stolpen_t0_3" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Malmback_Stolpen_t0_3" from="block_Malmback_Stolpen_t0_3" to="block_Malmback_Stolpen_t0_4" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Malmback_Stolpen_t0_4" from="block_Malmback_Stolpen_t0_4" to="block_Malmback_Stolpen_t0_5" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Malmback_Stolpen_t0_5" from="block_Malmback_Stolpen_t0_5" to="Stolpen_in" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Stolpen_Malmback_t0_0" from="Stolpen_out" to="block_Stolpen_Malmback_t0_1" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Stolpen_Malmback_t0_1" from="block_Stolpen_Malmback_t0_1" to="block_Stolpen_Malmback_t0_2" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Stolpen_Malmback_t0_2" from="block_Stolpen_Malmback_t0_2" to="block_Stolpen_Malmback_t0_3" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Stolpen_Malmback_t0_3" from="block_Stolpen_Malmback_t0_3" to="block_Stolpen_Malmback_t0_4" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Stolpen_Malmback_t0_4" from="block_Stolpen_Malmback_t0_4" to="block_Stolpen_Malmback_t0_5" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Stolpen_Malmback_t0_5" from="block_Stolpen_Malmback_t0_5" to="Malmback_in" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Malmback_Stolpen_t1_0" from="Malmback_out" to="block_Malmback_Stolpen_t1_1" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Malmback_Stolpen_t1_1" from="block_Malmback_Stolpen_t1_1" to="block_Malmback_Stolpen_t1_2" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Malmback_Stolpen_t1_2" from="block_Malmback_Stolpen_t1_2" to="block_Malmback_Stolpen_t1_3" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Malmback_Stolpen_t1_3" from="block_Malmback_Stolpen_t1_3" to="block_Malmback_Stolpen_t1_4" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Malmback_Stolpen_t1_4" from="block_Malmback_Stolpen_t1_4" to="block_Malmback_Stolpen_t1_5" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Malmback_Stolpen_t1_5" from="block_Malmback_Stolpen_t1_5" to="Stolpen_in" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Stolpen_Malmback_t1_0" from="Stolpen_out" to="block_Stolpen_Malmback_t1_1" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Stolpen_Malmback_t1_1" from="block_Stolpen_Malmback_t1_1" to="block_Stolpen_Malmback_t1_2" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Stolpen_Malmback_t1_2" from="block_Stolpen_Malmback_t1_2" to="block_Stolpen_Malmback_t1_3" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Stolpen_Malmback_t1_3" from="block_Stolpen_Malmback_t1_3" to="block_Stolpen_Malmback_t1_4" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Stolpen_Malmback_t1_4" from="block_Stolpen_Malmback_t1_4" to="block_Stolpen_Malmback_t1_5" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Stolpen_Malmback_t1_5" from="block_Stolpen_Malmback_t1_5" to="Malmback_in" numLanes="1" speed="33.33" length="959.2943958854327"/>
+<edge id="edge_Ang_Nassjo_central_t0_0" from="Ang_out" to="block_Ang_Nassjo_central_t0_1" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Ang_Nassjo_central_t0_1" from="block_Ang_Nassjo_central_t0_1" to="block_Ang_Nassjo_central_t0_2" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Ang_Nassjo_central_t0_2" from="block_Ang_Nassjo_central_t0_2" to="block_Ang_Nassjo_central_t0_3" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Ang_Nassjo_central_t0_3" from="block_Ang_Nassjo_central_t0_3" to="block_Ang_Nassjo_central_t0_4" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Ang_Nassjo_central_t0_4" from="block_Ang_Nassjo_central_t0_4" to="block_Ang_Nassjo_central_t0_5" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Ang_Nassjo_central_t0_5" from="block_Ang_Nassjo_central_t0_5" to="block_Ang_Nassjo_central_t0_6" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Ang_Nassjo_central_t0_6" from="block_Ang_Nassjo_central_t0_6" to="block_Ang_Nassjo_central_t0_7" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Ang_Nassjo_central_t0_7" from="block_Ang_Nassjo_central_t0_7" to="block_Ang_Nassjo_central_t0_8" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Ang_Nassjo_central_t0_8" from="block_Ang_Nassjo_central_t0_8" to="Nassjo_central_in" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t0_0" from="Nassjo_central_out" to="block_Nassjo_central_Ang_t0_1" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t0_1" from="block_Nassjo_central_Ang_t0_1" to="block_Nassjo_central_Ang_t0_2" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t0_2" from="block_Nassjo_central_Ang_t0_2" to="block_Nassjo_central_Ang_t0_3" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t0_3" from="block_Nassjo_central_Ang_t0_3" to="block_Nassjo_central_Ang_t0_4" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t0_4" from="block_Nassjo_central_Ang_t0_4" to="block_Nassjo_central_Ang_t0_5" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t0_5" from="block_Nassjo_central_Ang_t0_5" to="block_Nassjo_central_Ang_t0_6" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t0_6" from="block_Nassjo_central_Ang_t0_6" to="block_Nassjo_central_Ang_t0_7" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t0_7" from="block_Nassjo_central_Ang_t0_7" to="block_Nassjo_central_Ang_t0_8" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t0_8" from="block_Nassjo_central_Ang_t0_8" to="Ang_in" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Ang_Nassjo_central_t1_0" from="Ang_out" to="block_Ang_Nassjo_central_t1_1" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Ang_Nassjo_central_t1_1" from="block_Ang_Nassjo_central_t1_1" to="block_Ang_Nassjo_central_t1_2" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Ang_Nassjo_central_t1_2" from="block_Ang_Nassjo_central_t1_2" to="block_Ang_Nassjo_central_t1_3" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Ang_Nassjo_central_t1_3" from="block_Ang_Nassjo_central_t1_3" to="block_Ang_Nassjo_central_t1_4" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Ang_Nassjo_central_t1_4" from="block_Ang_Nassjo_central_t1_4" to="block_Ang_Nassjo_central_t1_5" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Ang_Nassjo_central_t1_5" from="block_Ang_Nassjo_central_t1_5" to="block_Ang_Nassjo_central_t1_6" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Ang_Nassjo_central_t1_6" from="block_Ang_Nassjo_central_t1_6" to="block_Ang_Nassjo_central_t1_7" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Ang_Nassjo_central_t1_7" from="block_Ang_Nassjo_central_t1_7" to="block_Ang_Nassjo_central_t1_8" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Ang_Nassjo_central_t1_8" from="block_Ang_Nassjo_central_t1_8" to="Nassjo_central_in" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t1_0" from="Nassjo_central_out" to="block_Nassjo_central_Ang_t1_1" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t1_1" from="block_Nassjo_central_Ang_t1_1" to="block_Nassjo_central_Ang_t1_2" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t1_2" from="block_Nassjo_central_Ang_t1_2" to="block_Nassjo_central_Ang_t1_3" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t1_3" from="block_Nassjo_central_Ang_t1_3" to="block_Nassjo_central_Ang_t1_4" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t1_4" from="block_Nassjo_central_Ang_t1_4" to="block_Nassjo_central_Ang_t1_5" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t1_5" from="block_Nassjo_central_Ang_t1_5" to="block_Nassjo_central_Ang_t1_6" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t1_6" from="block_Nassjo_central_Ang_t1_6" to="block_Nassjo_central_Ang_t1_7" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t1_7" from="block_Nassjo_central_Ang_t1_7" to="block_Nassjo_central_Ang_t1_8" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Nassjo_central_Ang_t1_8" from="block_Nassjo_central_Ang_t1_8" to="Ang_in" numLanes="1" speed="38.89" length="990.8285086897845"/>
+<edge id="edge_Krokesbo_Ang_t0_0" from="Krokesbo_out" to="block_Krokesbo_Ang_t0_1" numLanes="1" speed="44.44" length="1036.2749847816622"/>
+<edge id="edge_Krokesbo_Ang_t0_1" from="block_Krokesbo_Ang_t0_1" to="block_Krokesbo_Ang_t0_2" numLanes="1" speed="44.44" length="1036.2749847816622"/>
+<edge id="edge_Krokesbo_Ang_t0_2" from="block_Krokesbo_Ang_t0_2" to="block_Krokesbo_Ang_t0_3" numLanes="1" speed="44.44" length="1036.2749847816622"/>
+<edge id="edge_Krokesbo_Ang_t0_3" from="block_Krokesbo_Ang_t0_3" to="Ang_in" numLanes="1" speed="44.44" length="1036.2749847816622"/>
+<edge id="edge_Ang_Krokesbo_t0_0" from="Ang_out" to="block_Ang_Krokesbo_t0_1" numLanes="1" speed="44.44" length="1036.2749847816622"/>
+<edge id="edge_Ang_Krokesbo_t0_1" from="block_Ang_Krokesbo_t0_1" to="block_Ang_Krokesbo_t0_2" numLanes="1" speed="44.44" length="1036.2749847816622"/>
+<edge id="edge_Ang_Krokesbo_t0_2" from="block_Ang_Krokesbo_t0_2" to="block_Ang_Krokesbo_t0_3" numLanes="1" speed="44.44" length="1036.2749847816622"/>
+<edge id="edge_Ang_Krokesbo_t0_3" from="block_Ang_Krokesbo_t0_3" to="Krokesbo_in" numLanes="1" speed="44.44" length="1036.2749847816622"/>
+<edge id="edge_Krokesbo_Ang_t1_0" from="Krokesbo_out" to="block_Krokesbo_Ang_t1_1" numLanes="1" speed="44.44" length="1036.2749847816622"/>
+<edge id="edge_Krokesbo_Ang_t1_1" from="block_Krokesbo_Ang_t1_1" to="block_Krokesbo_Ang_t1_2" numLanes="1" speed="44.44" length="1036.2749847816622"/>
+<edge id="edge_Krokesbo_Ang_t1_2" from="block_Krokesbo_Ang_t1_2" to="block_Krokesbo_Ang_t1_3" numLanes="1" speed="44.44" length="1036.2749847816622"/>
+<edge id="edge_Krokesbo_Ang_t1_3" from="block_Krokesbo_Ang_t1_3" to="Ang_in" numLanes="1" speed="44.44" length="1036.2749847816622"/>
+<edge id="edge_Ang_Krokesbo_t1_0" from="Ang_out" to="block_Ang_Krokesbo_t1_1" numLanes="1" speed="44.44" length="1036.2749847816622"/>
+<edge id="edge_Ang_Krokesbo_t1_1" from="block_Ang_Krokesbo_t1_1" to="block_Ang_Krokesbo_t1_2" numLanes="1" speed="44.44" length="1036.2749847816622"/>
+<edge id="edge_Ang_Krokesbo_t1_2" from="block_Ang_Krokesbo_t1_2" to="block_Ang_Krokesbo_t1_3" numLanes="1" speed="44.44" length="1036.2749847816622"/>
+<edge id="edge_Ang_Krokesbo_t1_3" from="block_Ang_Krokesbo_t1_3" to="Krokesbo_in" numLanes="1" speed="44.44" length="1036.2749847816622"/>
+<edge id="edge_Forserum_Krokesbo_t0_0" from="Forserum_out" to="block_Forserum_Krokesbo_t0_1" numLanes="1" speed="44.44" length="1009.3245471445606"/>
+<edge id="edge_Forserum_Krokesbo_t0_1" from="block_Forserum_Krokesbo_t0_1" to="Krokesbo_in" numLanes="1" speed="44.44" length="1009.3245471445606"/>
+<edge id="edge_Krokesbo_Forserum_t0_0" from="Krokesbo_out" to="block_Krokesbo_Forserum_t0_1" numLanes="1" speed="44.44" length="1009.3245471445606"/>
+<edge id="edge_Krokesbo_Forserum_t0_1" from="block_Krokesbo_Forserum_t0_1" to="Forserum_in" numLanes="1" speed="44.44" length="1009.3245471445606"/>
+<edge id="edge_Forserum_Krokesbo_t1_0" from="Forserum_out" to="block_Forserum_Krokesbo_t1_1" numLanes="1" speed="44.44" length="1009.3245471445606"/>
+<edge id="edge_Forserum_Krokesbo_t1_1" from="block_Forserum_Krokesbo_t1_1" to="Krokesbo_in" numLanes="1" speed="44.44" length="1009.3245471445606"/>
+<edge id="edge_Krokesbo_Forserum_t1_0" from="Krokesbo_out" to="block_Krokesbo_Forserum_t1_1" numLanes="1" speed="44.44" length="1009.3245471445606"/>
+<edge id="edge_Krokesbo_Forserum_t1_1" from="block_Krokesbo_Forserum_t1_1" to="Forserum_in" numLanes="1" speed="44.44" length="1009.3245471445606"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t0_1_to_block_Flisby_Vimnarp_t1_1" from="block_Flisby_Vimnarp_t0_1" to="block_Flisby_Vimnarp_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t1_1_to_block_Flisby_Vimnarp_t0_1" from="block_Flisby_Vimnarp_t1_1" to="block_Flisby_Vimnarp_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t0_2_to_block_Flisby_Vimnarp_t1_2" from="block_Flisby_Vimnarp_t0_2" to="block_Flisby_Vimnarp_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t1_2_to_block_Flisby_Vimnarp_t0_2" from="block_Flisby_Vimnarp_t1_2" to="block_Flisby_Vimnarp_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t0_3_to_block_Flisby_Vimnarp_t1_3" from="block_Flisby_Vimnarp_t0_3" to="block_Flisby_Vimnarp_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t1_3_to_block_Flisby_Vimnarp_t0_3" from="block_Flisby_Vimnarp_t1_3" to="block_Flisby_Vimnarp_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t0_4_to_block_Flisby_Vimnarp_t1_4" from="block_Flisby_Vimnarp_t0_4" to="block_Flisby_Vimnarp_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t1_4_to_block_Flisby_Vimnarp_t0_4" from="block_Flisby_Vimnarp_t1_4" to="block_Flisby_Vimnarp_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t0_5_to_block_Flisby_Vimnarp_t1_5" from="block_Flisby_Vimnarp_t0_5" to="block_Flisby_Vimnarp_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t1_5_to_block_Flisby_Vimnarp_t0_5" from="block_Flisby_Vimnarp_t1_5" to="block_Flisby_Vimnarp_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t0_6_to_block_Flisby_Vimnarp_t1_6" from="block_Flisby_Vimnarp_t0_6" to="block_Flisby_Vimnarp_t1_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t1_6_to_block_Flisby_Vimnarp_t0_6" from="block_Flisby_Vimnarp_t1_6" to="block_Flisby_Vimnarp_t0_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t0_7_to_block_Flisby_Vimnarp_t1_7" from="block_Flisby_Vimnarp_t0_7" to="block_Flisby_Vimnarp_t1_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t1_7_to_block_Flisby_Vimnarp_t0_7" from="block_Flisby_Vimnarp_t1_7" to="block_Flisby_Vimnarp_t0_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t0_8_to_block_Flisby_Vimnarp_t1_8" from="block_Flisby_Vimnarp_t0_8" to="block_Flisby_Vimnarp_t1_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t1_8_to_block_Flisby_Vimnarp_t0_8" from="block_Flisby_Vimnarp_t1_8" to="block_Flisby_Vimnarp_t0_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t0_9_to_block_Flisby_Vimnarp_t1_9" from="block_Flisby_Vimnarp_t0_9" to="block_Flisby_Vimnarp_t1_9" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t1_9_to_block_Flisby_Vimnarp_t0_9" from="block_Flisby_Vimnarp_t1_9" to="block_Flisby_Vimnarp_t0_9" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t0_10_to_block_Flisby_Vimnarp_t1_10" from="block_Flisby_Vimnarp_t0_10" to="block_Flisby_Vimnarp_t1_10" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Flisby_Vimnarp_t1_10_to_block_Flisby_Vimnarp_t0_10" from="block_Flisby_Vimnarp_t1_10" to="block_Flisby_Vimnarp_t0_10" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t0_1_to_block_Vimnarp_Flisby_t1_1" from="block_Vimnarp_Flisby_t0_1" to="block_Vimnarp_Flisby_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t1_1_to_block_Vimnarp_Flisby_t0_1" from="block_Vimnarp_Flisby_t1_1" to="block_Vimnarp_Flisby_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t0_2_to_block_Vimnarp_Flisby_t1_2" from="block_Vimnarp_Flisby_t0_2" to="block_Vimnarp_Flisby_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t1_2_to_block_Vimnarp_Flisby_t0_2" from="block_Vimnarp_Flisby_t1_2" to="block_Vimnarp_Flisby_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t0_3_to_block_Vimnarp_Flisby_t1_3" from="block_Vimnarp_Flisby_t0_3" to="block_Vimnarp_Flisby_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t1_3_to_block_Vimnarp_Flisby_t0_3" from="block_Vimnarp_Flisby_t1_3" to="block_Vimnarp_Flisby_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t0_4_to_block_Vimnarp_Flisby_t1_4" from="block_Vimnarp_Flisby_t0_4" to="block_Vimnarp_Flisby_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t1_4_to_block_Vimnarp_Flisby_t0_4" from="block_Vimnarp_Flisby_t1_4" to="block_Vimnarp_Flisby_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t0_5_to_block_Vimnarp_Flisby_t1_5" from="block_Vimnarp_Flisby_t0_5" to="block_Vimnarp_Flisby_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t1_5_to_block_Vimnarp_Flisby_t0_5" from="block_Vimnarp_Flisby_t1_5" to="block_Vimnarp_Flisby_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t0_6_to_block_Vimnarp_Flisby_t1_6" from="block_Vimnarp_Flisby_t0_6" to="block_Vimnarp_Flisby_t1_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t1_6_to_block_Vimnarp_Flisby_t0_6" from="block_Vimnarp_Flisby_t1_6" to="block_Vimnarp_Flisby_t0_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t0_7_to_block_Vimnarp_Flisby_t1_7" from="block_Vimnarp_Flisby_t0_7" to="block_Vimnarp_Flisby_t1_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t1_7_to_block_Vimnarp_Flisby_t0_7" from="block_Vimnarp_Flisby_t1_7" to="block_Vimnarp_Flisby_t0_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t0_8_to_block_Vimnarp_Flisby_t1_8" from="block_Vimnarp_Flisby_t0_8" to="block_Vimnarp_Flisby_t1_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t1_8_to_block_Vimnarp_Flisby_t0_8" from="block_Vimnarp_Flisby_t1_8" to="block_Vimnarp_Flisby_t0_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t0_9_to_block_Vimnarp_Flisby_t1_9" from="block_Vimnarp_Flisby_t0_9" to="block_Vimnarp_Flisby_t1_9" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t1_9_to_block_Vimnarp_Flisby_t0_9" from="block_Vimnarp_Flisby_t1_9" to="block_Vimnarp_Flisby_t0_9" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t0_10_to_block_Vimnarp_Flisby_t1_10" from="block_Vimnarp_Flisby_t0_10" to="block_Vimnarp_Flisby_t1_10" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Flisby_t1_10_to_block_Vimnarp_Flisby_t0_10" from="block_Vimnarp_Flisby_t1_10" to="block_Vimnarp_Flisby_t0_10" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Gamlarp_t0_1_to_block_Vimnarp_Gamlarp_t1_1" from="block_Vimnarp_Gamlarp_t0_1" to="block_Vimnarp_Gamlarp_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Gamlarp_t1_1_to_block_Vimnarp_Gamlarp_t0_1" from="block_Vimnarp_Gamlarp_t1_1" to="block_Vimnarp_Gamlarp_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Gamlarp_t0_2_to_block_Vimnarp_Gamlarp_t1_2" from="block_Vimnarp_Gamlarp_t0_2" to="block_Vimnarp_Gamlarp_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Vimnarp_Gamlarp_t1_2_to_block_Vimnarp_Gamlarp_t0_2" from="block_Vimnarp_Gamlarp_t1_2" to="block_Vimnarp_Gamlarp_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Gamlarp_Vimnarp_t0_1_to_block_Gamlarp_Vimnarp_t1_1" from="block_Gamlarp_Vimnarp_t0_1" to="block_Gamlarp_Vimnarp_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Gamlarp_Vimnarp_t1_1_to_block_Gamlarp_Vimnarp_t0_1" from="block_Gamlarp_Vimnarp_t1_1" to="block_Gamlarp_Vimnarp_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Gamlarp_Vimnarp_t0_2_to_block_Gamlarp_Vimnarp_t1_2" from="block_Gamlarp_Vimnarp_t0_2" to="block_Gamlarp_Vimnarp_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Gamlarp_Vimnarp_t1_2_to_block_Gamlarp_Vimnarp_t0_2" from="block_Gamlarp_Vimnarp_t1_2" to="block_Gamlarp_Vimnarp_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Gamlarp_Nassjo_central_t0_1_to_block_Gamlarp_Nassjo_central_t1_1" from="block_Gamlarp_Nassjo_central_t0_1" to="block_Gamlarp_Nassjo_central_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Gamlarp_Nassjo_central_t1_1_to_block_Gamlarp_Nassjo_central_t0_1" from="block_Gamlarp_Nassjo_central_t1_1" to="block_Gamlarp_Nassjo_central_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Gamlarp_Nassjo_central_t0_2_to_block_Gamlarp_Nassjo_central_t1_2" from="block_Gamlarp_Nassjo_central_t0_2" to="block_Gamlarp_Nassjo_central_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Gamlarp_Nassjo_central_t1_2_to_block_Gamlarp_Nassjo_central_t0_2" from="block_Gamlarp_Nassjo_central_t1_2" to="block_Gamlarp_Nassjo_central_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Gamlarp_t0_1_to_block_Nassjo_central_Gamlarp_t1_1" from="block_Nassjo_central_Gamlarp_t0_1" to="block_Nassjo_central_Gamlarp_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Gamlarp_t1_1_to_block_Nassjo_central_Gamlarp_t0_1" from="block_Nassjo_central_Gamlarp_t1_1" to="block_Nassjo_central_Gamlarp_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Gamlarp_t0_2_to_block_Nassjo_central_Gamlarp_t1_2" from="block_Nassjo_central_Gamlarp_t0_2" to="block_Nassjo_central_Gamlarp_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Gamlarp_t1_2_to_block_Nassjo_central_Gamlarp_t0_2" from="block_Nassjo_central_Gamlarp_t1_2" to="block_Nassjo_central_Gamlarp_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Brinellskolan_Nassjo_central_t0_1_to_block_Brinellskolan_Nassjo_central_t1_1" from="block_Brinellskolan_Nassjo_central_t0_1" to="block_Brinellskolan_Nassjo_central_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Brinellskolan_Nassjo_central_t1_1_to_block_Brinellskolan_Nassjo_central_t0_1" from="block_Brinellskolan_Nassjo_central_t1_1" to="block_Brinellskolan_Nassjo_central_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Brinellskolan_t0_1_to_block_Nassjo_central_Brinellskolan_t1_1" from="block_Nassjo_central_Brinellskolan_t0_1" to="block_Nassjo_central_Brinellskolan_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Brinellskolan_t1_1_to_block_Nassjo_central_Brinellskolan_t0_1" from="block_Nassjo_central_Brinellskolan_t1_1" to="block_Nassjo_central_Brinellskolan_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Brinellskolan_t0_1_to_block_Ormaryd_Brinellskolan_t1_1" from="block_Ormaryd_Brinellskolan_t0_1" to="block_Ormaryd_Brinellskolan_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Brinellskolan_t1_1_to_block_Ormaryd_Brinellskolan_t0_1" from="block_Ormaryd_Brinellskolan_t1_1" to="block_Ormaryd_Brinellskolan_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Brinellskolan_t0_2_to_block_Ormaryd_Brinellskolan_t1_2" from="block_Ormaryd_Brinellskolan_t0_2" to="block_Ormaryd_Brinellskolan_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Brinellskolan_t1_2_to_block_Ormaryd_Brinellskolan_t0_2" from="block_Ormaryd_Brinellskolan_t1_2" to="block_Ormaryd_Brinellskolan_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Brinellskolan_t0_3_to_block_Ormaryd_Brinellskolan_t1_3" from="block_Ormaryd_Brinellskolan_t0_3" to="block_Ormaryd_Brinellskolan_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Brinellskolan_t1_3_to_block_Ormaryd_Brinellskolan_t0_3" from="block_Ormaryd_Brinellskolan_t1_3" to="block_Ormaryd_Brinellskolan_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Brinellskolan_t0_4_to_block_Ormaryd_Brinellskolan_t1_4" from="block_Ormaryd_Brinellskolan_t0_4" to="block_Ormaryd_Brinellskolan_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Brinellskolan_t1_4_to_block_Ormaryd_Brinellskolan_t0_4" from="block_Ormaryd_Brinellskolan_t1_4" to="block_Ormaryd_Brinellskolan_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Brinellskolan_t0_5_to_block_Ormaryd_Brinellskolan_t1_5" from="block_Ormaryd_Brinellskolan_t0_5" to="block_Ormaryd_Brinellskolan_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Brinellskolan_t1_5_to_block_Ormaryd_Brinellskolan_t0_5" from="block_Ormaryd_Brinellskolan_t1_5" to="block_Ormaryd_Brinellskolan_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Brinellskolan_t0_6_to_block_Ormaryd_Brinellskolan_t1_6" from="block_Ormaryd_Brinellskolan_t0_6" to="block_Ormaryd_Brinellskolan_t1_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Brinellskolan_t1_6_to_block_Ormaryd_Brinellskolan_t0_6" from="block_Ormaryd_Brinellskolan_t1_6" to="block_Ormaryd_Brinellskolan_t0_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Brinellskolan_t0_7_to_block_Ormaryd_Brinellskolan_t1_7" from="block_Ormaryd_Brinellskolan_t0_7" to="block_Ormaryd_Brinellskolan_t1_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Brinellskolan_t1_7_to_block_Ormaryd_Brinellskolan_t0_7" from="block_Ormaryd_Brinellskolan_t1_7" to="block_Ormaryd_Brinellskolan_t0_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Brinellskolan_Ormaryd_t0_1_to_block_Brinellskolan_Ormaryd_t1_1" from="block_Brinellskolan_Ormaryd_t0_1" to="block_Brinellskolan_Ormaryd_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Brinellskolan_Ormaryd_t1_1_to_block_Brinellskolan_Ormaryd_t0_1" from="block_Brinellskolan_Ormaryd_t1_1" to="block_Brinellskolan_Ormaryd_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Brinellskolan_Ormaryd_t0_2_to_block_Brinellskolan_Ormaryd_t1_2" from="block_Brinellskolan_Ormaryd_t0_2" to="block_Brinellskolan_Ormaryd_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Brinellskolan_Ormaryd_t1_2_to_block_Brinellskolan_Ormaryd_t0_2" from="block_Brinellskolan_Ormaryd_t1_2" to="block_Brinellskolan_Ormaryd_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Brinellskolan_Ormaryd_t0_3_to_block_Brinellskolan_Ormaryd_t1_3" from="block_Brinellskolan_Ormaryd_t0_3" to="block_Brinellskolan_Ormaryd_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Brinellskolan_Ormaryd_t1_3_to_block_Brinellskolan_Ormaryd_t0_3" from="block_Brinellskolan_Ormaryd_t1_3" to="block_Brinellskolan_Ormaryd_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Brinellskolan_Ormaryd_t0_4_to_block_Brinellskolan_Ormaryd_t1_4" from="block_Brinellskolan_Ormaryd_t0_4" to="block_Brinellskolan_Ormaryd_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Brinellskolan_Ormaryd_t1_4_to_block_Brinellskolan_Ormaryd_t0_4" from="block_Brinellskolan_Ormaryd_t1_4" to="block_Brinellskolan_Ormaryd_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Brinellskolan_Ormaryd_t0_5_to_block_Brinellskolan_Ormaryd_t1_5" from="block_Brinellskolan_Ormaryd_t0_5" to="block_Brinellskolan_Ormaryd_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Brinellskolan_Ormaryd_t1_5_to_block_Brinellskolan_Ormaryd_t0_5" from="block_Brinellskolan_Ormaryd_t1_5" to="block_Brinellskolan_Ormaryd_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Brinellskolan_Ormaryd_t0_6_to_block_Brinellskolan_Ormaryd_t1_6" from="block_Brinellskolan_Ormaryd_t0_6" to="block_Brinellskolan_Ormaryd_t1_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Brinellskolan_Ormaryd_t1_6_to_block_Brinellskolan_Ormaryd_t0_6" from="block_Brinellskolan_Ormaryd_t1_6" to="block_Brinellskolan_Ormaryd_t0_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Brinellskolan_Ormaryd_t0_7_to_block_Brinellskolan_Ormaryd_t1_7" from="block_Brinellskolan_Ormaryd_t0_7" to="block_Brinellskolan_Ormaryd_t1_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Brinellskolan_Ormaryd_t1_7_to_block_Brinellskolan_Ormaryd_t0_7" from="block_Brinellskolan_Ormaryd_t1_7" to="block_Brinellskolan_Ormaryd_t0_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Eksjo_Ormaryd_t0_1_to_block_Eksjo_Ormaryd_t1_1" from="block_Eksjo_Ormaryd_t0_1" to="block_Eksjo_Ormaryd_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Eksjo_Ormaryd_t1_1_to_block_Eksjo_Ormaryd_t0_1" from="block_Eksjo_Ormaryd_t1_1" to="block_Eksjo_Ormaryd_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Eksjo_Ormaryd_t0_2_to_block_Eksjo_Ormaryd_t1_2" from="block_Eksjo_Ormaryd_t0_2" to="block_Eksjo_Ormaryd_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Eksjo_Ormaryd_t1_2_to_block_Eksjo_Ormaryd_t0_2" from="block_Eksjo_Ormaryd_t1_2" to="block_Eksjo_Ormaryd_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Eksjo_Ormaryd_t0_3_to_block_Eksjo_Ormaryd_t1_3" from="block_Eksjo_Ormaryd_t0_3" to="block_Eksjo_Ormaryd_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Eksjo_Ormaryd_t1_3_to_block_Eksjo_Ormaryd_t0_3" from="block_Eksjo_Ormaryd_t1_3" to="block_Eksjo_Ormaryd_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Eksjo_Ormaryd_t0_4_to_block_Eksjo_Ormaryd_t1_4" from="block_Eksjo_Ormaryd_t0_4" to="block_Eksjo_Ormaryd_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Eksjo_Ormaryd_t1_4_to_block_Eksjo_Ormaryd_t0_4" from="block_Eksjo_Ormaryd_t1_4" to="block_Eksjo_Ormaryd_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Eksjo_Ormaryd_t0_5_to_block_Eksjo_Ormaryd_t1_5" from="block_Eksjo_Ormaryd_t0_5" to="block_Eksjo_Ormaryd_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Eksjo_Ormaryd_t1_5_to_block_Eksjo_Ormaryd_t0_5" from="block_Eksjo_Ormaryd_t1_5" to="block_Eksjo_Ormaryd_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Eksjo_Ormaryd_t0_6_to_block_Eksjo_Ormaryd_t1_6" from="block_Eksjo_Ormaryd_t0_6" to="block_Eksjo_Ormaryd_t1_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Eksjo_Ormaryd_t1_6_to_block_Eksjo_Ormaryd_t0_6" from="block_Eksjo_Ormaryd_t1_6" to="block_Eksjo_Ormaryd_t0_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Eksjo_Ormaryd_t0_7_to_block_Eksjo_Ormaryd_t1_7" from="block_Eksjo_Ormaryd_t0_7" to="block_Eksjo_Ormaryd_t1_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Eksjo_Ormaryd_t1_7_to_block_Eksjo_Ormaryd_t0_7" from="block_Eksjo_Ormaryd_t1_7" to="block_Eksjo_Ormaryd_t0_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Eksjo_Ormaryd_t0_8_to_block_Eksjo_Ormaryd_t1_8" from="block_Eksjo_Ormaryd_t0_8" to="block_Eksjo_Ormaryd_t1_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Eksjo_Ormaryd_t1_8_to_block_Eksjo_Ormaryd_t0_8" from="block_Eksjo_Ormaryd_t1_8" to="block_Eksjo_Ormaryd_t0_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Eksjo_t0_1_to_block_Ormaryd_Eksjo_t1_1" from="block_Ormaryd_Eksjo_t0_1" to="block_Ormaryd_Eksjo_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Eksjo_t1_1_to_block_Ormaryd_Eksjo_t0_1" from="block_Ormaryd_Eksjo_t1_1" to="block_Ormaryd_Eksjo_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Eksjo_t0_2_to_block_Ormaryd_Eksjo_t1_2" from="block_Ormaryd_Eksjo_t0_2" to="block_Ormaryd_Eksjo_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Eksjo_t1_2_to_block_Ormaryd_Eksjo_t0_2" from="block_Ormaryd_Eksjo_t1_2" to="block_Ormaryd_Eksjo_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Eksjo_t0_3_to_block_Ormaryd_Eksjo_t1_3" from="block_Ormaryd_Eksjo_t0_3" to="block_Ormaryd_Eksjo_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Eksjo_t1_3_to_block_Ormaryd_Eksjo_t0_3" from="block_Ormaryd_Eksjo_t1_3" to="block_Ormaryd_Eksjo_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Eksjo_t0_4_to_block_Ormaryd_Eksjo_t1_4" from="block_Ormaryd_Eksjo_t0_4" to="block_Ormaryd_Eksjo_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Eksjo_t1_4_to_block_Ormaryd_Eksjo_t0_4" from="block_Ormaryd_Eksjo_t1_4" to="block_Ormaryd_Eksjo_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Eksjo_t0_5_to_block_Ormaryd_Eksjo_t1_5" from="block_Ormaryd_Eksjo_t0_5" to="block_Ormaryd_Eksjo_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Eksjo_t1_5_to_block_Ormaryd_Eksjo_t0_5" from="block_Ormaryd_Eksjo_t1_5" to="block_Ormaryd_Eksjo_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Eksjo_t0_6_to_block_Ormaryd_Eksjo_t1_6" from="block_Ormaryd_Eksjo_t0_6" to="block_Ormaryd_Eksjo_t1_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Eksjo_t1_6_to_block_Ormaryd_Eksjo_t0_6" from="block_Ormaryd_Eksjo_t1_6" to="block_Ormaryd_Eksjo_t0_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Eksjo_t0_7_to_block_Ormaryd_Eksjo_t1_7" from="block_Ormaryd_Eksjo_t0_7" to="block_Ormaryd_Eksjo_t1_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Eksjo_t1_7_to_block_Ormaryd_Eksjo_t0_7" from="block_Ormaryd_Eksjo_t1_7" to="block_Ormaryd_Eksjo_t0_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Eksjo_t0_8_to_block_Ormaryd_Eksjo_t1_8" from="block_Ormaryd_Eksjo_t0_8" to="block_Ormaryd_Eksjo_t1_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ormaryd_Eksjo_t1_8_to_block_Ormaryd_Eksjo_t0_8" from="block_Ormaryd_Eksjo_t1_8" to="block_Ormaryd_Eksjo_t0_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t0_1_to_block_Stensjon_Nassjo_central_t1_1" from="block_Stensjon_Nassjo_central_t0_1" to="block_Stensjon_Nassjo_central_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t1_1_to_block_Stensjon_Nassjo_central_t0_1" from="block_Stensjon_Nassjo_central_t1_1" to="block_Stensjon_Nassjo_central_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t0_2_to_block_Stensjon_Nassjo_central_t1_2" from="block_Stensjon_Nassjo_central_t0_2" to="block_Stensjon_Nassjo_central_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t1_2_to_block_Stensjon_Nassjo_central_t0_2" from="block_Stensjon_Nassjo_central_t1_2" to="block_Stensjon_Nassjo_central_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t0_3_to_block_Stensjon_Nassjo_central_t1_3" from="block_Stensjon_Nassjo_central_t0_3" to="block_Stensjon_Nassjo_central_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t1_3_to_block_Stensjon_Nassjo_central_t0_3" from="block_Stensjon_Nassjo_central_t1_3" to="block_Stensjon_Nassjo_central_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t0_4_to_block_Stensjon_Nassjo_central_t1_4" from="block_Stensjon_Nassjo_central_t0_4" to="block_Stensjon_Nassjo_central_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t1_4_to_block_Stensjon_Nassjo_central_t0_4" from="block_Stensjon_Nassjo_central_t1_4" to="block_Stensjon_Nassjo_central_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t0_5_to_block_Stensjon_Nassjo_central_t1_5" from="block_Stensjon_Nassjo_central_t0_5" to="block_Stensjon_Nassjo_central_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t1_5_to_block_Stensjon_Nassjo_central_t0_5" from="block_Stensjon_Nassjo_central_t1_5" to="block_Stensjon_Nassjo_central_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t0_6_to_block_Stensjon_Nassjo_central_t1_6" from="block_Stensjon_Nassjo_central_t0_6" to="block_Stensjon_Nassjo_central_t1_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t1_6_to_block_Stensjon_Nassjo_central_t0_6" from="block_Stensjon_Nassjo_central_t1_6" to="block_Stensjon_Nassjo_central_t0_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t0_7_to_block_Stensjon_Nassjo_central_t1_7" from="block_Stensjon_Nassjo_central_t0_7" to="block_Stensjon_Nassjo_central_t1_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t1_7_to_block_Stensjon_Nassjo_central_t0_7" from="block_Stensjon_Nassjo_central_t1_7" to="block_Stensjon_Nassjo_central_t0_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t0_8_to_block_Stensjon_Nassjo_central_t1_8" from="block_Stensjon_Nassjo_central_t0_8" to="block_Stensjon_Nassjo_central_t1_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t1_8_to_block_Stensjon_Nassjo_central_t0_8" from="block_Stensjon_Nassjo_central_t1_8" to="block_Stensjon_Nassjo_central_t0_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t0_9_to_block_Stensjon_Nassjo_central_t1_9" from="block_Stensjon_Nassjo_central_t0_9" to="block_Stensjon_Nassjo_central_t1_9" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t1_9_to_block_Stensjon_Nassjo_central_t0_9" from="block_Stensjon_Nassjo_central_t1_9" to="block_Stensjon_Nassjo_central_t0_9" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t0_10_to_block_Stensjon_Nassjo_central_t1_10" from="block_Stensjon_Nassjo_central_t0_10" to="block_Stensjon_Nassjo_central_t1_10" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Nassjo_central_t1_10_to_block_Stensjon_Nassjo_central_t0_10" from="block_Stensjon_Nassjo_central_t1_10" to="block_Stensjon_Nassjo_central_t0_10" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t0_1_to_block_Nassjo_central_Stensjon_t1_1" from="block_Nassjo_central_Stensjon_t0_1" to="block_Nassjo_central_Stensjon_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t1_1_to_block_Nassjo_central_Stensjon_t0_1" from="block_Nassjo_central_Stensjon_t1_1" to="block_Nassjo_central_Stensjon_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t0_2_to_block_Nassjo_central_Stensjon_t1_2" from="block_Nassjo_central_Stensjon_t0_2" to="block_Nassjo_central_Stensjon_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t1_2_to_block_Nassjo_central_Stensjon_t0_2" from="block_Nassjo_central_Stensjon_t1_2" to="block_Nassjo_central_Stensjon_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t0_3_to_block_Nassjo_central_Stensjon_t1_3" from="block_Nassjo_central_Stensjon_t0_3" to="block_Nassjo_central_Stensjon_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t1_3_to_block_Nassjo_central_Stensjon_t0_3" from="block_Nassjo_central_Stensjon_t1_3" to="block_Nassjo_central_Stensjon_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t0_4_to_block_Nassjo_central_Stensjon_t1_4" from="block_Nassjo_central_Stensjon_t0_4" to="block_Nassjo_central_Stensjon_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t1_4_to_block_Nassjo_central_Stensjon_t0_4" from="block_Nassjo_central_Stensjon_t1_4" to="block_Nassjo_central_Stensjon_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t0_5_to_block_Nassjo_central_Stensjon_t1_5" from="block_Nassjo_central_Stensjon_t0_5" to="block_Nassjo_central_Stensjon_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t1_5_to_block_Nassjo_central_Stensjon_t0_5" from="block_Nassjo_central_Stensjon_t1_5" to="block_Nassjo_central_Stensjon_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t0_6_to_block_Nassjo_central_Stensjon_t1_6" from="block_Nassjo_central_Stensjon_t0_6" to="block_Nassjo_central_Stensjon_t1_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t1_6_to_block_Nassjo_central_Stensjon_t0_6" from="block_Nassjo_central_Stensjon_t1_6" to="block_Nassjo_central_Stensjon_t0_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t0_7_to_block_Nassjo_central_Stensjon_t1_7" from="block_Nassjo_central_Stensjon_t0_7" to="block_Nassjo_central_Stensjon_t1_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t1_7_to_block_Nassjo_central_Stensjon_t0_7" from="block_Nassjo_central_Stensjon_t1_7" to="block_Nassjo_central_Stensjon_t0_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t0_8_to_block_Nassjo_central_Stensjon_t1_8" from="block_Nassjo_central_Stensjon_t0_8" to="block_Nassjo_central_Stensjon_t1_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t1_8_to_block_Nassjo_central_Stensjon_t0_8" from="block_Nassjo_central_Stensjon_t1_8" to="block_Nassjo_central_Stensjon_t0_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t0_9_to_block_Nassjo_central_Stensjon_t1_9" from="block_Nassjo_central_Stensjon_t0_9" to="block_Nassjo_central_Stensjon_t1_9" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t1_9_to_block_Nassjo_central_Stensjon_t0_9" from="block_Nassjo_central_Stensjon_t1_9" to="block_Nassjo_central_Stensjon_t0_9" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t0_10_to_block_Nassjo_central_Stensjon_t1_10" from="block_Nassjo_central_Stensjon_t0_10" to="block_Nassjo_central_Stensjon_t1_10" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Stensjon_t1_10_to_block_Nassjo_central_Stensjon_t0_10" from="block_Nassjo_central_Stensjon_t1_10" to="block_Nassjo_central_Stensjon_t0_10" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Stensjon_t0_1_to_block_Bjorkoby_Stensjon_t1_1" from="block_Bjorkoby_Stensjon_t0_1" to="block_Bjorkoby_Stensjon_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Stensjon_t1_1_to_block_Bjorkoby_Stensjon_t0_1" from="block_Bjorkoby_Stensjon_t1_1" to="block_Bjorkoby_Stensjon_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Stensjon_t0_2_to_block_Bjorkoby_Stensjon_t1_2" from="block_Bjorkoby_Stensjon_t0_2" to="block_Bjorkoby_Stensjon_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Stensjon_t1_2_to_block_Bjorkoby_Stensjon_t0_2" from="block_Bjorkoby_Stensjon_t1_2" to="block_Bjorkoby_Stensjon_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Stensjon_t0_3_to_block_Bjorkoby_Stensjon_t1_3" from="block_Bjorkoby_Stensjon_t0_3" to="block_Bjorkoby_Stensjon_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Stensjon_t1_3_to_block_Bjorkoby_Stensjon_t0_3" from="block_Bjorkoby_Stensjon_t1_3" to="block_Bjorkoby_Stensjon_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Stensjon_t0_4_to_block_Bjorkoby_Stensjon_t1_4" from="block_Bjorkoby_Stensjon_t0_4" to="block_Bjorkoby_Stensjon_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Stensjon_t1_4_to_block_Bjorkoby_Stensjon_t0_4" from="block_Bjorkoby_Stensjon_t1_4" to="block_Bjorkoby_Stensjon_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Stensjon_t0_5_to_block_Bjorkoby_Stensjon_t1_5" from="block_Bjorkoby_Stensjon_t0_5" to="block_Bjorkoby_Stensjon_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Stensjon_t1_5_to_block_Bjorkoby_Stensjon_t0_5" from="block_Bjorkoby_Stensjon_t1_5" to="block_Bjorkoby_Stensjon_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Stensjon_t0_6_to_block_Bjorkoby_Stensjon_t1_6" from="block_Bjorkoby_Stensjon_t0_6" to="block_Bjorkoby_Stensjon_t1_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Stensjon_t1_6_to_block_Bjorkoby_Stensjon_t0_6" from="block_Bjorkoby_Stensjon_t1_6" to="block_Bjorkoby_Stensjon_t0_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Stensjon_t0_7_to_block_Bjorkoby_Stensjon_t1_7" from="block_Bjorkoby_Stensjon_t0_7" to="block_Bjorkoby_Stensjon_t1_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Stensjon_t1_7_to_block_Bjorkoby_Stensjon_t0_7" from="block_Bjorkoby_Stensjon_t1_7" to="block_Bjorkoby_Stensjon_t0_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Stensjon_t0_8_to_block_Bjorkoby_Stensjon_t1_8" from="block_Bjorkoby_Stensjon_t0_8" to="block_Bjorkoby_Stensjon_t1_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Stensjon_t1_8_to_block_Bjorkoby_Stensjon_t0_8" from="block_Bjorkoby_Stensjon_t1_8" to="block_Bjorkoby_Stensjon_t0_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Bjorkoby_t0_1_to_block_Stensjon_Bjorkoby_t1_1" from="block_Stensjon_Bjorkoby_t0_1" to="block_Stensjon_Bjorkoby_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Bjorkoby_t1_1_to_block_Stensjon_Bjorkoby_t0_1" from="block_Stensjon_Bjorkoby_t1_1" to="block_Stensjon_Bjorkoby_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Bjorkoby_t0_2_to_block_Stensjon_Bjorkoby_t1_2" from="block_Stensjon_Bjorkoby_t0_2" to="block_Stensjon_Bjorkoby_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Bjorkoby_t1_2_to_block_Stensjon_Bjorkoby_t0_2" from="block_Stensjon_Bjorkoby_t1_2" to="block_Stensjon_Bjorkoby_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Bjorkoby_t0_3_to_block_Stensjon_Bjorkoby_t1_3" from="block_Stensjon_Bjorkoby_t0_3" to="block_Stensjon_Bjorkoby_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Bjorkoby_t1_3_to_block_Stensjon_Bjorkoby_t0_3" from="block_Stensjon_Bjorkoby_t1_3" to="block_Stensjon_Bjorkoby_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Bjorkoby_t0_4_to_block_Stensjon_Bjorkoby_t1_4" from="block_Stensjon_Bjorkoby_t0_4" to="block_Stensjon_Bjorkoby_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Bjorkoby_t1_4_to_block_Stensjon_Bjorkoby_t0_4" from="block_Stensjon_Bjorkoby_t1_4" to="block_Stensjon_Bjorkoby_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Bjorkoby_t0_5_to_block_Stensjon_Bjorkoby_t1_5" from="block_Stensjon_Bjorkoby_t0_5" to="block_Stensjon_Bjorkoby_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Bjorkoby_t1_5_to_block_Stensjon_Bjorkoby_t0_5" from="block_Stensjon_Bjorkoby_t1_5" to="block_Stensjon_Bjorkoby_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Bjorkoby_t0_6_to_block_Stensjon_Bjorkoby_t1_6" from="block_Stensjon_Bjorkoby_t0_6" to="block_Stensjon_Bjorkoby_t1_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Bjorkoby_t1_6_to_block_Stensjon_Bjorkoby_t0_6" from="block_Stensjon_Bjorkoby_t1_6" to="block_Stensjon_Bjorkoby_t0_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Bjorkoby_t0_7_to_block_Stensjon_Bjorkoby_t1_7" from="block_Stensjon_Bjorkoby_t0_7" to="block_Stensjon_Bjorkoby_t1_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Bjorkoby_t1_7_to_block_Stensjon_Bjorkoby_t0_7" from="block_Stensjon_Bjorkoby_t1_7" to="block_Stensjon_Bjorkoby_t0_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Bjorkoby_t0_8_to_block_Stensjon_Bjorkoby_t1_8" from="block_Stensjon_Bjorkoby_t0_8" to="block_Stensjon_Bjorkoby_t1_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stensjon_Bjorkoby_t1_8_to_block_Stensjon_Bjorkoby_t0_8" from="block_Stensjon_Bjorkoby_t1_8" to="block_Stensjon_Bjorkoby_t0_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Tjunnaryd_Bjorkoby_t0_1_to_block_Tjunnaryd_Bjorkoby_t1_1" from="block_Tjunnaryd_Bjorkoby_t0_1" to="block_Tjunnaryd_Bjorkoby_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Tjunnaryd_Bjorkoby_t1_1_to_block_Tjunnaryd_Bjorkoby_t0_1" from="block_Tjunnaryd_Bjorkoby_t1_1" to="block_Tjunnaryd_Bjorkoby_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Tjunnaryd_Bjorkoby_t0_2_to_block_Tjunnaryd_Bjorkoby_t1_2" from="block_Tjunnaryd_Bjorkoby_t0_2" to="block_Tjunnaryd_Bjorkoby_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Tjunnaryd_Bjorkoby_t1_2_to_block_Tjunnaryd_Bjorkoby_t0_2" from="block_Tjunnaryd_Bjorkoby_t1_2" to="block_Tjunnaryd_Bjorkoby_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Tjunnaryd_Bjorkoby_t0_3_to_block_Tjunnaryd_Bjorkoby_t1_3" from="block_Tjunnaryd_Bjorkoby_t0_3" to="block_Tjunnaryd_Bjorkoby_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Tjunnaryd_Bjorkoby_t1_3_to_block_Tjunnaryd_Bjorkoby_t0_3" from="block_Tjunnaryd_Bjorkoby_t1_3" to="block_Tjunnaryd_Bjorkoby_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Tjunnaryd_t0_1_to_block_Bjorkoby_Tjunnaryd_t1_1" from="block_Bjorkoby_Tjunnaryd_t0_1" to="block_Bjorkoby_Tjunnaryd_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Tjunnaryd_t1_1_to_block_Bjorkoby_Tjunnaryd_t0_1" from="block_Bjorkoby_Tjunnaryd_t1_1" to="block_Bjorkoby_Tjunnaryd_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Tjunnaryd_t0_2_to_block_Bjorkoby_Tjunnaryd_t1_2" from="block_Bjorkoby_Tjunnaryd_t0_2" to="block_Bjorkoby_Tjunnaryd_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Tjunnaryd_t1_2_to_block_Bjorkoby_Tjunnaryd_t0_2" from="block_Bjorkoby_Tjunnaryd_t1_2" to="block_Bjorkoby_Tjunnaryd_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Tjunnaryd_t0_3_to_block_Bjorkoby_Tjunnaryd_t1_3" from="block_Bjorkoby_Tjunnaryd_t0_3" to="block_Bjorkoby_Tjunnaryd_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bjorkoby_Tjunnaryd_t1_3_to_block_Bjorkoby_Tjunnaryd_t0_3" from="block_Bjorkoby_Tjunnaryd_t1_3" to="block_Bjorkoby_Tjunnaryd_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t0_1_to_block_Grimstorp_Nassjo_central_t1_1" from="block_Grimstorp_Nassjo_central_t0_1" to="block_Grimstorp_Nassjo_central_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t1_1_to_block_Grimstorp_Nassjo_central_t0_1" from="block_Grimstorp_Nassjo_central_t1_1" to="block_Grimstorp_Nassjo_central_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t0_2_to_block_Grimstorp_Nassjo_central_t1_2" from="block_Grimstorp_Nassjo_central_t0_2" to="block_Grimstorp_Nassjo_central_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t1_2_to_block_Grimstorp_Nassjo_central_t0_2" from="block_Grimstorp_Nassjo_central_t1_2" to="block_Grimstorp_Nassjo_central_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t0_3_to_block_Grimstorp_Nassjo_central_t1_3" from="block_Grimstorp_Nassjo_central_t0_3" to="block_Grimstorp_Nassjo_central_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t1_3_to_block_Grimstorp_Nassjo_central_t0_3" from="block_Grimstorp_Nassjo_central_t1_3" to="block_Grimstorp_Nassjo_central_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t0_4_to_block_Grimstorp_Nassjo_central_t1_4" from="block_Grimstorp_Nassjo_central_t0_4" to="block_Grimstorp_Nassjo_central_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t1_4_to_block_Grimstorp_Nassjo_central_t0_4" from="block_Grimstorp_Nassjo_central_t1_4" to="block_Grimstorp_Nassjo_central_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t0_5_to_block_Grimstorp_Nassjo_central_t1_5" from="block_Grimstorp_Nassjo_central_t0_5" to="block_Grimstorp_Nassjo_central_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t1_5_to_block_Grimstorp_Nassjo_central_t0_5" from="block_Grimstorp_Nassjo_central_t1_5" to="block_Grimstorp_Nassjo_central_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t0_6_to_block_Grimstorp_Nassjo_central_t1_6" from="block_Grimstorp_Nassjo_central_t0_6" to="block_Grimstorp_Nassjo_central_t1_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t1_6_to_block_Grimstorp_Nassjo_central_t0_6" from="block_Grimstorp_Nassjo_central_t1_6" to="block_Grimstorp_Nassjo_central_t0_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t0_7_to_block_Grimstorp_Nassjo_central_t1_7" from="block_Grimstorp_Nassjo_central_t0_7" to="block_Grimstorp_Nassjo_central_t1_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t1_7_to_block_Grimstorp_Nassjo_central_t0_7" from="block_Grimstorp_Nassjo_central_t1_7" to="block_Grimstorp_Nassjo_central_t0_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t0_8_to_block_Grimstorp_Nassjo_central_t1_8" from="block_Grimstorp_Nassjo_central_t0_8" to="block_Grimstorp_Nassjo_central_t1_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t1_8_to_block_Grimstorp_Nassjo_central_t0_8" from="block_Grimstorp_Nassjo_central_t1_8" to="block_Grimstorp_Nassjo_central_t0_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t0_9_to_block_Grimstorp_Nassjo_central_t1_9" from="block_Grimstorp_Nassjo_central_t0_9" to="block_Grimstorp_Nassjo_central_t1_9" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t1_9_to_block_Grimstorp_Nassjo_central_t0_9" from="block_Grimstorp_Nassjo_central_t1_9" to="block_Grimstorp_Nassjo_central_t0_9" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t0_10_to_block_Grimstorp_Nassjo_central_t1_10" from="block_Grimstorp_Nassjo_central_t0_10" to="block_Grimstorp_Nassjo_central_t1_10" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Nassjo_central_t1_10_to_block_Grimstorp_Nassjo_central_t0_10" from="block_Grimstorp_Nassjo_central_t1_10" to="block_Grimstorp_Nassjo_central_t0_10" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t0_1_to_block_Nassjo_central_Grimstorp_t1_1" from="block_Nassjo_central_Grimstorp_t0_1" to="block_Nassjo_central_Grimstorp_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t1_1_to_block_Nassjo_central_Grimstorp_t0_1" from="block_Nassjo_central_Grimstorp_t1_1" to="block_Nassjo_central_Grimstorp_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t0_2_to_block_Nassjo_central_Grimstorp_t1_2" from="block_Nassjo_central_Grimstorp_t0_2" to="block_Nassjo_central_Grimstorp_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t1_2_to_block_Nassjo_central_Grimstorp_t0_2" from="block_Nassjo_central_Grimstorp_t1_2" to="block_Nassjo_central_Grimstorp_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t0_3_to_block_Nassjo_central_Grimstorp_t1_3" from="block_Nassjo_central_Grimstorp_t0_3" to="block_Nassjo_central_Grimstorp_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t1_3_to_block_Nassjo_central_Grimstorp_t0_3" from="block_Nassjo_central_Grimstorp_t1_3" to="block_Nassjo_central_Grimstorp_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t0_4_to_block_Nassjo_central_Grimstorp_t1_4" from="block_Nassjo_central_Grimstorp_t0_4" to="block_Nassjo_central_Grimstorp_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t1_4_to_block_Nassjo_central_Grimstorp_t0_4" from="block_Nassjo_central_Grimstorp_t1_4" to="block_Nassjo_central_Grimstorp_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t0_5_to_block_Nassjo_central_Grimstorp_t1_5" from="block_Nassjo_central_Grimstorp_t0_5" to="block_Nassjo_central_Grimstorp_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t1_5_to_block_Nassjo_central_Grimstorp_t0_5" from="block_Nassjo_central_Grimstorp_t1_5" to="block_Nassjo_central_Grimstorp_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t0_6_to_block_Nassjo_central_Grimstorp_t1_6" from="block_Nassjo_central_Grimstorp_t0_6" to="block_Nassjo_central_Grimstorp_t1_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t1_6_to_block_Nassjo_central_Grimstorp_t0_6" from="block_Nassjo_central_Grimstorp_t1_6" to="block_Nassjo_central_Grimstorp_t0_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t0_7_to_block_Nassjo_central_Grimstorp_t1_7" from="block_Nassjo_central_Grimstorp_t0_7" to="block_Nassjo_central_Grimstorp_t1_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t1_7_to_block_Nassjo_central_Grimstorp_t0_7" from="block_Nassjo_central_Grimstorp_t1_7" to="block_Nassjo_central_Grimstorp_t0_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t0_8_to_block_Nassjo_central_Grimstorp_t1_8" from="block_Nassjo_central_Grimstorp_t0_8" to="block_Nassjo_central_Grimstorp_t1_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t1_8_to_block_Nassjo_central_Grimstorp_t0_8" from="block_Nassjo_central_Grimstorp_t1_8" to="block_Nassjo_central_Grimstorp_t0_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t0_9_to_block_Nassjo_central_Grimstorp_t1_9" from="block_Nassjo_central_Grimstorp_t0_9" to="block_Nassjo_central_Grimstorp_t1_9" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t1_9_to_block_Nassjo_central_Grimstorp_t0_9" from="block_Nassjo_central_Grimstorp_t1_9" to="block_Nassjo_central_Grimstorp_t0_9" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t0_10_to_block_Nassjo_central_Grimstorp_t1_10" from="block_Nassjo_central_Grimstorp_t0_10" to="block_Nassjo_central_Grimstorp_t1_10" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Grimstorp_t1_10_to_block_Nassjo_central_Grimstorp_t0_10" from="block_Nassjo_central_Grimstorp_t1_10" to="block_Nassjo_central_Grimstorp_t0_10" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bodafors_Grimstorp_t0_1_to_block_Bodafors_Grimstorp_t1_1" from="block_Bodafors_Grimstorp_t0_1" to="block_Bodafors_Grimstorp_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bodafors_Grimstorp_t1_1_to_block_Bodafors_Grimstorp_t0_1" from="block_Bodafors_Grimstorp_t1_1" to="block_Bodafors_Grimstorp_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bodafors_Grimstorp_t0_2_to_block_Bodafors_Grimstorp_t1_2" from="block_Bodafors_Grimstorp_t0_2" to="block_Bodafors_Grimstorp_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bodafors_Grimstorp_t1_2_to_block_Bodafors_Grimstorp_t0_2" from="block_Bodafors_Grimstorp_t1_2" to="block_Bodafors_Grimstorp_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bodafors_Grimstorp_t0_3_to_block_Bodafors_Grimstorp_t1_3" from="block_Bodafors_Grimstorp_t0_3" to="block_Bodafors_Grimstorp_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bodafors_Grimstorp_t1_3_to_block_Bodafors_Grimstorp_t0_3" from="block_Bodafors_Grimstorp_t1_3" to="block_Bodafors_Grimstorp_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bodafors_Grimstorp_t0_4_to_block_Bodafors_Grimstorp_t1_4" from="block_Bodafors_Grimstorp_t0_4" to="block_Bodafors_Grimstorp_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bodafors_Grimstorp_t1_4_to_block_Bodafors_Grimstorp_t0_4" from="block_Bodafors_Grimstorp_t1_4" to="block_Bodafors_Grimstorp_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bodafors_Grimstorp_t0_5_to_block_Bodafors_Grimstorp_t1_5" from="block_Bodafors_Grimstorp_t0_5" to="block_Bodafors_Grimstorp_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bodafors_Grimstorp_t1_5_to_block_Bodafors_Grimstorp_t0_5" from="block_Bodafors_Grimstorp_t1_5" to="block_Bodafors_Grimstorp_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Bodafors_t0_1_to_block_Grimstorp_Bodafors_t1_1" from="block_Grimstorp_Bodafors_t0_1" to="block_Grimstorp_Bodafors_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Bodafors_t1_1_to_block_Grimstorp_Bodafors_t0_1" from="block_Grimstorp_Bodafors_t1_1" to="block_Grimstorp_Bodafors_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Bodafors_t0_2_to_block_Grimstorp_Bodafors_t1_2" from="block_Grimstorp_Bodafors_t0_2" to="block_Grimstorp_Bodafors_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Bodafors_t1_2_to_block_Grimstorp_Bodafors_t0_2" from="block_Grimstorp_Bodafors_t1_2" to="block_Grimstorp_Bodafors_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Bodafors_t0_3_to_block_Grimstorp_Bodafors_t1_3" from="block_Grimstorp_Bodafors_t0_3" to="block_Grimstorp_Bodafors_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Bodafors_t1_3_to_block_Grimstorp_Bodafors_t0_3" from="block_Grimstorp_Bodafors_t1_3" to="block_Grimstorp_Bodafors_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Bodafors_t0_4_to_block_Grimstorp_Bodafors_t1_4" from="block_Grimstorp_Bodafors_t0_4" to="block_Grimstorp_Bodafors_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Bodafors_t1_4_to_block_Grimstorp_Bodafors_t0_4" from="block_Grimstorp_Bodafors_t1_4" to="block_Grimstorp_Bodafors_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Bodafors_t0_5_to_block_Grimstorp_Bodafors_t1_5" from="block_Grimstorp_Bodafors_t0_5" to="block_Grimstorp_Bodafors_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Grimstorp_Bodafors_t1_5_to_block_Grimstorp_Bodafors_t0_5" from="block_Grimstorp_Bodafors_t1_5" to="block_Grimstorp_Bodafors_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ulvstorp_Bodafors_t0_1_to_block_Ulvstorp_Bodafors_t1_1" from="block_Ulvstorp_Bodafors_t0_1" to="block_Ulvstorp_Bodafors_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ulvstorp_Bodafors_t1_1_to_block_Ulvstorp_Bodafors_t0_1" from="block_Ulvstorp_Bodafors_t1_1" to="block_Ulvstorp_Bodafors_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ulvstorp_Bodafors_t0_2_to_block_Ulvstorp_Bodafors_t1_2" from="block_Ulvstorp_Bodafors_t0_2" to="block_Ulvstorp_Bodafors_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ulvstorp_Bodafors_t1_2_to_block_Ulvstorp_Bodafors_t0_2" from="block_Ulvstorp_Bodafors_t1_2" to="block_Ulvstorp_Bodafors_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bodafors_Ulvstorp_t0_1_to_block_Bodafors_Ulvstorp_t1_1" from="block_Bodafors_Ulvstorp_t0_1" to="block_Bodafors_Ulvstorp_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bodafors_Ulvstorp_t1_1_to_block_Bodafors_Ulvstorp_t0_1" from="block_Bodafors_Ulvstorp_t1_1" to="block_Bodafors_Ulvstorp_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bodafors_Ulvstorp_t0_2_to_block_Bodafors_Ulvstorp_t1_2" from="block_Bodafors_Ulvstorp_t0_2" to="block_Bodafors_Ulvstorp_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Bodafors_Ulvstorp_t1_2_to_block_Bodafors_Ulvstorp_t0_2" from="block_Bodafors_Ulvstorp_t1_2" to="block_Bodafors_Ulvstorp_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Nassjo_central_t0_1_to_block_Fredriksdal_Nassjo_central_t1_1" from="block_Fredriksdal_Nassjo_central_t0_1" to="block_Fredriksdal_Nassjo_central_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Nassjo_central_t1_1_to_block_Fredriksdal_Nassjo_central_t0_1" from="block_Fredriksdal_Nassjo_central_t1_1" to="block_Fredriksdal_Nassjo_central_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Nassjo_central_t0_2_to_block_Fredriksdal_Nassjo_central_t1_2" from="block_Fredriksdal_Nassjo_central_t0_2" to="block_Fredriksdal_Nassjo_central_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Nassjo_central_t1_2_to_block_Fredriksdal_Nassjo_central_t0_2" from="block_Fredriksdal_Nassjo_central_t1_2" to="block_Fredriksdal_Nassjo_central_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Nassjo_central_t0_3_to_block_Fredriksdal_Nassjo_central_t1_3" from="block_Fredriksdal_Nassjo_central_t0_3" to="block_Fredriksdal_Nassjo_central_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Nassjo_central_t1_3_to_block_Fredriksdal_Nassjo_central_t0_3" from="block_Fredriksdal_Nassjo_central_t1_3" to="block_Fredriksdal_Nassjo_central_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Nassjo_central_t0_4_to_block_Fredriksdal_Nassjo_central_t1_4" from="block_Fredriksdal_Nassjo_central_t0_4" to="block_Fredriksdal_Nassjo_central_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Nassjo_central_t1_4_to_block_Fredriksdal_Nassjo_central_t0_4" from="block_Fredriksdal_Nassjo_central_t1_4" to="block_Fredriksdal_Nassjo_central_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Nassjo_central_t0_5_to_block_Fredriksdal_Nassjo_central_t1_5" from="block_Fredriksdal_Nassjo_central_t0_5" to="block_Fredriksdal_Nassjo_central_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Nassjo_central_t1_5_to_block_Fredriksdal_Nassjo_central_t0_5" from="block_Fredriksdal_Nassjo_central_t1_5" to="block_Fredriksdal_Nassjo_central_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Nassjo_central_t0_6_to_block_Fredriksdal_Nassjo_central_t1_6" from="block_Fredriksdal_Nassjo_central_t0_6" to="block_Fredriksdal_Nassjo_central_t1_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Nassjo_central_t1_6_to_block_Fredriksdal_Nassjo_central_t0_6" from="block_Fredriksdal_Nassjo_central_t1_6" to="block_Fredriksdal_Nassjo_central_t0_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Fredriksdal_t0_1_to_block_Nassjo_central_Fredriksdal_t1_1" from="block_Nassjo_central_Fredriksdal_t0_1" to="block_Nassjo_central_Fredriksdal_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Fredriksdal_t1_1_to_block_Nassjo_central_Fredriksdal_t0_1" from="block_Nassjo_central_Fredriksdal_t1_1" to="block_Nassjo_central_Fredriksdal_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Fredriksdal_t0_2_to_block_Nassjo_central_Fredriksdal_t1_2" from="block_Nassjo_central_Fredriksdal_t0_2" to="block_Nassjo_central_Fredriksdal_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Fredriksdal_t1_2_to_block_Nassjo_central_Fredriksdal_t0_2" from="block_Nassjo_central_Fredriksdal_t1_2" to="block_Nassjo_central_Fredriksdal_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Fredriksdal_t0_3_to_block_Nassjo_central_Fredriksdal_t1_3" from="block_Nassjo_central_Fredriksdal_t0_3" to="block_Nassjo_central_Fredriksdal_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Fredriksdal_t1_3_to_block_Nassjo_central_Fredriksdal_t0_3" from="block_Nassjo_central_Fredriksdal_t1_3" to="block_Nassjo_central_Fredriksdal_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Fredriksdal_t0_4_to_block_Nassjo_central_Fredriksdal_t1_4" from="block_Nassjo_central_Fredriksdal_t0_4" to="block_Nassjo_central_Fredriksdal_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Fredriksdal_t1_4_to_block_Nassjo_central_Fredriksdal_t0_4" from="block_Nassjo_central_Fredriksdal_t1_4" to="block_Nassjo_central_Fredriksdal_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Fredriksdal_t0_5_to_block_Nassjo_central_Fredriksdal_t1_5" from="block_Nassjo_central_Fredriksdal_t0_5" to="block_Nassjo_central_Fredriksdal_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Fredriksdal_t1_5_to_block_Nassjo_central_Fredriksdal_t0_5" from="block_Nassjo_central_Fredriksdal_t1_5" to="block_Nassjo_central_Fredriksdal_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Fredriksdal_t0_6_to_block_Nassjo_central_Fredriksdal_t1_6" from="block_Nassjo_central_Fredriksdal_t0_6" to="block_Nassjo_central_Fredriksdal_t1_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Fredriksdal_t1_6_to_block_Nassjo_central_Fredriksdal_t0_6" from="block_Nassjo_central_Fredriksdal_t1_6" to="block_Nassjo_central_Fredriksdal_t0_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stolpen_Fredriksdal_t0_1_to_block_Stolpen_Fredriksdal_t1_1" from="block_Stolpen_Fredriksdal_t0_1" to="block_Stolpen_Fredriksdal_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stolpen_Fredriksdal_t1_1_to_block_Stolpen_Fredriksdal_t0_1" from="block_Stolpen_Fredriksdal_t1_1" to="block_Stolpen_Fredriksdal_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stolpen_Fredriksdal_t0_2_to_block_Stolpen_Fredriksdal_t1_2" from="block_Stolpen_Fredriksdal_t0_2" to="block_Stolpen_Fredriksdal_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stolpen_Fredriksdal_t1_2_to_block_Stolpen_Fredriksdal_t0_2" from="block_Stolpen_Fredriksdal_t1_2" to="block_Stolpen_Fredriksdal_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stolpen_Fredriksdal_t0_3_to_block_Stolpen_Fredriksdal_t1_3" from="block_Stolpen_Fredriksdal_t0_3" to="block_Stolpen_Fredriksdal_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stolpen_Fredriksdal_t1_3_to_block_Stolpen_Fredriksdal_t0_3" from="block_Stolpen_Fredriksdal_t1_3" to="block_Stolpen_Fredriksdal_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Stolpen_t0_1_to_block_Fredriksdal_Stolpen_t1_1" from="block_Fredriksdal_Stolpen_t0_1" to="block_Fredriksdal_Stolpen_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Stolpen_t1_1_to_block_Fredriksdal_Stolpen_t0_1" from="block_Fredriksdal_Stolpen_t1_1" to="block_Fredriksdal_Stolpen_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Stolpen_t0_2_to_block_Fredriksdal_Stolpen_t1_2" from="block_Fredriksdal_Stolpen_t0_2" to="block_Fredriksdal_Stolpen_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Stolpen_t1_2_to_block_Fredriksdal_Stolpen_t0_2" from="block_Fredriksdal_Stolpen_t1_2" to="block_Fredriksdal_Stolpen_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Stolpen_t0_3_to_block_Fredriksdal_Stolpen_t1_3" from="block_Fredriksdal_Stolpen_t0_3" to="block_Fredriksdal_Stolpen_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Fredriksdal_Stolpen_t1_3_to_block_Fredriksdal_Stolpen_t0_3" from="block_Fredriksdal_Stolpen_t1_3" to="block_Fredriksdal_Stolpen_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Malmback_Stolpen_t0_1_to_block_Malmback_Stolpen_t1_1" from="block_Malmback_Stolpen_t0_1" to="block_Malmback_Stolpen_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Malmback_Stolpen_t1_1_to_block_Malmback_Stolpen_t0_1" from="block_Malmback_Stolpen_t1_1" to="block_Malmback_Stolpen_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Malmback_Stolpen_t0_2_to_block_Malmback_Stolpen_t1_2" from="block_Malmback_Stolpen_t0_2" to="block_Malmback_Stolpen_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Malmback_Stolpen_t1_2_to_block_Malmback_Stolpen_t0_2" from="block_Malmback_Stolpen_t1_2" to="block_Malmback_Stolpen_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Malmback_Stolpen_t0_3_to_block_Malmback_Stolpen_t1_3" from="block_Malmback_Stolpen_t0_3" to="block_Malmback_Stolpen_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Malmback_Stolpen_t1_3_to_block_Malmback_Stolpen_t0_3" from="block_Malmback_Stolpen_t1_3" to="block_Malmback_Stolpen_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Malmback_Stolpen_t0_4_to_block_Malmback_Stolpen_t1_4" from="block_Malmback_Stolpen_t0_4" to="block_Malmback_Stolpen_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Malmback_Stolpen_t1_4_to_block_Malmback_Stolpen_t0_4" from="block_Malmback_Stolpen_t1_4" to="block_Malmback_Stolpen_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Malmback_Stolpen_t0_5_to_block_Malmback_Stolpen_t1_5" from="block_Malmback_Stolpen_t0_5" to="block_Malmback_Stolpen_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Malmback_Stolpen_t1_5_to_block_Malmback_Stolpen_t0_5" from="block_Malmback_Stolpen_t1_5" to="block_Malmback_Stolpen_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stolpen_Malmback_t0_1_to_block_Stolpen_Malmback_t1_1" from="block_Stolpen_Malmback_t0_1" to="block_Stolpen_Malmback_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stolpen_Malmback_t1_1_to_block_Stolpen_Malmback_t0_1" from="block_Stolpen_Malmback_t1_1" to="block_Stolpen_Malmback_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stolpen_Malmback_t0_2_to_block_Stolpen_Malmback_t1_2" from="block_Stolpen_Malmback_t0_2" to="block_Stolpen_Malmback_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stolpen_Malmback_t1_2_to_block_Stolpen_Malmback_t0_2" from="block_Stolpen_Malmback_t1_2" to="block_Stolpen_Malmback_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stolpen_Malmback_t0_3_to_block_Stolpen_Malmback_t1_3" from="block_Stolpen_Malmback_t0_3" to="block_Stolpen_Malmback_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stolpen_Malmback_t1_3_to_block_Stolpen_Malmback_t0_3" from="block_Stolpen_Malmback_t1_3" to="block_Stolpen_Malmback_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stolpen_Malmback_t0_4_to_block_Stolpen_Malmback_t1_4" from="block_Stolpen_Malmback_t0_4" to="block_Stolpen_Malmback_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stolpen_Malmback_t1_4_to_block_Stolpen_Malmback_t0_4" from="block_Stolpen_Malmback_t1_4" to="block_Stolpen_Malmback_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stolpen_Malmback_t0_5_to_block_Stolpen_Malmback_t1_5" from="block_Stolpen_Malmback_t0_5" to="block_Stolpen_Malmback_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Stolpen_Malmback_t1_5_to_block_Stolpen_Malmback_t0_5" from="block_Stolpen_Malmback_t1_5" to="block_Stolpen_Malmback_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Nassjo_central_t0_1_to_block_Ang_Nassjo_central_t1_1" from="block_Ang_Nassjo_central_t0_1" to="block_Ang_Nassjo_central_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Nassjo_central_t1_1_to_block_Ang_Nassjo_central_t0_1" from="block_Ang_Nassjo_central_t1_1" to="block_Ang_Nassjo_central_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Nassjo_central_t0_2_to_block_Ang_Nassjo_central_t1_2" from="block_Ang_Nassjo_central_t0_2" to="block_Ang_Nassjo_central_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Nassjo_central_t1_2_to_block_Ang_Nassjo_central_t0_2" from="block_Ang_Nassjo_central_t1_2" to="block_Ang_Nassjo_central_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Nassjo_central_t0_3_to_block_Ang_Nassjo_central_t1_3" from="block_Ang_Nassjo_central_t0_3" to="block_Ang_Nassjo_central_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Nassjo_central_t1_3_to_block_Ang_Nassjo_central_t0_3" from="block_Ang_Nassjo_central_t1_3" to="block_Ang_Nassjo_central_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Nassjo_central_t0_4_to_block_Ang_Nassjo_central_t1_4" from="block_Ang_Nassjo_central_t0_4" to="block_Ang_Nassjo_central_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Nassjo_central_t1_4_to_block_Ang_Nassjo_central_t0_4" from="block_Ang_Nassjo_central_t1_4" to="block_Ang_Nassjo_central_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Nassjo_central_t0_5_to_block_Ang_Nassjo_central_t1_5" from="block_Ang_Nassjo_central_t0_5" to="block_Ang_Nassjo_central_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Nassjo_central_t1_5_to_block_Ang_Nassjo_central_t0_5" from="block_Ang_Nassjo_central_t1_5" to="block_Ang_Nassjo_central_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Nassjo_central_t0_6_to_block_Ang_Nassjo_central_t1_6" from="block_Ang_Nassjo_central_t0_6" to="block_Ang_Nassjo_central_t1_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Nassjo_central_t1_6_to_block_Ang_Nassjo_central_t0_6" from="block_Ang_Nassjo_central_t1_6" to="block_Ang_Nassjo_central_t0_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Nassjo_central_t0_7_to_block_Ang_Nassjo_central_t1_7" from="block_Ang_Nassjo_central_t0_7" to="block_Ang_Nassjo_central_t1_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Nassjo_central_t1_7_to_block_Ang_Nassjo_central_t0_7" from="block_Ang_Nassjo_central_t1_7" to="block_Ang_Nassjo_central_t0_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Nassjo_central_t0_8_to_block_Ang_Nassjo_central_t1_8" from="block_Ang_Nassjo_central_t0_8" to="block_Ang_Nassjo_central_t1_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Nassjo_central_t1_8_to_block_Ang_Nassjo_central_t0_8" from="block_Ang_Nassjo_central_t1_8" to="block_Ang_Nassjo_central_t0_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Ang_t0_1_to_block_Nassjo_central_Ang_t1_1" from="block_Nassjo_central_Ang_t0_1" to="block_Nassjo_central_Ang_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Ang_t1_1_to_block_Nassjo_central_Ang_t0_1" from="block_Nassjo_central_Ang_t1_1" to="block_Nassjo_central_Ang_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Ang_t0_2_to_block_Nassjo_central_Ang_t1_2" from="block_Nassjo_central_Ang_t0_2" to="block_Nassjo_central_Ang_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Ang_t1_2_to_block_Nassjo_central_Ang_t0_2" from="block_Nassjo_central_Ang_t1_2" to="block_Nassjo_central_Ang_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Ang_t0_3_to_block_Nassjo_central_Ang_t1_3" from="block_Nassjo_central_Ang_t0_3" to="block_Nassjo_central_Ang_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Ang_t1_3_to_block_Nassjo_central_Ang_t0_3" from="block_Nassjo_central_Ang_t1_3" to="block_Nassjo_central_Ang_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Ang_t0_4_to_block_Nassjo_central_Ang_t1_4" from="block_Nassjo_central_Ang_t0_4" to="block_Nassjo_central_Ang_t1_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Ang_t1_4_to_block_Nassjo_central_Ang_t0_4" from="block_Nassjo_central_Ang_t1_4" to="block_Nassjo_central_Ang_t0_4" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Ang_t0_5_to_block_Nassjo_central_Ang_t1_5" from="block_Nassjo_central_Ang_t0_5" to="block_Nassjo_central_Ang_t1_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Ang_t1_5_to_block_Nassjo_central_Ang_t0_5" from="block_Nassjo_central_Ang_t1_5" to="block_Nassjo_central_Ang_t0_5" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Ang_t0_6_to_block_Nassjo_central_Ang_t1_6" from="block_Nassjo_central_Ang_t0_6" to="block_Nassjo_central_Ang_t1_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Ang_t1_6_to_block_Nassjo_central_Ang_t0_6" from="block_Nassjo_central_Ang_t1_6" to="block_Nassjo_central_Ang_t0_6" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Ang_t0_7_to_block_Nassjo_central_Ang_t1_7" from="block_Nassjo_central_Ang_t0_7" to="block_Nassjo_central_Ang_t1_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Ang_t1_7_to_block_Nassjo_central_Ang_t0_7" from="block_Nassjo_central_Ang_t1_7" to="block_Nassjo_central_Ang_t0_7" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Ang_t0_8_to_block_Nassjo_central_Ang_t1_8" from="block_Nassjo_central_Ang_t0_8" to="block_Nassjo_central_Ang_t1_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Nassjo_central_Ang_t1_8_to_block_Nassjo_central_Ang_t0_8" from="block_Nassjo_central_Ang_t1_8" to="block_Nassjo_central_Ang_t0_8" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Krokesbo_Ang_t0_1_to_block_Krokesbo_Ang_t1_1" from="block_Krokesbo_Ang_t0_1" to="block_Krokesbo_Ang_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Krokesbo_Ang_t1_1_to_block_Krokesbo_Ang_t0_1" from="block_Krokesbo_Ang_t1_1" to="block_Krokesbo_Ang_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Krokesbo_Ang_t0_2_to_block_Krokesbo_Ang_t1_2" from="block_Krokesbo_Ang_t0_2" to="block_Krokesbo_Ang_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Krokesbo_Ang_t1_2_to_block_Krokesbo_Ang_t0_2" from="block_Krokesbo_Ang_t1_2" to="block_Krokesbo_Ang_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Krokesbo_Ang_t0_3_to_block_Krokesbo_Ang_t1_3" from="block_Krokesbo_Ang_t0_3" to="block_Krokesbo_Ang_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Krokesbo_Ang_t1_3_to_block_Krokesbo_Ang_t0_3" from="block_Krokesbo_Ang_t1_3" to="block_Krokesbo_Ang_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Krokesbo_t0_1_to_block_Ang_Krokesbo_t1_1" from="block_Ang_Krokesbo_t0_1" to="block_Ang_Krokesbo_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Krokesbo_t1_1_to_block_Ang_Krokesbo_t0_1" from="block_Ang_Krokesbo_t1_1" to="block_Ang_Krokesbo_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Krokesbo_t0_2_to_block_Ang_Krokesbo_t1_2" from="block_Ang_Krokesbo_t0_2" to="block_Ang_Krokesbo_t1_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Krokesbo_t1_2_to_block_Ang_Krokesbo_t0_2" from="block_Ang_Krokesbo_t1_2" to="block_Ang_Krokesbo_t0_2" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Krokesbo_t0_3_to_block_Ang_Krokesbo_t1_3" from="block_Ang_Krokesbo_t0_3" to="block_Ang_Krokesbo_t1_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Ang_Krokesbo_t1_3_to_block_Ang_Krokesbo_t0_3" from="block_Ang_Krokesbo_t1_3" to="block_Ang_Krokesbo_t0_3" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Forserum_Krokesbo_t0_1_to_block_Forserum_Krokesbo_t1_1" from="block_Forserum_Krokesbo_t0_1" to="block_Forserum_Krokesbo_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Forserum_Krokesbo_t1_1_to_block_Forserum_Krokesbo_t0_1" from="block_Forserum_Krokesbo_t1_1" to="block_Forserum_Krokesbo_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Krokesbo_Forserum_t0_1_to_block_Krokesbo_Forserum_t1_1" from="block_Krokesbo_Forserum_t0_1" to="block_Krokesbo_Forserum_t1_1" numLanes="1" speed="8.33" length="50.00"/>
+    <edge id="crossover_block_Krokesbo_Forserum_t1_1_to_block_Krokesbo_Forserum_t0_1" from="block_Krokesbo_Forserum_t1_1" to="block_Krokesbo_Forserum_t0_1" numLanes="1" speed="8.33" length="50.00"/>
+</edges>

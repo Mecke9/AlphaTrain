@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+.env
+
+# run outputs (checkpoints, logs, csvs, plots) -- too big / regenerable
+outputs/*
+!outputs/.gitkeep
+*.pt
+*.pth

@@ -1,0 +1,151 @@
+{
+  "network_name": "Nassjo_junction",
+  "description": "Define connections between adjacent stations",
+  "num_platforms": 2,
+
+  "station_platforms": {
+    "Nässjö central": 6
+  },
+
+
+  "connections": [
+    {
+      "from": "Flisby",
+      "to": "Vimnarp",
+      "speed": 180,
+      "tracks": 2,
+      "bidirectional": true
+    },
+    {
+      "from": "Vimnarp",
+      "to": "Gamlarp",
+      "speed": 180,
+      "tracks": 2,
+      "bidirectional": true
+    },
+    {
+      "from": "Gamlarp",
+      "to": "Nässjö central",
+      "speed": 180,
+      "tracks": 2,
+      "bidirectional": true
+    },
+    {
+      "from": "Brinellskolan",
+      "to": "Nässjö central",
+      "speed": 70,
+      "tracks": 2,
+      "bidirectional": true
+    },
+    {
+      "from": "Ormaryd",
+      "to": "Brinellskolan",
+      "speed": 90,
+      "tracks": 2,
+      "bidirectional": true
+    },
+    {
+      "from": "Eksjö",
+      "to": "Ormaryd",
+      "speed": 90,
+      "tracks": 2,
+      "bidirectional": true
+    },
+    {
+      "from": "Stensjön",
+      "to": "Nässjö central",
+      "speed": 100,
+      "tracks": 2,
+      "bidirectional": true
+    },
+    {
+      "from": "Björköby",
+      "to": "Stensjön",
+      "speed": 100,
+      "tracks": 2,
+      "bidirectional": true
+    },
+    {
+      "from": "Tjunnaryd",
+      "to": "Björköby",
+      "speed": 100,
+      "tracks": 2,
+      "bidirectional": true
+    },
+    {
+      "from": "Grimstorp",
+      "to": "Nässjö central",
+      "speed": 200,
+      "tracks": 2,
+      "bidirectional": true
+    },
+    {
+      "from": "Bodafors",
+      "to": "Grimstorp",
+      "speed": 200,
+      "tracks": 2,
+      "bidirectional": true
+    },
+    {
+      "from": "Ulvstorp",
+      "to": "Bodafors",
+      "speed": 200,
+      "tracks": 2,
+      "bidirectional": true
+    },
+    {
+      "from": "Fredriksdal",
+      "to": "Nässjö central",
+      "speed": 100,
+      "tracks": 2,
+      "bidirectional": true
+    },
+    {
+      "from": "Stolpen",
+      "to": "Fredriksdal",
+      "speed": 100,
+      "tracks": 2,
+      "bidirectional": true
+    },
+    {
+      "from": "Malmbäck",
+      "to": "Stolpen",
+      "speed": 120,
+      "tracks": 2,
+      "bidirectional": true
+    },
+    {
+      "from": "Äng",
+      "to": "Nässjö central",
+      "speed": 140,
+      "tracks": 2,
+      "bidirectional": true
+    },
+    {
+      "from": "Krökesbo",
+      "to": "Äng",
+      "speed": 160,
+      "tracks": 2,
+      "bidirectional": true
+    },
+    {
+      "from": "Forserum",
+      "to": "Krökesbo",
+      "speed": 160,
+      "tracks": 2,
+      "bidirectional": true
+    }
+  ],
+  "block_section_config": {
+    "min_length": 800,
+    "max_length": 1200,
+    "add_crossovers": true
+  },
+  "notes": [
+    "Connections define ADJACENT stations (next to each other)",
+    "Each connection will be divided into block sections of 800-1200m",
+    "Crossovers are automatically added at each block boundary for parallel tracks",
+    "Station names should match PlNamn from GeoJSON",
+    "Spaces, å, ä, ö will be normalized automatically"
+  ]
+}

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alphatrain"
+version = "0.1.0"
+description = "Multi-agent RL (MAPPO) for real-time train dispatching on the Nassjo network, simulated in SUMO"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy", "pandas", "scipy", "matplotlib", "pyyaml", "torch",
+  "traci", "sumolib",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+tools = ["networkx"]   # only tools/network/railway_graph_extractor.py
+
+[tool.setuptools.packages.find]
+where = ["src"]

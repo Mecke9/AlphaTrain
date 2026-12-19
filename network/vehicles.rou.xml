@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <!-- Vehicle type -->
+    <vType id="regional_train" vClass="rail" length="100" maxSpeed="44.44" accel="0.7" decel="0.7" sigma="0.0"/>
+    <vType id="high-speed_train" vClass="rail" length="100" maxSpeed="55.56" accel="0.5" decel="0.8" sigma="0.0"/>
+    <vType id="cargo_train" vClass="rail" length="200" maxSpeed="28" accel="0.2" decel="0.5" sigma="0.0"/>
+
+</routes>

@@ -1,0 +1,27 @@
+name: alphatrain
+
+channels:
+  - conda-forge
+  - nodefaults
+
+dependencies:
+  - python=3.10
+  - pip
+
+  # numerics, data and plotting
+  - numpy=2.2
+  - scipy=1.15
+  - pandas=2.3
+  - matplotlib-base=3.10
+  - pyyaml
+
+  # reinforcement learning (CPU build; see the README if you want GPU)
+  - pytorch=2.5
+
+  # SUMO and its Python interfaces, installed from PyPI.
+  # eclipse-sumo provides the `sumo` executable the code calls; keep all three
+  # on the same version.
+  - pip:
+      - eclipse-sumo==1.26.0
+      - traci==1.26.0
+      - sumolib==1.26.0
